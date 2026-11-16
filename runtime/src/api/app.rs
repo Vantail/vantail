@@ -1,7 +1,7 @@
 //! `app.*` - identity and lifecycle.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::error::{ApiError, ApiResult};
 use crate::ipc::{Event, Outgoing, Request};
@@ -182,12 +182,12 @@ fn set_progress(
 ) -> ApiResult {
     use tao::window::{ProgressBarState, ProgressState};
 
-    if let Some(value) = value {
-        if value > 100 {
-            return Err(ApiError::invalid_params(format!(
-                "Progress is 0 to 100, and this is {value}"
-            )));
-        }
+    if let Some(value) = value
+        && value > 100
+    {
+        return Err(ApiError::invalid_params(format!(
+            "Progress is 0 to 100, and this is {value}"
+        )));
     }
 
     let state = match state {
@@ -199,8 +199,8 @@ fn set_progress(
         Some("error") => Some(ProgressState::Error),
         Some(other) => {
             return Err(ApiError::invalid_params(format!(
-            "`{other}` is not a progress state. Use none, normal, indeterminate, paused or error."
-        )))
+                "`{other}` is not a progress state. Use none, normal, indeterminate, paused or error."
+            )));
         }
     };
 

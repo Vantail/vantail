@@ -152,11 +152,11 @@ Three things rustfmt does not do, which are left to the person writing:
 
 - **Comments are not rewrapped.** Keep them inside 80 columns by hand.
 - **A string literal is never broken.** A message stays on one line, so
-  searching the code for an error a user reported finds it. The exception is
-  a string so long that rustfmt gives up on the whole statement around it -
-  it then leaves that statement as it found it. Split such a string with a
-  `\` continuation, which removes the line break and the next line's indent,
-  so the text does not change.
+  searching the code for an error a user reported finds it. A string longer
+  than the line is therefore the one thing that pushes a statement past 80
+  columns; rustfmt formats around it rather than through it. Split such a
+  string with a `\` continuation, which removes the line break and the next
+  line's indent, so the text does not change.
 - **Macros with their own syntax** - `thread_local!`, `msg_send!`, `json!` -
   are left alone. A local variable usually shortens the line.
 

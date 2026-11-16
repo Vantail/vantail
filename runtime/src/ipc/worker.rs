@@ -4,7 +4,7 @@
 //! painting. They also must not get a thread each - a `for` loop in the app
 //! would then spawn thousands. A fixed pool with a queue is the boring answer.
 
-use std::sync::mpsc::{channel, Receiver, Sender};
+use std::sync::mpsc::{Receiver, Sender, channel};
 use std::sync::{Arc, Mutex};
 
 use crate::error::ApiError;
@@ -56,7 +56,7 @@ impl Pool {
                 Err(error) => {
                     return Err(format!(
                         "Could not start a worker thread: {error}"
-                    ))
+                    ));
                 }
             }
         }

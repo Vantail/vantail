@@ -52,9 +52,9 @@ use std::sync::Arc;
 use std::time::Duration;
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::error::{code, ApiError, ApiResult};
+use crate::error::{ApiError, ApiResult, code};
 use crate::ipc::{Outgoing, Request, Response, UserEvent};
 use crate::permissions::{Access, RawPath};
 use crate::state::{MainCtx, Runtime};
@@ -407,7 +407,7 @@ pub fn timed_out(rt: &Arc<Runtime>, state: &PrintState, job: u64) {
 }
 
 fn html_data_url(html: &str) -> String {
-    use percent_encoding::{utf8_percent_encode, NON_ALPHANUMERIC};
+    use percent_encoding::{NON_ALPHANUMERIC, utf8_percent_encode};
     format!(
         "data:text/html;charset=utf-8,{}",
         utf8_percent_encode(html, NON_ALPHANUMERIC)
@@ -415,7 +415,7 @@ fn html_data_url(html: &str) -> String {
 }
 
 fn file_url(path: &std::path::Path) -> String {
-    use percent_encoding::{utf8_percent_encode, CONTROLS};
+    use percent_encoding::{CONTROLS, utf8_percent_encode};
     const EXTRA: &percent_encoding::AsciiSet =
         &CONTROLS.add(b' ').add(b'#').add(b'?');
     let display = path.to_string_lossy();

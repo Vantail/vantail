@@ -8,14 +8,14 @@ use std::sync::Arc;
 
 use base64::Engine;
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::config::UpdaterConfig;
 use crate::error::{ApiError, ApiResult};
 use crate::ipc::{Event, Outgoing, Response};
 use crate::read::filled;
 use crate::state::{MainCtx, Runtime};
-use crate::updater::{target, version, Installation, Pending};
+use crate::updater::{Installation, Pending, target, version};
 
 const BASE64: base64::engine::general_purpose::GeneralPurpose =
     base64::engine::general_purpose::STANDARD;

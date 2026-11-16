@@ -10,9 +10,9 @@
 //! applications on the same machine cannot read each other's.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::error::{code, ApiError, ApiResult};
+use crate::error::{ApiError, ApiResult, code};
 use crate::ipc::Request;
 use crate::state::Runtime;
 

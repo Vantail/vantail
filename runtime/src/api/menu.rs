@@ -6,7 +6,7 @@
 //! that wants working Cmd-C sets a menu.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::chrome::menu::MenuSpec;
 use crate::error::{ApiError, ApiResult};

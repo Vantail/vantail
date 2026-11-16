@@ -593,10 +593,10 @@ fn build_globset(patterns: &[String]) -> Result<GlobSet, String> {
     for pattern in patterns {
         let pattern = canonicalize_prefix(pattern);
         builder.add(compile_glob(&pattern)?);
-        if let Some(prefix) = pattern.strip_suffix("/**") {
-            if !prefix.is_empty() {
-                builder.add(compile_glob(prefix)?);
-            }
+        if let Some(prefix) = pattern.strip_suffix("/**")
+            && !prefix.is_empty()
+        {
+            builder.add(compile_glob(prefix)?);
         }
     }
     builder
@@ -1467,12 +1467,14 @@ mod tests {
         let permissions = permissions(PermissionsConfig::default());
         let base = temp_dir();
 
-        assert!(permissions
-            .check_path(
-                &sent(format!("{}/a.txt", base.display())),
-                Access::Read
-            )
-            .is_err());
+        assert!(
+            permissions
+                .check_path(
+                    &sent(format!("{}/a.txt", base.display())),
+                    Access::Read
+                )
+                .is_err()
+        );
         assert!(!permissions.dialog);
         assert!(!permissions.clipboard_read);
         assert!(!permissions.notification);
@@ -1488,22 +1490,30 @@ mod tests {
         let picked = base.join("chosen.txt");
         let sibling = base.join("not-chosen.txt");
 
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Read)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Read)
+                .is_err()
+        );
 
         permissions.grant_from_dialog(&picked, Access::Read);
 
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Read)
-            .is_ok());
-        assert!(permissions
-            .check_path(&sent(sibling.to_string_lossy()), Access::Read)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Read)
+                .is_ok()
+        );
+        assert!(
+            permissions
+                .check_path(&sent(sibling.to_string_lossy()), Access::Read)
+                .is_err()
+        );
         // A read grant is not a write grant.
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Write)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Write)
+                .is_err()
+        );
     }
 
     #[test]
@@ -1514,12 +1524,14 @@ mod tests {
 
         permissions.grant_from_dialog(&directory, Access::Read);
 
-        assert!(permissions
-            .check_path(
-                &sent(directory.join("inside.txt").to_string_lossy()),
-                Access::Read
-            )
-            .is_ok());
+        assert!(
+            permissions
+                .check_path(
+                    &sent(directory.join("inside.txt").to_string_lossy()),
+                    Access::Read
+                )
+                .is_ok()
+        );
     }
 
     #[test]
@@ -1535,9 +1547,11 @@ mod tests {
         let picked = base.join("chosen.txt");
 
         permissions.grant_from_dialog(&picked, Access::Read);
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Read)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Read)
+                .is_err()
+        );
     }
 
     #[test]
@@ -1548,12 +1562,16 @@ mod tests {
 
         permissions.grant_from_dialog(&picked, Access::Write);
 
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Write)
-            .is_ok());
-        assert!(permissions
-            .check_path(&sent(picked.to_string_lossy()), Access::Read)
-            .is_ok());
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Write)
+                .is_ok()
+        );
+        assert!(
+            permissions
+                .check_path(&sent(picked.to_string_lossy()), Access::Read)
+                .is_ok()
+        );
     }
 
     #[test]
@@ -1608,9 +1626,11 @@ mod tests {
         });
 
         let target = raw.join("vantail-symlink-scope.txt");
-        assert!(permissions
-            .check_path(&sent(target.to_string_lossy()), Access::Read)
-            .is_ok());
+        assert!(
+            permissions
+                .check_path(&sent(target.to_string_lossy()), Access::Read)
+                .is_ok()
+        );
     }
 
     #[test]
@@ -1666,9 +1686,11 @@ mod shell_tests {
             ..ShellConfig::default()
         });
         assert!(permissions.check_program("git", &[]).is_ok());
-        assert!(permissions
-            .check_program("git", &["push".into(), "--force".into()])
-            .is_ok());
+        assert!(
+            permissions
+                .check_program("git", &["push".into(), "--force".into()])
+                .is_ok()
+        );
     }
 
     #[test]
@@ -1684,17 +1706,23 @@ mod shell_tests {
             ..ShellConfig::default()
         });
 
-        assert!(permissions
-            .check_program("git", &["status".into(), "--porcelain".into()])
-            .is_ok());
+        assert!(
+            permissions
+                .check_program("git", &["status".into(), "--porcelain".into()])
+                .is_ok()
+        );
         // Right values, wrong count.
-        assert!(permissions
-            .check_program("git", &["status".into()])
-            .is_err());
+        assert!(
+            permissions
+                .check_program("git", &["status".into()])
+                .is_err()
+        );
         // Right count, wrong value - this is the one that matters.
-        assert!(permissions
-            .check_program("git", &["push".into(), "--porcelain".into()])
-            .is_err());
+        assert!(
+            permissions
+                .check_program("git", &["push".into(), "--porcelain".into()])
+                .is_err()
+        );
     }
 
     #[test]
@@ -1712,12 +1740,16 @@ mod shell_tests {
             ..ShellConfig::default()
         });
 
-        assert!(permissions
-            .check_program("git", &["log".into(), "-n10".into()])
-            .is_ok());
-        assert!(permissions
-            .check_program("git", &["log".into(), "--all".into()])
-            .is_err());
+        assert!(
+            permissions
+                .check_program("git", &["log".into(), "-n10".into()])
+                .is_ok()
+        );
+        assert!(
+            permissions
+                .check_program("git", &["log".into(), "--all".into()])
+                .is_err()
+        );
     }
 
     #[test]
@@ -1748,19 +1780,25 @@ mod shell_tests {
         let rule = permissions
             .check_program("ls", &[])
             .expect("program allowed");
-        assert!(permissions
-            .check_cwd(rule, &base.join("allowed/here").to_string_lossy())
-            .is_ok());
-        assert!(permissions
-            .check_cwd(rule, &base.join("elsewhere").to_string_lossy())
-            .is_err());
+        assert!(
+            permissions
+                .check_cwd(rule, &base.join("allowed/here").to_string_lossy())
+                .is_ok()
+        );
+        assert!(
+            permissions
+                .check_cwd(rule, &base.join("elsewhere").to_string_lossy())
+                .is_err()
+        );
     }
 
     #[test]
     fn shell_open_is_denied_by_default_and_scoped_when_enabled() {
-        assert!(shell(ShellConfig::default())
-            .check_open("https://example.com")
-            .is_err());
+        assert!(
+            shell(ShellConfig::default())
+                .check_open("https://example.com")
+                .is_err()
+        );
 
         let permissions = shell(ShellConfig {
             open: TextScopeConfig::Patterns(vec!["https://*".into()]),
@@ -1769,9 +1807,11 @@ mod shell_tests {
         // `*` crosses `/` here, because these are URLs rather than paths.
         assert!(permissions.check_open("https://example.com/a/b").is_ok());
         assert!(permissions.check_open("file:///etc/passwd").is_err());
-        assert!(permissions
-            .check_open("/Applications/Calculator.app")
-            .is_err());
+        assert!(
+            permissions
+                .check_open("/Applications/Calculator.app")
+                .is_err()
+        );
     }
 }
 
@@ -1801,14 +1841,18 @@ mod drop_grant_tests {
         let dropped = Path::new("/tmp/dropped.txt");
 
         // Nothing in the config mentions it.
-        assert!(permissions
-            .check_path(&sent("/tmp/dropped.txt"), Access::Read)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent("/tmp/dropped.txt"), Access::Read)
+                .is_err()
+        );
 
         permissions.grant_from_drop(dropped);
-        assert!(permissions
-            .check_path(&sent("/tmp/dropped.txt"), Access::Read)
-            .is_ok());
+        assert!(
+            permissions
+                .check_path(&sent("/tmp/dropped.txt"), Access::Read)
+                .is_ok()
+        );
     }
 
     #[test]
@@ -1816,9 +1860,11 @@ mod drop_grant_tests {
         // Dropping a file on a window says look at this, not overwrite this.
         let permissions = permissions(true);
         permissions.grant_from_drop(Path::new("/tmp/dropped.txt"));
-        assert!(permissions
-            .check_path(&sent("/tmp/dropped.txt"), Access::Write)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent("/tmp/dropped.txt"), Access::Write)
+                .is_err()
+        );
     }
 
     #[test]
@@ -1827,18 +1873,22 @@ mod drop_grant_tests {
         // under one and looked up under the other has to still match.
         let permissions = permissions(true);
         permissions.grant_from_drop(Path::new("/tmp/./sub/../spelled.txt"));
-        assert!(permissions
-            .check_path(&sent("/tmp/spelled.txt"), Access::Read)
-            .is_ok());
+        assert!(
+            permissions
+                .check_path(&sent("/tmp/spelled.txt"), Access::Read)
+                .is_ok()
+        );
     }
 
     #[test]
     fn the_grant_can_be_switched_off() {
         let permissions = permissions(false);
         permissions.grant_from_drop(Path::new("/tmp/dropped.txt"));
-        assert!(permissions
-            .check_path(&sent("/tmp/dropped.txt"), Access::Read)
-            .is_err());
+        assert!(
+            permissions
+                .check_path(&sent("/tmp/dropped.txt"), Access::Read)
+                .is_err()
+        );
     }
 }
 
@@ -1919,9 +1969,11 @@ mod shared_state_tests {
 
     #[test]
     fn reads_are_gated_by_the_read_flag() {
-        assert!(shared_state(true, vec![], false)
-            .check_shared_read("sharedState.get")
-            .is_ok());
+        assert!(
+            shared_state(true, vec![], false)
+                .check_shared_read("sharedState.get")
+                .is_ok()
+        );
         let error = shared_state(false, vec![], false)
             .check_shared_read("sharedState.get")
             .unwrap_err();
@@ -2018,11 +2070,11 @@ mod shared_state_tests {
         assert!(!config.shared_state.persist);
 
         // And an unknown key inside it is refused, not silently kept.
-        assert!(serde_json::from_value::<PermissionsConfig>(
-            serde_json::json!({
+        assert!(
+            serde_json::from_value::<PermissionsConfig>(serde_json::json!({
                 "sharedState": { "read": true, "writes": ["demo.*"] },
-            })
-        )
-        .is_err());
+            }))
+            .is_err()
+        );
     }
 }

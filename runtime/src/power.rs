@@ -41,7 +41,7 @@ fn observe(report: impl Fn(&'static str) + Clone + 'static) {
     use objc2::rc::Retained;
     use objc2::runtime::{NSObjectProtocol, ProtocolObject};
     use objc2_app_kit::NSWorkspace;
-    use objc2_foundation::{ns_string, NSNotification, NSString};
+    use objc2_foundation::{NSNotification, NSString, ns_string};
 
     // Both notifications carry nothing useful; the fact of them is the point.
     let notifications: [(&NSString, &'static str); 2] = [

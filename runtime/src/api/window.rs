@@ -6,7 +6,7 @@
 //! letting any window drive any other.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use tao::dpi::{LogicalPosition, LogicalSize};
 use tao::window::{Fullscreen, Window};
 
@@ -561,11 +561,7 @@ fn set_title_bar_buttons(entry: &mut WindowEntry, params: Value) -> ApiResult {
 }
 
 fn title_bar_buttons_name(hidden: bool) -> &'static str {
-    if hidden {
-        "hidden"
-    } else {
-        "system"
-    }
+    if hidden { "hidden" } else { "system" }
 }
 
 fn open_devtools(entry: &WindowEntry) -> ApiResult {

@@ -11,7 +11,7 @@ use std::path::{Path, PathBuf};
 
 use percent_encoding::percent_decode_str;
 use serde_json::json;
-use wry::http::{header, HeaderValue, Request, Response, StatusCode};
+use wry::http::{HeaderValue, Request, Response, StatusCode, header};
 
 use crate::state::Runtime;
 
@@ -549,10 +549,10 @@ pub fn serve(
 
     // A path with no extension is almost always a client-side route, so fall
     // back to the shell document and let the router handle it.
-    if Path::new(target).extension().is_none() {
-        if let Some(response) = shell_document(root) {
-            return response;
-        }
+    if Path::new(target).extension().is_none()
+        && let Some(response) = shell_document(root)
+    {
+        return response;
     }
     status(StatusCode::NOT_FOUND, &format!("Not found: /{target}"))
 }
@@ -725,10 +725,12 @@ mod tests {
             .headers()
             .get(header::CONTENT_TYPE)
             .expect("a content type");
-        assert!(content_type
-            .to_str()
-            .expect("a readable content type")
-            .starts_with("text/html"));
+        assert!(
+            content_type
+                .to_str()
+                .expect("a readable content type")
+                .starts_with("text/html")
+        );
     }
 
     #[test]

@@ -1,6 +1,6 @@
 //! `deeplink.*` - the application's own URL scheme.
 
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::error::{ApiError, ApiResult};
 use crate::state::Runtime;

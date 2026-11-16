@@ -11,7 +11,7 @@
 //! `vantail dev` build would register the runtime binary and a config file in
 //! a temporary directory, which is worse than useless - so it says no.
 
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::error::{ApiError, ApiResult};
 use crate::state::Runtime;

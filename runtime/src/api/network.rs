@@ -22,7 +22,7 @@ use std::time::{Duration, Instant};
 
 use base64::Engine;
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use ureq::http;
 
 use crate::error::{ApiError, ApiResult};
@@ -609,14 +609,14 @@ fn negotiate(
                     body: received,
                     redirects,
                     started,
-                })
+                });
             }
             Redirect::Error => {
                 return Err(redirect_refused(
                     &request.url,
                     &head,
                     &sent_location,
-                ))
+                ));
             }
             Redirect::Follow => {}
         }

@@ -64,7 +64,7 @@ use tao::window::WindowId;
 use crate::chrome::Chrome;
 use crate::config::LoadedConfig;
 use crate::ipc::worker::Pool;
-use crate::ipc::{router, Event as IpcEvent, Outgoing, UserEvent};
+use crate::ipc::{Event as IpcEvent, Outgoing, UserEvent, router};
 use crate::state::{MainCtx, Runtime};
 use crate::windows::WindowManager;
 
@@ -279,7 +279,7 @@ impl App {
             }
             Event::LoopDestroyed => self.shut_down(),
             Event::UserEvent(UserEvent::Menu(id)) => {
-                return self.menu_clicked(id)
+                return self.menu_clicked(id);
             }
             Event::UserEvent(UserEvent::Shortcut(hotkey)) => {
                 self.shortcut_pressed(hotkey)
@@ -522,10 +522,10 @@ impl App {
         };
         let action = api::window::close_action(behavior);
 
-        if action == api::window::CloseAction::Hide {
-            if let Some(entry) = self.windows.by_id(window_id) {
-                entry.window.set_visible(false);
-            }
+        if action == api::window::CloseAction::Hide
+            && let Some(entry) = self.windows.by_id(window_id)
+        {
+            entry.window.set_visible(false);
         }
 
         let Some(outcome) = action.outcome() else {
@@ -673,7 +673,7 @@ fn deliver_link(rt: &Runtime, windows: &WindowManager, url: String) {
 /// tried. Only when the window is already in front - where bringing it forward
 /// would do nothing visible - does the menu open instead.
 fn activate_from_tray(windows: &WindowManager, chrome: &Chrome) {
-    use crate::chrome::{tray_activation, TrayActivation, WindowState};
+    use crate::chrome::{TrayActivation, WindowState, tray_activation};
 
     let target = windows.get(chrome.tray_window());
     let state = match target {

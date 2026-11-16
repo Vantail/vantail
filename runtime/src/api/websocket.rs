@@ -22,15 +22,15 @@ use std::collections::{BTreeMap, HashMap};
 use std::io::ErrorKind;
 use std::net::{TcpStream, ToSocketAddrs};
 use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
-use std::sync::mpsc::{channel, Receiver, Sender, TryRecvError};
+use std::sync::mpsc::{Receiver, Sender, TryRecvError, channel};
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
 use base64::Engine;
 use serde::Deserialize;
-use serde_json::{json, Value};
-use tungstenite::protocol::frame::coding::CloseCode;
+use serde_json::{Value, json};
 use tungstenite::protocol::CloseFrame;
+use tungstenite::protocol::frame::coding::CloseCode;
 use tungstenite::stream::MaybeTlsStream;
 use tungstenite::{Bytes, Message, WebSocket};
 
@@ -293,7 +293,7 @@ fn connect(
         other => {
             return Err(ApiError::invalid_params(format!(
                 "`{other}://` is not a WebSocket URL - use `ws://` or `wss://`"
-            )))
+            )));
         }
     };
 

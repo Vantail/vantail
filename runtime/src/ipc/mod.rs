@@ -4,7 +4,7 @@ pub mod router;
 pub mod worker;
 
 pub use request::Request;
-pub use response::{malformed, Event, Outgoing, Response};
+pub use response::{Event, Outgoing, Response, malformed};
 
 /// Everything that reaches the event loop from somewhere else.
 #[derive(Debug)]

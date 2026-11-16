@@ -13,8 +13,8 @@
 //! contents as input from a stranger.
 
 use crate::lock::lock;
-use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::Mutex;
+use std::sync::atomic::{AtomicBool, Ordering};
 
 /// Schemes an application may not claim.
 ///

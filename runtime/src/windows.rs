@@ -1138,8 +1138,8 @@ fn apply_region(window: &Window, radii: crate::config::Radii) {
 #[cfg(target_os = "windows")]
 fn prefer_square_corners(hwnd: windows::Win32::Foundation::HWND) {
     use windows::Win32::Graphics::Dwm::{
-        DwmSetWindowAttribute, DWMWA_WINDOW_CORNER_PREFERENCE,
-        DWMWCP_DONOTROUND,
+        DWMWA_WINDOW_CORNER_PREFERENCE, DWMWCP_DONOTROUND,
+        DwmSetWindowAttribute,
     };
 
     let preference = DWMWCP_DONOTROUND;
@@ -1410,8 +1410,8 @@ fn recalculate_frame(window: &Window) {
     use tao::platform::windows::WindowExtWindows;
     use windows::Win32::Foundation::HWND;
     use windows::Win32::UI::WindowsAndMessaging::{
-        SetWindowPos, SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE,
-        SWP_NOZORDER,
+        SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER,
+        SetWindowPos,
     };
 
     let hwnd = HWND(window.hwnd() as *mut std::ffi::c_void);
@@ -1572,7 +1572,8 @@ mod tests {
     #[test]
     fn a_framed_window_keeps_the_platforms_own_corners() {
         assert!(
-            corner_radii(&window(serde_json::json!({ "borderRadius": 12 }))).is_none(),
+            corner_radii(&window(serde_json::json!({ "borderRadius": 12 })))
+                .is_none(),
             "a window with a frame has corners already; rounding inside them notches"
         );
     }

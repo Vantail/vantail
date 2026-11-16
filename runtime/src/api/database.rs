@@ -33,15 +33,15 @@
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU32, Ordering};
-use std::sync::mpsc::{channel, Receiver, RecvTimeoutError, Sender};
+use std::sync::mpsc::{Receiver, RecvTimeoutError, Sender, channel};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
 use base64::Engine;
-use rusqlite::types::{ToSqlOutput, Value as SqlValue, ValueRef};
 use rusqlite::Connection;
+use rusqlite::types::{ToSqlOutput, Value as SqlValue, ValueRef};
 use serde::Deserialize;
-use serde_json::{json, Map, Value};
+use serde_json::{Map, Value, json};
 
 use crate::error::{ApiError, ApiResult};
 use crate::ipc::{Outgoing, Request, Response};
@@ -1081,12 +1081,16 @@ fn one(value: &Value) -> Result<SqlValue, ApiError> {
         Value::Object(object) => {
             if let Some(Value::String(text)) = object.get("$bigint") {
                 let integer: i64 = text.parse().map_err(|_| {
-                    ApiError::invalid_params(format!("`{text}` is not a 64-bit integer"))
+                    ApiError::invalid_params(format!(
+                        "`{text}` is not a 64-bit integer"
+                    ))
                 })?;
                 SqlValue::Integer(integer)
             } else if let Some(Value::String(encoded)) = object.get("$blob") {
                 let bytes = BASE64.decode(encoded.as_bytes()).map_err(|e| {
-                    ApiError::invalid_params(format!("A blob parameter is not valid base64: {e}"))
+                    ApiError::invalid_params(format!(
+                        "A blob parameter is not valid base64: {e}"
+                    ))
                 })?;
                 SqlValue::Blob(bytes)
             } else {
@@ -1098,7 +1102,7 @@ fn one(value: &Value) -> Result<SqlValue, ApiError> {
         Value::Array(_) => {
             return Err(ApiError::invalid_params(
                 "An array parameter is not a SQLite value. Pass JSON as a string, or one parameter per value.",
-            ))
+            ));
         }
     })
 }

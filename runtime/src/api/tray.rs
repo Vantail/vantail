@@ -1,10 +1,10 @@
 //! `tray.*` - the menu bar / system tray icon.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::chrome::menu::MenuSpec;
 use crate::chrome::TraySpec;
+use crate::chrome::menu::MenuSpec;
 use crate::error::{ApiError, ApiResult};
 use crate::ipc::Request;
 use crate::state::MainCtx;

@@ -18,9 +18,9 @@ use std::path::PathBuf;
 use std::sync::Mutex;
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::error::{code, ApiError, ApiResult};
+use crate::error::{ApiError, ApiResult, code};
 use crate::ipc::{Event, Outgoing, Request};
 use crate::lock::lock;
 use crate::permissions::Permissions;
@@ -264,7 +264,7 @@ fn load(path: &PathBuf) -> HashMap<String, Value> {
     let text = match std::fs::read_to_string(path) {
         Ok(text) => text,
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
-            return HashMap::new()
+            return HashMap::new();
         }
         Err(e) => {
             eprintln!(
@@ -612,14 +612,16 @@ mod tests {
                 .code,
             code::INVALID_PARAMS
         );
-        assert!(resolve_get(
-            &allowed,
-            &store,
-            "sharedState.get",
-            &"k".repeat(512),
-            None
-        )
-        .is_ok());
+        assert!(
+            resolve_get(
+                &allowed,
+                &store,
+                "sharedState.get",
+                &"k".repeat(512),
+                None
+            )
+            .is_ok()
+        );
         assert_eq!(
             resolve_get(
                 &allowed,

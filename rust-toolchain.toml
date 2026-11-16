@@ -1,14 +1,14 @@
-# The Rust this project builds with, pinned so it does not move on its own.
+# Stable, for development and for the binaries release.yml ships.
 #
-# CI lints with `--deny warnings`, and clippy adds lints in most releases. On a
-# floating `stable` the first run after a Rust release goes red on whichever
-# pull request happens to be open, and its author gets a failure that has
-# nothing to do with their change. `release.yml` has the larger version of the
-# same problem: the five native binaries users download would be built by a
-# toolchain nobody chose.
+# Stable is not the minimum. That is `rust-version` in Cargo.toml - 1.100 - and
+# the `msrv` job in ci.yml builds and tests with exactly that release, so the
+# number is checked rather than promised. A contributor on stable gets clippy's
+# newest lints, which is what keeps the lint table in Cargo.toml honest, while
+# anything the minimum cannot compile fails one job instead of reaching a user.
 #
-# Bumping this is a deliberate step in a release, not something that happens
-# while nobody is looking. See CONTRIBUTING.md.
+# Nothing here pins, so there is no pin to bump. What moves deliberately, in a
+# release, is `rust-version`, and only when the code actually needs a newer
+# compiler. See CONTRIBUTING.md.
 [toolchain]
-channel = "1.99"
+channel = "stable"
 components = ["rustfmt", "clippy"]

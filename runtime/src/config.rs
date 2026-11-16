@@ -8,8 +8,8 @@ use std::path::{Path, PathBuf};
 
 use serde::Deserialize;
 
-use crate::chrome::menu::MenuSpec;
 use crate::chrome::TraySpec;
+use crate::chrome::menu::MenuSpec;
 use crate::permissions::PermissionsConfig;
 
 #[derive(Debug, Clone, Deserialize)]
@@ -87,14 +87,19 @@ pub fn parse_color(value: &str) -> Option<(u8, u8, u8, u8)> {
     match *digits.as_slice() {
         // `#abc` means `#aabbcc`, so each digit is doubled.
         [red, green, blue] => Some((red * 17, green * 17, blue * 17, 255)),
-        [red_high, red_low, green_high, green_low, blue_high, blue_low] => {
-            Some((
-                red_high * 16 + red_low,
-                green_high * 16 + green_low,
-                blue_high * 16 + blue_low,
-                255,
-            ))
-        }
+        [
+            red_high,
+            red_low,
+            green_high,
+            green_low,
+            blue_high,
+            blue_low,
+        ] => Some((
+            red_high * 16 + red_low,
+            green_high * 16 + green_low,
+            blue_high * 16 + blue_low,
+            255,
+        )),
         _ => None,
     }
 }
@@ -277,11 +282,7 @@ impl Radii {
         let same = self.top_left == self.top_right
             && self.top_left == self.bottom_left
             && self.top_left == self.bottom_right;
-        if same {
-            Some(self.top_left)
-        } else {
-            None
-        }
+        if same { Some(self.top_left) } else { None }
     }
 }
 
@@ -308,11 +309,7 @@ impl BorderRadius {
             || radii.bottom_left > 0.0
             || radii.bottom_right > 0.0;
 
-        if rounded {
-            Some(radii)
-        } else {
-            None
-        }
+        if rounded { Some(radii) } else { None }
     }
 }
 

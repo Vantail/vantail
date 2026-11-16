@@ -11,7 +11,7 @@
 //! exists to prevent.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use tao::monitor::MonitorHandle;
 
 use crate::error::{ApiError, ApiResult};

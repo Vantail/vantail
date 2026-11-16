@@ -637,9 +637,11 @@ mod tests {
 
         assert!(scope.check("https://example.museum/").is_ok());
         assert!(scope.check("http://metadata.google.internal/").is_err());
-        assert!(scope
-            .check("http://169.254.169.254/latest/meta-data")
-            .is_err());
+        assert!(
+            scope
+                .check("http://169.254.169.254/latest/meta-data")
+                .is_err()
+        );
     }
 
     #[test]
@@ -661,14 +663,16 @@ mod tests {
 
     #[test]
     fn a_wildcard_anywhere_else_is_a_configuration_error() {
-        assert!(NetworkScope::compile(
-            &NetworkConfig {
-                allow: vec!["api.*.tv".into()],
-                ..NetworkConfig::default()
-            },
-            &test_vars()
-        )
-        .is_err());
+        assert!(
+            NetworkScope::compile(
+                &NetworkConfig {
+                    allow: vec!["api.*.tv".into()],
+                    ..NetworkConfig::default()
+                },
+                &test_vars()
+            )
+            .is_err()
+        );
     }
 
     #[test]
@@ -774,36 +778,42 @@ mod tests {
         });
 
         let exact = scope.check("https://api.bank.example/").unwrap();
-        assert!(scope
-            .client_certificate(&exact)
-            .unwrap()
-            .certificate
-            .ends_with("one.pem"));
+        assert!(
+            scope
+                .client_certificate(&exact)
+                .unwrap()
+                .certificate
+                .ends_with("one.pem")
+        );
 
         let under = scope.check("https://files.bank.example/").unwrap();
-        assert!(scope
-            .client_certificate(&under)
-            .unwrap()
-            .certificate
-            .ends_with("two.pem"));
+        assert!(
+            scope
+                .client_certificate(&under)
+                .unwrap()
+                .certificate
+                .ends_with("two.pem")
+        );
     }
 
     #[test]
     fn a_certificate_entry_has_to_say_which_hosts_it_is_for() {
         // Otherwise the sensible-looking reading is "all of them", which is
         // exactly the mistake that leaks a client key.
-        assert!(NetworkScope::compile(
-            &NetworkConfig {
-                client_certificates: vec![ClientCertificateConfig {
-                    hosts: vec![],
-                    certificate: "/c.pem".into(),
-                    key: "/c.key".into(),
-                }],
-                ..NetworkConfig::default()
-            },
-            &test_vars()
-        )
-        .is_err());
+        assert!(
+            NetworkScope::compile(
+                &NetworkConfig {
+                    client_certificates: vec![ClientCertificateConfig {
+                        hosts: vec![],
+                        certificate: "/c.pem".into(),
+                        key: "/c.key".into(),
+                    }],
+                    ..NetworkConfig::default()
+                },
+                &test_vars()
+            )
+            .is_err()
+        );
     }
 
     #[test]
@@ -928,9 +938,11 @@ mod tests {
         });
 
         assert!(scope.promptable("http://169.254.169.254/latest").is_none());
-        assert!(scope
-            .promptable("http://metadata.google.internal/")
-            .is_none());
+        assert!(
+            scope
+                .promptable("http://metadata.google.internal/")
+                .is_none()
+        );
         // Something not denied is still worth asking about.
         assert!(scope.promptable("https://example.museum/").is_some());
     }

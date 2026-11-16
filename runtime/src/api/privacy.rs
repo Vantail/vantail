@@ -14,7 +14,7 @@
 //! those are documented in `docs/macos-privacy.md` rather than wrapped.
 
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::error::{ApiError, ApiResult};
 use crate::ipc::request::Request;

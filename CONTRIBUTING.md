@@ -2,13 +2,13 @@
 
 ## Getting set up
 
-Node 24.22.1 or newer, pnpm, and Rust 1.99 - 26.x needs 26.12.1+, the
-releases with the Brotli decoder fix. Node 22 and 20 are no longer
-supported. The Rust version is pinned in
-[`rust-toolchain.toml`](rust-toolchain.toml), so `rustup` installs and selects
-it for you the first time you build here - there is nothing to choose. A cargo
-that does not come from rustup ignores that file, so check `cargo --version`
-if a build behaves unlike CI.
+Node 24.22.1 or newer, pnpm, and Rust 1.100 or newer - 26.x needs 26.12.1+,
+the releases with the Brotli decoder fix. Node 22 and 20 are no longer
+supported. [`rust-toolchain.toml`](rust-toolchain.toml) asks for stable, so
+`rustup` installs the current release and selects it for you; 1.100 is the
+floor, declared as `rust-version` and built by a job of its own. A cargo that
+does not come from rustup ignores that file, so check `cargo --version` if a
+build behaves unlike CI.
 
 ```bash
 pnpm install
@@ -112,16 +112,18 @@ installable without waiting for a release.
 Move the `Unreleased` entries in [CHANGELOG.md](CHANGELOG.md) under the new
 version number first.
 
-Then decide about Rust. The toolchain in
-[`rust-toolchain.toml`](rust-toolchain.toml) is bumped by hand, here, as a
-release step - not on a schedule and not automatically. Take the current
-stable, run `cargo fmt --all --check` and
+Then decide about Rust. The toolchain is stable, so there is no pin to move;
+what moves is the minimum, `rust-version` in [Cargo.toml](Cargo.toml), and only
+when the code actually needs a newer compiler - it is what applications are
+promised, so it should move rarely. The `msrv` job in
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) builds and tests with
+exactly that version, so a minimum that stops being true fails there rather
+than for whoever installs an application. Take the current stable, run
+`cargo fmt --all --check` and
 `cargo clippy --all-targets --all-features -- --deny warnings` against it, and
-move the pin only if both are clean. If clippy has added a lint that fires,
-that is a change to make on its own branch rather than inside a release. Move
-`rust-version` in [Cargo.toml](Cargo.toml) with it only when the code actually
-needs the newer compiler; it is what applications are promised, so it should
-move less often than the pin.
+raise the minimum only if both are clean. If clippy has added a lint that
+fires, that is a change to make on its own branch rather than inside a
+release.
 
 ```bash
 node scripts/version.mjs patch

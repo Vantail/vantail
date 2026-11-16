@@ -205,7 +205,7 @@ fn apply(
 mod hook {
     use objc2::rc::Retained;
     use objc2::runtime::NSObjectProtocol;
-    use objc2::{define_class, DefinedClass, MainThreadMarker, MainThreadOnly};
+    use objc2::{DefinedClass, MainThreadMarker, MainThreadOnly, define_class};
     use objc2_app_kit::{NSButton, NSView, NSWindow};
     use objc2_foundation::{NSPoint, NSRect};
 

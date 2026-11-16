@@ -18,9 +18,9 @@ use std::sync::{Arc, Mutex};
 use base64::Engine;
 use hidapi::{HidApi, HidDevice};
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::error::{code, ApiError, ApiResult};
+use crate::error::{ApiError, ApiResult, code};
 use crate::ipc::{Event, Outgoing, Request};
 use crate::lock::lock;
 use crate::read::filled;

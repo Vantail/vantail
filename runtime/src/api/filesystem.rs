@@ -9,9 +9,9 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 use base64::Engine;
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use crate::error::{code, ApiError, ApiResult};
+use crate::error::{ApiError, ApiResult, code};
 use crate::ipc::Request;
 use crate::permissions::{Access, Permissions, RawPath};
 use crate::state::Runtime;
@@ -402,8 +402,8 @@ mod tests {
 
     use super::*;
     use crate::permissions::{
-        normalize, FilesystemConfig, PathScopeConfig, PermissionsConfig,
-        RawPath, Vars,
+        FilesystemConfig, PathScopeConfig, PermissionsConfig, RawPath, Vars,
+        normalize,
     };
 
     fn permissions(read: Vec<String>, write: Vec<String>) -> Permissions {

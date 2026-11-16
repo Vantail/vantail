@@ -89,6 +89,50 @@ jobs:
       - run: pnpm build
       - run: pnpm --recursive run typecheck
 
+  # The compiler the crate promises in `rust-version`, which everything else
+  # here does not use: the other jobs run stable, so without this the number
+  # would be a comment nothing checks. Build and test only - clippy's lints
+  # belong to the stable job, where they can be added to without reddening the
+  # minimum for a release that changed nothing.
+  msrv:
+    name: Minimum Rust (1.100)
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-22.04' }}
+    env:
+      # rust-toolchain.toml asks for stable, and a toolchain file in the
+      # checkout outranks the default an action sets - so the release under
+      # test is named here rather than left to whichever one wins.
+      RUSTUP_TOOLCHAIN: "1.100.0"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Linux webview dependencies
+        run: |
+          # A self-hosted runner is somebody's actual machine: install only
+          # what is missing, and say so rather than reshaping it silently.
+          if pkg-config --exists webkit2gtk-4.1 gtk+-3.0 2>/dev/null; then
+            echo "webview libraries already present - nothing to install"
+            exit 0
+          fi
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y \
+            libwebkit2gtk-4.1-dev \
+            libgtk-3-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            libudev-dev \
+            libxdo-dev
+
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.100.0
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: msrv
+
+      # Worth a line: the point of the job is which compiler ran.
+      - run: cargo --version
+      - run: cargo test --all-features
+
   test:
     name: Test (${{ matrix.os }}, node ${{ matrix.node }})
     # Only the Linux entries follow LINUX_RUNNER; macOS and Windows need a

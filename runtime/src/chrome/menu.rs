@@ -426,7 +426,7 @@ fn predefined(
         other => {
             return Err(format!(
                 "Unknown predefined menu item `{other}`. See the menu documentation for the list."
-            ))
+            ));
         }
     })
 }

@@ -61,7 +61,7 @@ pub fn load_png(path: &Path) -> Result<Rgba, ApiError> {
             return Err(ApiError::unsupported(format!(
                 "{} uses an unsupported PNG colour type ({other:?})",
                 path.display()
-            )))
+            )));
         }
     };
 

@@ -1,15 +1,20 @@
 [workspace]
-resolver = "2"
+# What edition 2024 selects anyway, written out so it is a decision and not a
+# side effect. Resolver 3 is 2 plus MSRV-aware version selection: a dependency
+# needing a newer compiler than `rust-version` below is passed over rather
+# than resolved and then refused.
+resolver = "3"
 members = ["runtime"]
 
 [workspace.package]
 version = "0.1.27"
-edition = "2021"
+edition = "2024"
 # The oldest Rust this builds on. A separate statement from the toolchain
-# pinned in rust-toolchain.toml: that one says what CI and contributors build
+# rust-toolchain.toml names: that one says what CI and contributors build
 # with, this one says what cargo will refuse. Without it, too old a compiler
 # fails as a type error somewhere in a dependency instead of as a sentence.
-rust-version = "1.94"
+# The `msrv` job in ci.yml builds and tests with exactly this version.
+rust-version = "1.100"
 license = "MIT"
 repository = "https://github.com/Vantail/vantail"
 
