@@ -87,7 +87,7 @@ open = "5.4"
 
 hidapi = { version = "2.6", optional = true, features = ["macos-shared-device"] }
 keyring = { version = "4", optional = true }
-mdns-sd = { version = "0.21", optional = true }
+mdns-sd = { version = "0.22", optional = true }
 notify = { version = "8.2", optional = true }
 
 ureq = { version = "3.4", optional = true }
