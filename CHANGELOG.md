@@ -6,6 +6,40 @@ Notable changes per release.
 
 ### Security
 
+- **`serde_json` 1.0.157, for
+  [RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650.html)
+  and [RUSTSEC-2026-0649](https://rustsec.org/advisories/RUSTSEC-2026-0649.html).**
+  The runtime parses every message a page sends into a `serde_json::Value`,
+  and through 1.0.156 a message built around serde_json's private
+  `RawValue` marker got past the nesting limit and could overflow the stack,
+  which aborts the application. Only the application's own pages reach the
+  parser (0.1.26), so the exposure was to content the application itself
+  loads - and, on Linux, to frames inside its pages (see
+  [permissions](docs/permissions.md#only-the-applications-own-pages)). The
+  second advisory, about `RawValue` read from a `Map`, does not apply: the
+  runtime does not use `RawValue`.
+
+- **SQLite 3.54.1 in both database builds, for
+  [RUSTSEC-2026-0459](https://rustsec.org/advisories/RUSTSEC-2026-0459.html)
+  (CVE-2026-119375).** Before 3.54.0, opening a database together with a
+  `-wal` file of a different page size could return stale bytes from the
+  process's memory. Reaching it takes a crafted pair of files placed where
+  the application opens its database. `rusqlite` moves to 0.43, which
+  bundles 3.54.1 in the `database` build and, through SQLCipher 4.20, in the
+  `database-encryption` build as well.
+
+- **Smaller dependency fixes, none of them reachable as Vantail uses
+  them:** `url` 2.5.9
+  ([RUSTSEC-2026-0592](https://rustsec.org/advisories/RUSTSEC-2026-0592.html)),
+  `cookie` 0.18.3
+  ([RUSTSEC-2026-0594](https://rustsec.org/advisories/RUSTSEC-2026-0594.html),
+  only for processes that fork), `curve25519-dalek` 5.1.0
+  ([RUSTSEC-2026-0620](https://rustsec.org/advisories/RUSTSEC-2026-0620.html),
+  only in the AVX-512 backend, which release builds do not enable) and
+  `rustix` 1.1.6
+  ([RUSTSEC-2026-0486](https://rustsec.org/advisories/RUSTSEC-2026-0486.html)).
+  Updated so the weekly audit is clean again.
+
 - **`zod` 4.6.7 in `@vantail/shared`, for
   [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5).**
   Through 4.6.5, a large array that fails an array schema with no length
