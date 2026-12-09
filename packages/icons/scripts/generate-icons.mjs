@@ -156,8 +156,17 @@ const registry =
   allNames.map((name) => `  | "${name}"`).join("\n") +
   `;\n` +
   `\n` +
+  // Renamed names point at the current entry, not at the artwork import:
+  // every import is then used exactly once, which lets the bundler inline
+  // the artwork into this object. Referencing an import twice makes it keep
+  // the icons as separate declarations - about 5 kB more gzipped.
+  `const current = {\n` +
+  entries.map((entry) => `  "${entry.kebab}": ${entry.pascal},`).join("\n") +
+  `\n};\n` +
+  `\n` +
   `export const icons: Record<IconName, IconNode> = {\n` +
-  allNames.map((name) => `  "${name}": ${pascalOfName.get(name)},`).join("\n") +
+  `  ...current,\n` +
+  renamed.map((entry) => `  "${entry.kebab}": current["${entry.target.kebab}"],`).join("\n") +
   `\n};\n` +
   `\n` +
   `/**\n` +

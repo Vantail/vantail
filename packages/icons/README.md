@@ -90,9 +90,9 @@ React runtime shared by both fixtures):
 
 | Import style | Bundle | Contents |
 | --- | --- | --- |
-| `import { House } from "@vantail/icons/react"` | 57.5 kB | one icon + runtime |
-| `import { Icon } from "@vantail/icons/react"` | 833.3 kB | full catalogue (measured at 1890 icons) |
-| showcase icons panel (vanilla dynamic) | 486 kB js / 119 kB gzip | full app incl. catalogue |
+| `import { House } from "@vantail/icons/react"` | 57.3 kB | one icon + runtime |
+| `import { Icon } from "@vantail/icons/react"` | 951.1 kB | full 2181-icon catalogue |
+| showcase icons panel (vanilla dynamic) | 552 kB js / 131 kB gzip | full app incl. catalogue (minified) |
 
 ## Regeneration and Lucide upgrades
 
