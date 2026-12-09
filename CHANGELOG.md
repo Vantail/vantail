@@ -90,6 +90,11 @@ Notable changes per release.
   on GitHub's Node 24 runtime, and Node 24.22.2 for the build. Existing
   projects keep the workflow they were created with.
 
+- **The runtime is built with Rust 1.100**, up from 1.99. fmt and clippy
+  are clean on it with every feature on. The minimum to build it from source
+  is still 1.94. The runtime crate now also takes `repository` from the
+  workspace, which cargo 1.100 warns about when it is set and not used.
+
 ### Deprecated
 
 - **Icon names Lucide has renamed keep working.** `@vantail/icons` is

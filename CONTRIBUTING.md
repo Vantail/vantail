@@ -2,7 +2,7 @@
 
 ## Getting set up
 
-Node 24.22.1 or newer, pnpm, and Rust 1.99 - 26.x needs 26.12.1+, the
+Node 24.22.1 or newer, pnpm, and Rust 1.100 - 26.x needs 26.12.1+, the
 releases with the Brotli decoder fix. Node 22 and 20 are no longer
 supported. The Rust version is pinned in
 [`rust-toolchain.toml`](rust-toolchain.toml), so `rustup` installs and selects
