@@ -21,13 +21,13 @@ ignore = [
   # binary.
   "RUSTSEC-2024-0370",
 
-  # zbus 5, which notify-rust (notifications) and secret-service, through
-  # keyring's Secret Service store (`secrets`), require on Linux. zbus 6
-  # folded these crates into itself as modules, which is the whole of what
-  # "unmaintained" means here - there is no known defect. As of
-  # notify-rust 4.18.2, secret-service 5.2.0 and
-  # zbus-secret-service-keyring-store 1.0.1, all three still require
-  # zbus `^5`, and the runtime does not use zbus directly. Delete when
+  # zbus 5, which secret-service, through keyring's Secret Service store
+  # (`secrets`), requires on Linux. zbus 6 folded these crates into itself
+  # as modules, which is the whole of what "unmaintained" means here -
+  # there is no known defect. notify-rust moved to zbus 6 in 4.19, but as of
+  # secret-service 5.2.0 and zbus-secret-service-keyring-store 1.0.1 both
+  # still require zbus `^5`, so for now the tree carries both, and the
+  # runtime does not use zbus directly. Delete when
   # `cargo tree -i zvariant --target all` comes back empty.
   #
   # zvariant is unmaintained; now `zbus::wire`.

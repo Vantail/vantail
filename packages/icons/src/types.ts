@@ -2,8 +2,9 @@
  * Shared types for `@vantail/icons`.
  *
  * Names are canonical Lucide kebab-case names pinned to the `lucide`
- * dependency in `package.json` (see `icons.ts`). No alternative spellings
- * are accepted: `house` works, `Home` and `HOUSE` do not.
+ * dependency in `package.json` (see `icons.ts`), plus every name an earlier
+ * release published that Lucide has since renamed (`renamedIcons`). No other
+ * spellings are accepted: `house` works, `Home` and `HOUSE` do not.
  */
 
 import type { IconNode as LucideIconNode } from "lucide";
@@ -15,10 +16,10 @@ import type { IconNode as LucideIconNode } from "lucide";
 export type IconNode = LucideIconNode;
 
 /**
- * Canonical icon names: every file-backed icon in the installed `lucide`
- * package. Generated — see `./icons.generated.js` (written by
- * `scripts/generate-icons.mjs`). No alternative spellings are accepted:
- * `house` works, `Home` and `HOUSE` do not.
+ * Icon names: every file-backed icon in the installed `lucide` package, plus
+ * published names Lucide has renamed since (`renamedIcons`). Generated — see
+ * `./icons.generated.js` (written by `scripts/generate-icons.mjs`). No other
+ * spellings are accepted: `house` works, `Home` and `HOUSE` do not.
  */
 export type { IconName } from "./icons.generated.js";
 

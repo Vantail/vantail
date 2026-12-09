@@ -1,7 +1,7 @@
 /**
  * Canonical icon registry: kebab-case name to Lucide artwork.
  *
- * GENERATED from lucide@1.64.0 — do not edit by hand.
+ * GENERATED from lucide@1.89.0 — do not edit by hand.
  * Regenerate with: pnpm --filter @vantail/icons run generate
  * Source of truth: dist/esm/icons/*.mjs in the installed lucide package
  * (filenames are canonical kebab-case names; files declare the artwork).
@@ -10,7 +10,6 @@ import {
   AArrowDown,
   AArrowUp,
   ALargeSmall,
-  Accessibility,
   Activity,
   Ad,
   AirVent,
@@ -54,6 +53,12 @@ import {
   Aperture,
   AppWindow,
   AppWindowMac,
+  AppWindowMacMinus,
+  AppWindowMacPlus,
+  AppWindowMacX,
+  AppWindowMinus,
+  AppWindowPlus,
+  AppWindowX,
   Apple,
   Archive,
   ArchiveArrowDown,
@@ -103,8 +108,17 @@ import {
   ArrowUpToLine,
   ArrowUpWideNarrow,
   ArrowUpZA,
+  ArrowsFromAxisDashedHorizontal,
+  ArrowsFromAxisDashedVertical,
+  ArrowsFromAxisHorizontal,
+  ArrowsFromAxisVertical,
+  ArrowsToAxisDashedHorizontal,
+  ArrowsToAxisDashedVertical,
+  ArrowsToAxisHorizontal,
+  ArrowsToAxisVertical,
   ArrowsUpFromLine,
   Asterisk,
+  Asterism,
   Astroid,
   AtSign,
   Atom,
@@ -121,11 +135,11 @@ import {
   Backpack,
   Bacon,
   Badge,
-  BadgeAlert,
   BadgeCent,
   BadgeCheck,
   BadgeDollarSign,
   BadgeEuro,
+  BadgeExclamationPoint,
   BadgeIndianRupee,
   BadgeInfo,
   BadgeJapaneseYen,
@@ -139,6 +153,7 @@ import {
   BadgeTurkishLira,
   BadgeX,
   BaggageClaim,
+  Balcony,
   BallWave,
   Balloon,
   Ban,
@@ -152,15 +167,18 @@ import {
   BanknoteX,
   Barcode,
   Barrel,
+  Baseball,
   Baseline,
+  Basketball,
   Bath,
   Battery,
   BatteryCharging,
+  BatteryExclamationPoint,
   BatteryFull,
   BatteryLow,
   BatteryMedium,
   BatteryPlus,
-  BatteryWarning,
+  BeachBall,
   Beaker,
   Bean,
   BeanOff,
@@ -185,7 +203,6 @@ import {
   BetweenVerticalEnd,
   BetweenVerticalStart,
   BicepsFlexed,
-  Bike,
   Binary,
   Binoculars,
   Biohazard,
@@ -206,13 +223,13 @@ import {
   BoneFracture,
   Book,
   BookA,
-  BookAlert,
   BookAudio,
   BookBookmark,
   BookCheck,
   BookCopy,
   BookDashed,
   BookDown,
+  BookExclamationPoint,
   BookHeadphones,
   BookHeart,
   BookImage,
@@ -238,14 +255,23 @@ import {
   BookmarkX,
   BoomBox,
   Bot,
+  BotCheck,
   BotMessageSquare,
+  BotMinus,
   BotOff,
+  BotPlus,
+  BotX,
   BottleWine,
   BowArrow,
+  BowlChopsticks,
+  Bowling,
   Box,
+  BoxDashed,
   Boxes,
   BoxesLinked,
+  BoxingGlove,
   Braces,
+  BracesSigma,
   Brackets,
   Brain,
   BrainCircuit,
@@ -270,6 +296,8 @@ import {
   Bug,
   BugOff,
   BugPlay,
+  BugStop,
+  BugX,
   Building,
   BuildingComplex,
   BuildingComplexPlus,
@@ -301,11 +329,14 @@ import {
   CalendarPlus,
   CalendarPlus2,
   CalendarRange,
+  CalendarRss,
   CalendarSearch,
   CalendarSync,
   CalendarX,
   CalendarX2,
   Calendars,
+  Camcorder,
+  CamcorderOff,
   Camera,
   CameraOff,
   Can,
@@ -315,6 +346,7 @@ import {
   CandyOff,
   Cannabis,
   CannabisOff,
+  Cap,
   Captions,
   CaptionsOff,
   Car,
@@ -323,6 +355,14 @@ import {
   CarTaxiFront,
   Caravan,
   CardSim,
+  CaretsFromAxisDashedHorizontal,
+  CaretsFromAxisDashedVertical,
+  CaretsFromAxisHorizontal,
+  CaretsFromAxisVertical,
+  CaretsToAxisDashedHorizontal,
+  CaretsToAxisDashedVertical,
+  CaretsToAxisHorizontal,
+  CaretsToAxisVertical,
   Carrot,
   Carton,
   CartonOff,
@@ -342,6 +382,7 @@ import {
   ChartBarDecreasing,
   ChartBarIncreasing,
   ChartBarStacked,
+  ChartBellCurve,
   ChartCandlestick,
   ChartColumn,
   ChartColumnBig,
@@ -364,6 +405,7 @@ import {
   Check,
   CheckCheck,
   CheckLine,
+  Cheese,
   ChefHat,
   Cherry,
   ChessBishop,
@@ -380,26 +422,38 @@ import {
   ChevronUp,
   ChevronsDown,
   ChevronsDownUp,
+  ChevronsDownUpOffset,
+  ChevronsFromAxisDashedHorizontal,
+  ChevronsFromAxisDashedVertical,
+  ChevronsFromAxisHorizontal,
+  ChevronsFromAxisVertical,
   ChevronsLeft,
   ChevronsLeftRight,
   ChevronsLeftRightEllipsis,
   ChevronsRight,
   ChevronsRightLeft,
+  ChevronsRightLeftOffset,
+  ChevronsToAxisDashedHorizontal,
+  ChevronsToAxisDashedVertical,
+  ChevronsToAxisHorizontal,
+  ChevronsToAxisVertical,
   ChevronsUp,
   ChevronsUpDown,
+  ChocolateBar,
   Church,
   Cigarette,
   CigaretteOff,
+  Cinema,
   Circle,
-  CircleAlert,
   CircleArrowDown,
+  CircleArrowDownLeftExit,
+  CircleArrowDownRightExit,
   CircleArrowLeft,
-  CircleArrowOutDownLeft,
-  CircleArrowOutDownRight,
-  CircleArrowOutUpLeft,
-  CircleArrowOutUpRight,
   CircleArrowRight,
   CircleArrowUp,
+  CircleArrowUpLeftExit,
+  CircleArrowUpRightExit,
+  CircleBounce,
   CircleCheck,
   CircleCheckBig,
   CircleChevronDown,
@@ -419,7 +473,9 @@ import {
   CircleEllipsis,
   CircleEqual,
   CircleEuro,
+  CircleExclamationPoint,
   CircleFadingArrowUp,
+  CircleFadingCheck,
   CircleFadingPlay,
   CircleFadingPlus,
   CircleGauge,
@@ -450,10 +506,12 @@ import {
   CircleLetterX,
   CircleLetterY,
   CircleLetterZ,
+  CircleList,
   CircleMinus,
   CircleOff,
   CirclePause,
   CirclePercent,
+  CirclePersonArmsSpread,
   CirclePile,
   CirclePlay,
   CirclePlus,
@@ -463,6 +521,7 @@ import {
   CircleSlash,
   CircleSlash2,
   CircleSmall,
+  CircleSpeedLines,
   CircleStar,
   CircleStop,
   CircleUser,
@@ -499,22 +558,22 @@ import {
   Clock7,
   Clock8,
   Clock9,
-  ClockAlert,
   ClockArrowDown,
   ClockArrowLeft,
   ClockArrowRight,
   ClockArrowUp,
   ClockCheck,
+  ClockExclamationPoint,
   ClockFading,
   ClockPlus,
   ClosedCaption,
   Cloud,
-  CloudAlert,
   CloudBackup,
   CloudCheck,
   CloudCog,
   CloudDownload,
   CloudDrizzle,
+  CloudExclamationPoint,
   CloudFog,
   CloudHail,
   CloudLightning,
@@ -537,6 +596,8 @@ import {
   Cog,
   Coins,
   Columns2,
+  Columns2PlusLeft,
+  Columns2PlusRight,
   Columns3,
   Columns3Cog,
   Columns4,
@@ -561,7 +622,6 @@ import {
   CopySlash,
   CopyX,
   Copyleft,
-  Copyright,
   CornerDownLeft,
   CornerDownRight,
   CornerLeftDown,
@@ -605,6 +665,9 @@ import {
   DecimalsArrowRight,
   Delete,
   Dessert,
+  DiagramFlowHorizontal,
+  DiagramFlowVertical,
+  DiagramSankey,
   Diameter,
   Diamond,
   DiamondMinus,
@@ -622,11 +685,13 @@ import {
   Disc2,
   Disc3,
   DiscAlbum,
+  DisplayPort,
   Divide,
   Dna,
   DnaOff,
   Dock,
   Dog,
+  Doghouse,
   DollarSign,
   Dome,
   Donut,
@@ -661,6 +726,7 @@ import {
   EighthNote,
   EighthNotes,
   Eject,
+  Elevator,
   Ellipse,
   Ellipsis,
   EllipsisVertical,
@@ -674,6 +740,7 @@ import {
   EthernetPort,
   Euro,
   EvCharger,
+  ExclamationMark,
   Expand,
   ExternalLink,
   Eye,
@@ -711,6 +778,7 @@ import {
   FileCode,
   FileCodeCorner,
   FileCog,
+  FileDatabase,
   FileDiff,
   FileDigit,
   FileDown,
@@ -741,6 +809,7 @@ import {
   FileSymlink,
   FileTerminal,
   FileText,
+  FileTextSparkles,
   FileType,
   FileTypeCorner,
   FileUp,
@@ -772,8 +841,6 @@ import {
   Flower,
   Flower2,
   Focus,
-  FoldHorizontal,
-  FoldVertical,
   Folder,
   FolderArchive,
   FolderBookmark,
@@ -792,11 +859,13 @@ import {
   FolderKey,
   FolderLock,
   FolderMinus,
+  FolderNetwork,
   FolderOpen,
   FolderOpenDot,
   FolderOutput,
   FolderPen,
   FolderPlus,
+  FolderPlusCorner,
   FolderRoot,
   FolderSearch,
   FolderSearch2,
@@ -808,6 +877,8 @@ import {
   FolderUsers,
   FolderX,
   Folders,
+  Football,
+  FootballHelmet,
   Footprints,
   Forklift,
   Form,
@@ -857,16 +928,22 @@ import {
   GlassWater,
   Glasses,
   Globe,
+  GlobeBan,
   GlobeCheck,
+  GlobeClock,
   GlobeCode,
   GlobeLock,
   GlobeOff,
+  GlobePlus,
   GlobeX,
   Goal,
+  GolfBall,
   Gpu,
   GraduationCap,
   Grape,
   GraphHub,
+  GraphPath,
+  GraphRing,
   GraphStar,
   Grid2x2,
   Grid2x2Check,
@@ -874,6 +951,10 @@ import {
   Grid2x2X,
   Grid3x2,
   Grid3x3,
+  Grid3x3Off,
+  GridLines,
+  GridLinesHorizontal,
+  GridLinesVertical,
   Grip,
   GripHorizontal,
   GripVertical,
@@ -893,8 +974,10 @@ import {
   HandHelping,
   HandMetal,
   HandPlatter,
+  HandTruck,
   Handbag,
   HandleBottomRight,
+  HandsFolded,
   Handshake,
   HardDrive,
   HardDriveDownload,
@@ -928,6 +1011,7 @@ import {
   Highlighter,
   HikingStick,
   HockeyStick,
+  Hole,
   Hop,
   HopOff,
   Hospital,
@@ -936,22 +1020,28 @@ import {
   Hourglass,
   HourglassCog,
   House,
+  HouseArrowLeft,
+  HouseArrowRight,
   HouseCog,
   HouseHeart,
   HousePlug,
   HousePlus,
+  HousePlusCenter,
   HouseWifi,
   Houses,
   IceCreamBowl,
   IceCreamCone,
+  IceSkate,
   IdCard,
   IdCardLanyard,
   Image,
   ImageDown,
+  ImageExclamationPoint,
   ImageMinus,
   ImageOff,
   ImagePlay,
   ImagePlus,
+  ImageSparkles,
   ImageUp,
   ImageUpscale,
   Images,
@@ -965,6 +1055,7 @@ import {
   IterationCcw,
   IterationCw,
   IvBag,
+  Jacket,
   JapaneseYen,
   Joystick,
   Kanban,
@@ -1006,6 +1097,7 @@ import {
   LayoutFreeform,
   LayoutGrid,
   LayoutGridCircles,
+  LayoutGridPlus,
   LayoutList,
   LayoutPanelLeft,
   LayoutPanelTop,
@@ -1059,8 +1151,12 @@ import {
   LineSquiggle,
   LineStyle,
   Link,
-  Link2,
-  Link2Off,
+  LinkBroken,
+  LinkHorizontal,
+  LinkHorizontalBroken,
+  LinkHorizontalOff,
+  LinkInterlocked,
+  LinkOff,
   List,
   ListCheck,
   ListChecks,
@@ -1085,6 +1181,7 @@ import {
   ListTree,
   ListVideo,
   ListX,
+  ListXCorner,
   Loader,
   LoaderCircle,
   LoaderPinwheel,
@@ -1106,16 +1203,18 @@ import {
   MailCheck,
   MailClock,
   MailDot,
+  MailExclamationPoint,
   MailMinus,
   MailOpen,
   MailPen,
   MailPlus,
   MailQuestionMark,
   MailSearch,
-  MailWarning,
+  MailSend,
   MailX,
   Mailbox,
   Mails,
+  Mango,
   Map,
   MapMinus,
   MapPin,
@@ -1133,6 +1232,13 @@ import {
   MapPinXInside,
   MapPinned,
   MapPlus,
+  Margin,
+  MarginBottom,
+  MarginHorizontal,
+  MarginLeft,
+  MarginRight,
+  MarginTop,
+  MarginVertical,
   Mars,
   MarsStroke,
   Martini,
@@ -1149,6 +1255,7 @@ import {
   MessageCircleCode,
   MessageCircleDashed,
   MessageCircleDashedCheck,
+  MessageCircleExclamationPoint,
   MessageCircleHeart,
   MessageCircleMore,
   MessageCircleOff,
@@ -1156,7 +1263,6 @@ import {
   MessageCircleQuestionMark,
   MessageCircleReply,
   MessageCircleText,
-  MessageCircleWarning,
   MessageCircleX,
   MessageSquare,
   MessageSquareCheck,
@@ -1164,6 +1270,7 @@ import {
   MessageSquareDashed,
   MessageSquareDiff,
   MessageSquareDot,
+  MessageSquareExclamationPoint,
   MessageSquareHeart,
   MessageSquareLock,
   MessageSquareMore,
@@ -1173,7 +1280,6 @@ import {
   MessageSquareReply,
   MessageSquareShare,
   MessageSquareText,
-  MessageSquareWarning,
   MessageSquareX,
   MessagesCircle,
   MessagesSquare,
@@ -1196,6 +1302,7 @@ import {
   MirrorRectangular,
   MirrorRound,
   Monitor,
+  MonitorActivity,
   MonitorCheck,
   MonitorCloud,
   MonitorCog,
@@ -1214,8 +1321,10 @@ import {
   MoonStar,
   Mop,
   MopSparkles,
+  Moped,
   Mosque,
   Motorbike,
+  MoundShovel,
   Mountain,
   MountainSnow,
   Mouse,
@@ -1244,13 +1353,14 @@ import {
   MoveUpRight,
   MoveVertical,
   Navigation,
-  Navigation2,
-  Navigation2Off,
   NavigationOff,
+  NavigationVertical,
+  NavigationVerticalOff,
   NepaliRupee,
   Network,
   Newspaper,
   Nfc,
+  NigerianNaira,
   NonBinary,
   Notebook,
   NotebookDot,
@@ -1263,23 +1373,28 @@ import {
   Nut,
   NutOff,
   Octagon,
-  OctagonAlert,
+  OctagonExclamationPoint,
   OctagonMinus,
   OctagonPause,
   OctagonX,
   Omega,
+  Opacity,
   Option,
   Orbit,
   Origami,
   Package,
   Package2,
+  PackageArrowBendUpLeft,
   PackageCheck,
   PackageMinus,
   PackageOpen,
+  PackagePen,
   PackagePlus,
+  PackageQuestionMark,
   PackageSearch,
   PackageX,
   PaintBucket,
+  PaintGun,
   PaintRoller,
   Paintbrush,
   PaintbrushVertical,
@@ -1328,7 +1443,20 @@ import {
   Pentagon,
   Percent,
   PerfumeBottle,
-  PersonStanding,
+  Person,
+  PersonArmsSpread,
+  PersonCycling,
+  PersonEllipse,
+  PersonHeight,
+  PersonRunning,
+  PersonSitting,
+  PersonSwimming,
+  PersonWalking,
+  PersonWalkingCane,
+  PersonWalkingStick,
+  PersonWheelchair,
+  PersonWheelchairMobility,
+  PersonsHoldingHands,
   Phi,
   PhilippinePeso,
   Phone,
@@ -1356,6 +1484,7 @@ import {
   Pizza,
   Plane,
   PlaneLanding,
+  PlaneOff,
   PlaneTakeoff,
   PlantPot,
   Play,
@@ -1386,6 +1515,7 @@ import {
   Puzzle,
   Pyramid,
   QrCode,
+  QuestionMark,
   Quote,
   Rabbit,
   Radar,
@@ -1413,7 +1543,10 @@ import {
   RectangleEllipsis,
   RectangleGoggles,
   RectangleHorizontal,
+  RectangleHorizontalPlay,
+  RectangleHorizontalPlus,
   RectangleVertical,
+  RectangleVerticalArrowDown,
   Recycle,
   Redo,
   Redo2,
@@ -1452,9 +1585,12 @@ import {
   RotateCwFadingClock,
   RotateCwSquare,
   Route,
+  RouteArrowRight,
   RouteOff,
   Router,
   Rows2,
+  Rows2PlusBottom,
+  Rows2PlusTop,
   Rows3,
   Rows4,
   Rss,
@@ -1496,13 +1632,15 @@ import {
   ScreenShare,
   ScreenShareOff,
   Screw,
+  Screwdriver,
   Scroll,
   ScrollText,
   Search,
-  SearchAlert,
   SearchCheck,
   SearchCode,
+  SearchExclamationPoint,
   SearchSlash,
+  SearchSparkles,
   SearchX,
   Section,
   Send,
@@ -1525,12 +1663,12 @@ import {
   Shell,
   ShelvingUnit,
   Shield,
-  ShieldAlert,
   ShieldBan,
   ShieldCheck,
   ShieldCog,
   ShieldCogCorner,
   ShieldEllipsis,
+  ShieldExclamationPoint,
   ShieldHalf,
   ShieldHouse,
   ShieldKeyhole,
@@ -1558,6 +1696,7 @@ import {
   Shrink,
   Shrub,
   Shuffle,
+  Shuttlecock,
   Sigma,
   Signal,
   SignalHigh,
@@ -1606,24 +1745,36 @@ import {
   Square,
   SquareActivity,
   SquareArrowDown,
+  SquareArrowDownEnter,
+  SquareArrowDownExit,
   SquareArrowDownLeft,
+  SquareArrowDownLeftEnter,
+  SquareArrowDownLeftExit,
   SquareArrowDownRight,
+  SquareArrowDownRightEnter,
+  SquareArrowDownRightExit,
   SquareArrowLeft,
-  SquareArrowOutDownLeft,
-  SquareArrowOutDownRight,
-  SquareArrowOutUpLeft,
-  SquareArrowOutUpRight,
+  SquareArrowLeftEnter,
+  SquareArrowLeftExit,
   SquareArrowRight,
   SquareArrowRightEnter,
   SquareArrowRightExit,
   SquareArrowUp,
+  SquareArrowUpEnter,
+  SquareArrowUpExit,
   SquareArrowUpLeft,
+  SquareArrowUpLeftEnter,
+  SquareArrowUpLeftExit,
   SquareArrowUpRight,
+  SquareArrowUpRightEnter,
+  SquareArrowUpRightExit,
   SquareAsterisk,
+  SquareAxisDashedHorizontal,
+  SquareAxisDashedVertical,
+  SquareAxisHorizontal,
+  SquareAxisVertical,
   SquareBookmark,
   SquareBottomDashedScissors,
-  SquareCenterlineDashedHorizontal,
-  SquareCenterlineDashedVertical,
   SquareChartGantt,
   SquareCheck,
   SquareCheckBig,
@@ -1642,6 +1793,7 @@ import {
   SquareDashedKanban,
   SquareDashedMousePointer,
   SquareDashedPlus,
+  SquareDashedSearch,
   SquareDashedText,
   SquareDashedTopSolid,
   SquareDashedX,
@@ -1682,10 +1834,18 @@ import {
   SquareLetterY,
   SquareLetterZ,
   SquareLibrary,
+  SquareList,
   SquareMenu,
   SquareMinus,
   SquareMousePointer,
   SquareOff,
+  SquarePadding,
+  SquarePaddingBottom,
+  SquarePaddingHorizontal,
+  SquarePaddingLeft,
+  SquarePaddingRight,
+  SquarePaddingTop,
+  SquarePaddingVertical,
   SquarePause,
   SquarePen,
   SquarePercent,
@@ -1693,6 +1853,7 @@ import {
   SquarePilcrow,
   SquarePlay,
   SquarePlus,
+  SquarePlusCorner,
   SquarePower,
   SquareRadical,
   SquareRoundCorner,
@@ -1700,14 +1861,21 @@ import {
   SquareSigma,
   SquareSlash,
   SquareSparkles,
-  SquareSplitHorizontal,
-  SquareSplitVertical,
   SquareSquare,
   SquareStack,
   SquareStar,
   SquareStop,
   SquareTerminal,
   SquareText,
+  SquareTextAlignBottomCenter,
+  SquareTextAlignBottomLeft,
+  SquareTextAlignBottomRight,
+  SquareTextAlignMiddleCenter,
+  SquareTextAlignMiddleLeft,
+  SquareTextAlignMiddleRight,
+  SquareTextAlignTopCenter,
+  SquareTextAlignTopLeft,
+  SquareTextAlignTopRight,
   SquareUser,
   SquareUserRound,
   SquareX,
@@ -1718,6 +1886,8 @@ import {
   Squircle,
   SquircleDashed,
   Squirrel,
+  StairsArrowDownLeft,
+  StairsArrowUpRight,
   Stamp,
   Star,
   StarCheck,
@@ -1726,6 +1896,7 @@ import {
   StarOff,
   StarPlus,
   StarX,
+  SteeringWheel,
   StepBack,
   StepForward,
   Stethoscope,
@@ -1742,6 +1913,13 @@ import {
   StretchHorizontal,
   StretchVertical,
   Strikethrough,
+  StrokeLineCapButt,
+  StrokeLineCapRound,
+  StrokeLineCapSquare,
+  StrokeLineJoinBevel,
+  StrokeLineJoinMiter,
+  StrokeLineJoinRound,
+  StrokeWidth,
   Subscript,
   Summary,
   Sun,
@@ -1766,6 +1944,7 @@ import {
   TableOfContents,
   TableProperties,
   TableRowsSplit,
+  TableTennis,
   Tablet,
   TabletSmartphone,
   Tablets,
@@ -1781,6 +1960,7 @@ import {
   Tangent,
   Target,
   Telescope,
+  TennisBall,
   Tent,
   TentTree,
   Terminal,
@@ -1797,6 +1977,7 @@ import {
   TextCursor,
   TextCursorInput,
   TextInitial,
+  TextPen,
   TextQuote,
   TextSearch,
   TextWrap,
@@ -1840,10 +2021,12 @@ import {
   Trailer,
   TrainFront,
   TrainFrontTunnel,
+  TrainHighSpeed,
   TrainTrack,
   TramFront,
   Transgender,
   Trash,
+  TrashLeaf,
   TrashOff,
   TreeDeciduous,
   TreePalm,
@@ -1853,11 +2036,9 @@ import {
   TrendingUp,
   TrendingUpDown,
   Triangle,
-  TriangleAlert,
   TriangleDashed,
+  TriangleExclamationPoint,
   TriangleRight,
-  TrianglesCenterlineDashedHorizontal,
-  TrianglesCenterlineDashedVertical,
   Trophy,
   Truck,
   TruckElectric,
@@ -1876,12 +2057,8 @@ import {
   Undo,
   Undo2,
   UndoDot,
-  UnfoldHorizontal,
-  UnfoldVertical,
   Ungroup,
   University,
-  Unlink,
-  Unlink2,
   Unplug,
   Upload,
   Usb,
@@ -1889,6 +2066,7 @@ import {
   User,
   UserCheck,
   UserCog,
+  UserExclamationPoint,
   UserGroup,
   UserKey,
   UserLock,
@@ -1898,7 +2076,9 @@ import {
   UserRound,
   UserRoundArrowLeft,
   UserRoundCheck,
+  UserRoundClock,
   UserRoundCog,
+  UserRoundExclamationPoint,
   UserRoundGroup,
   UserRoundKey,
   UserRoundMinus,
@@ -1907,6 +2087,7 @@ import {
   UserRoundSearch,
   UserRoundShield,
   UserRoundStar,
+  UserRoundStethoscope,
   UserRoundX,
   UserSearch,
   UserShield,
@@ -1951,6 +2132,7 @@ import {
   Wand,
   WandSparkles,
   Warehouse,
+  WarehouseWaves,
   WashingMachine,
   Watch,
   WavesArrowDown,
@@ -2009,6 +2191,11 @@ import {
 } from "lucide";
 import type { IconNode } from "lucide";
 
+/**
+ * Every name the registry answers to: each current Lucide icon, plus each
+ * name an earlier release published that Lucide has since renamed (see
+ * `renamedIcons`).
+ */
 export type IconName =
   | "a-arrow-down"
   | "a-arrow-up"
@@ -2057,10 +2244,17 @@ export type IconName =
   | "aperture"
   | "app-window"
   | "app-window-mac"
+  | "app-window-mac-minus"
+  | "app-window-mac-plus"
+  | "app-window-mac-x"
+  | "app-window-minus"
+  | "app-window-plus"
+  | "app-window-x"
   | "apple"
   | "archive"
   | "archive-arrow-down"
   | "archive-arrow-up"
+  | "archive-restore"
   | "archive-x"
   | "armchair"
   | "armenian-dram"
@@ -2106,8 +2300,17 @@ export type IconName =
   | "arrow-up-to-line"
   | "arrow-up-wide-narrow"
   | "arrow-up-z-a"
+  | "arrows-from-axis-dashed-horizontal"
+  | "arrows-from-axis-dashed-vertical"
+  | "arrows-from-axis-horizontal"
+  | "arrows-from-axis-vertical"
+  | "arrows-to-axis-dashed-horizontal"
+  | "arrows-to-axis-dashed-vertical"
+  | "arrows-to-axis-horizontal"
+  | "arrows-to-axis-vertical"
   | "arrows-up-from-line"
   | "asterisk"
+  | "asterism"
   | "astroid"
   | "at-sign"
   | "atom"
@@ -2129,6 +2332,7 @@ export type IconName =
   | "badge-check"
   | "badge-dollar-sign"
   | "badge-euro"
+  | "badge-exclamation-point"
   | "badge-indian-rupee"
   | "badge-info"
   | "badge-japanese-yen"
@@ -2142,6 +2346,7 @@ export type IconName =
   | "badge-turkish-lira"
   | "badge-x"
   | "baggage-claim"
+  | "balcony"
   | "ball-wave"
   | "balloon"
   | "ban"
@@ -2155,15 +2360,19 @@ export type IconName =
   | "banknote-x"
   | "barcode"
   | "barrel"
+  | "baseball"
   | "baseline"
+  | "basketball"
   | "bath"
   | "battery"
   | "battery-charging"
+  | "battery-exclamation-point"
   | "battery-full"
   | "battery-low"
   | "battery-medium"
   | "battery-plus"
   | "battery-warning"
+  | "beach-ball"
   | "beaker"
   | "bean"
   | "bean-off"
@@ -2203,6 +2412,7 @@ export type IconName =
   | "bluetooth-connected"
   | "bluetooth-off"
   | "bluetooth-searching"
+  | "bold"
   | "bolt"
   | "bomb"
   | "bone"
@@ -2216,6 +2426,7 @@ export type IconName =
   | "book-copy"
   | "book-dashed"
   | "book-down"
+  | "book-exclamation-point"
   | "book-headphones"
   | "book-heart"
   | "book-image"
@@ -2241,14 +2452,23 @@ export type IconName =
   | "bookmark-x"
   | "boom-box"
   | "bot"
+  | "bot-check"
   | "bot-message-square"
+  | "bot-minus"
   | "bot-off"
+  | "bot-plus"
+  | "bot-x"
   | "bottle-wine"
   | "bow-arrow"
+  | "bowl-chopsticks"
+  | "bowling"
   | "box"
+  | "box-dashed"
   | "boxes"
   | "boxes-linked"
+  | "boxing-glove"
   | "braces"
+  | "braces-sigma"
   | "brackets"
   | "brain"
   | "brain-circuit"
@@ -2273,6 +2493,8 @@ export type IconName =
   | "bug"
   | "bug-off"
   | "bug-play"
+  | "bug-stop"
+  | "bug-x"
   | "building"
   | "building-complex"
   | "building-complex-plus"
@@ -2304,11 +2526,14 @@ export type IconName =
   | "calendar-plus"
   | "calendar-plus-2"
   | "calendar-range"
+  | "calendar-rss"
   | "calendar-search"
   | "calendar-sync"
   | "calendar-x"
   | "calendar-x-2"
   | "calendars"
+  | "camcorder"
+  | "camcorder-off"
   | "camera"
   | "camera-off"
   | "can"
@@ -2318,6 +2543,7 @@ export type IconName =
   | "candy-off"
   | "cannabis"
   | "cannabis-off"
+  | "cap"
   | "captions"
   | "captions-off"
   | "car"
@@ -2326,6 +2552,14 @@ export type IconName =
   | "car-taxi-front"
   | "caravan"
   | "card-sim"
+  | "carets-from-axis-dashed-horizontal"
+  | "carets-from-axis-dashed-vertical"
+  | "carets-from-axis-horizontal"
+  | "carets-from-axis-vertical"
+  | "carets-to-axis-dashed-horizontal"
+  | "carets-to-axis-dashed-vertical"
+  | "carets-to-axis-horizontal"
+  | "carets-to-axis-vertical"
   | "carrot"
   | "carton"
   | "carton-off"
@@ -2345,6 +2579,7 @@ export type IconName =
   | "chart-bar-decreasing"
   | "chart-bar-increasing"
   | "chart-bar-stacked"
+  | "chart-bell-curve"
   | "chart-candlestick"
   | "chart-column"
   | "chart-column-big"
@@ -2367,6 +2602,7 @@ export type IconName =
   | "check"
   | "check-check"
   | "check-line"
+  | "cheese"
   | "chef-hat"
   | "cherry"
   | "chess-bishop"
@@ -2383,19 +2619,33 @@ export type IconName =
   | "chevron-up"
   | "chevrons-down"
   | "chevrons-down-up"
+  | "chevrons-down-up-offset"
+  | "chevrons-from-axis-dashed-horizontal"
+  | "chevrons-from-axis-dashed-vertical"
+  | "chevrons-from-axis-horizontal"
+  | "chevrons-from-axis-vertical"
   | "chevrons-left"
   | "chevrons-left-right"
   | "chevrons-left-right-ellipsis"
   | "chevrons-right"
   | "chevrons-right-left"
+  | "chevrons-right-left-offset"
+  | "chevrons-to-axis-dashed-horizontal"
+  | "chevrons-to-axis-dashed-vertical"
+  | "chevrons-to-axis-horizontal"
+  | "chevrons-to-axis-vertical"
   | "chevrons-up"
   | "chevrons-up-down"
+  | "chocolate-bar"
   | "church"
   | "cigarette"
   | "cigarette-off"
+  | "cinema"
   | "circle"
   | "circle-alert"
   | "circle-arrow-down"
+  | "circle-arrow-down-left-exit"
+  | "circle-arrow-down-right-exit"
   | "circle-arrow-left"
   | "circle-arrow-out-down-left"
   | "circle-arrow-out-down-right"
@@ -2403,6 +2653,9 @@ export type IconName =
   | "circle-arrow-out-up-right"
   | "circle-arrow-right"
   | "circle-arrow-up"
+  | "circle-arrow-up-left-exit"
+  | "circle-arrow-up-right-exit"
+  | "circle-bounce"
   | "circle-check"
   | "circle-check-big"
   | "circle-chevron-down"
@@ -2422,7 +2675,9 @@ export type IconName =
   | "circle-ellipsis"
   | "circle-equal"
   | "circle-euro"
+  | "circle-exclamation-point"
   | "circle-fading-arrow-up"
+  | "circle-fading-check"
   | "circle-fading-play"
   | "circle-fading-plus"
   | "circle-gauge"
@@ -2453,10 +2708,14 @@ export type IconName =
   | "circle-letter-x"
   | "circle-letter-y"
   | "circle-letter-z"
+  | "circle-list"
   | "circle-minus"
   | "circle-off"
+  | "circle-parking"
+  | "circle-parking-off"
   | "circle-pause"
   | "circle-percent"
+  | "circle-person-arms-spread"
   | "circle-pile"
   | "circle-play"
   | "circle-plus"
@@ -2466,6 +2725,7 @@ export type IconName =
   | "circle-slash"
   | "circle-slash-2"
   | "circle-small"
+  | "circle-speed-lines"
   | "circle-star"
   | "circle-stop"
   | "circle-user"
@@ -2508,6 +2768,7 @@ export type IconName =
   | "clock-arrow-right"
   | "clock-arrow-up"
   | "clock-check"
+  | "clock-exclamation-point"
   | "clock-fading"
   | "clock-plus"
   | "closed-caption"
@@ -2518,6 +2779,7 @@ export type IconName =
   | "cloud-cog"
   | "cloud-download"
   | "cloud-drizzle"
+  | "cloud-exclamation-point"
   | "cloud-fog"
   | "cloud-hail"
   | "cloud-lightning"
@@ -2540,6 +2802,8 @@ export type IconName =
   | "cog"
   | "coins"
   | "columns-2"
+  | "columns-2-plus-left"
+  | "columns-2-plus-right"
   | "columns-3"
   | "columns-3-cog"
   | "columns-4"
@@ -2608,6 +2872,9 @@ export type IconName =
   | "decimals-arrow-right"
   | "delete"
   | "dessert"
+  | "diagram-flow-horizontal"
+  | "diagram-flow-vertical"
+  | "diagram-sankey"
   | "diameter"
   | "diamond"
   | "diamond-minus"
@@ -2625,11 +2892,13 @@ export type IconName =
   | "disc-2"
   | "disc-3"
   | "disc-album"
+  | "display-port"
   | "divide"
   | "dna"
   | "dna-off"
   | "dock"
   | "dog"
+  | "doghouse"
   | "dollar-sign"
   | "dome"
   | "donut"
@@ -2664,6 +2933,7 @@ export type IconName =
   | "eighth-note"
   | "eighth-notes"
   | "eject"
+  | "elevator"
   | "ellipse"
   | "ellipsis"
   | "ellipsis-vertical"
@@ -2677,6 +2947,7 @@ export type IconName =
   | "ethernet-port"
   | "euro"
   | "ev-charger"
+  | "exclamation-mark"
   | "expand"
   | "external-link"
   | "eye"
@@ -2714,6 +2985,7 @@ export type IconName =
   | "file-code"
   | "file-code-corner"
   | "file-cog"
+  | "file-database"
   | "file-diff"
   | "file-digit"
   | "file-down"
@@ -2744,6 +3016,7 @@ export type IconName =
   | "file-symlink"
   | "file-terminal"
   | "file-text"
+  | "file-text-sparkles"
   | "file-type"
   | "file-type-corner"
   | "file-up"
@@ -2795,11 +3068,13 @@ export type IconName =
   | "folder-key"
   | "folder-lock"
   | "folder-minus"
+  | "folder-network"
   | "folder-open"
   | "folder-open-dot"
   | "folder-output"
   | "folder-pen"
   | "folder-plus"
+  | "folder-plus-corner"
   | "folder-root"
   | "folder-search"
   | "folder-search-2"
@@ -2811,6 +3086,8 @@ export type IconName =
   | "folder-users"
   | "folder-x"
   | "folders"
+  | "football"
+  | "football-helmet"
   | "footprints"
   | "forklift"
   | "form"
@@ -2860,16 +3137,22 @@ export type IconName =
   | "glass-water"
   | "glasses"
   | "globe"
+  | "globe-ban"
   | "globe-check"
+  | "globe-clock"
   | "globe-code"
   | "globe-lock"
   | "globe-off"
+  | "globe-plus"
   | "globe-x"
   | "goal"
+  | "golf-ball"
   | "gpu"
   | "graduation-cap"
   | "grape"
   | "graph-hub"
+  | "graph-path"
+  | "graph-ring"
   | "graph-star"
   | "grid-2x2"
   | "grid-2x2-check"
@@ -2877,6 +3160,10 @@ export type IconName =
   | "grid-2x2-x"
   | "grid-3x2"
   | "grid-3x3"
+  | "grid-3x3-off"
+  | "grid-lines"
+  | "grid-lines-horizontal"
+  | "grid-lines-vertical"
   | "grip"
   | "grip-horizontal"
   | "grip-vertical"
@@ -2896,8 +3183,10 @@ export type IconName =
   | "hand-helping"
   | "hand-metal"
   | "hand-platter"
+  | "hand-truck"
   | "handbag"
   | "handle-bottom-right"
+  | "hands-folded"
   | "handshake"
   | "hard-drive"
   | "hard-drive-download"
@@ -2908,6 +3197,7 @@ export type IconName =
   | "haze"
   | "hd"
   | "hdmi-port"
+  | "heading"
   | "heading-1"
   | "heading-2"
   | "heading-3"
@@ -2931,6 +3221,7 @@ export type IconName =
   | "highlighter"
   | "hiking-stick"
   | "hockey-stick"
+  | "hole"
   | "hop"
   | "hop-off"
   | "hospital"
@@ -2939,22 +3230,28 @@ export type IconName =
   | "hourglass"
   | "hourglass-cog"
   | "house"
+  | "house-arrow-left"
+  | "house-arrow-right"
   | "house-cog"
   | "house-heart"
   | "house-plug"
   | "house-plus"
+  | "house-plus-center"
   | "house-wifi"
   | "houses"
   | "ice-cream-bowl"
   | "ice-cream-cone"
+  | "ice-skate"
   | "id-card"
   | "id-card-lanyard"
   | "image"
   | "image-down"
+  | "image-exclamation-point"
   | "image-minus"
   | "image-off"
   | "image-play"
   | "image-plus"
+  | "image-sparkles"
   | "image-up"
   | "image-upscale"
   | "images"
@@ -2968,6 +3265,7 @@ export type IconName =
   | "iteration-ccw"
   | "iteration-cw"
   | "iv-bag"
+  | "jacket"
   | "japanese-yen"
   | "joystick"
   | "kanban"
@@ -3009,6 +3307,7 @@ export type IconName =
   | "layout-freeform"
   | "layout-grid"
   | "layout-grid-circles"
+  | "layout-grid-plus"
   | "layout-list"
   | "layout-panel-left"
   | "layout-panel-top"
@@ -3064,6 +3363,12 @@ export type IconName =
   | "link"
   | "link-2"
   | "link-2-off"
+  | "link-broken"
+  | "link-horizontal"
+  | "link-horizontal-broken"
+  | "link-horizontal-off"
+  | "link-interlocked"
+  | "link-off"
   | "list"
   | "list-check"
   | "list-checks"
@@ -3088,6 +3393,7 @@ export type IconName =
   | "list-tree"
   | "list-video"
   | "list-x"
+  | "list-x-corner"
   | "loader"
   | "loader-circle"
   | "loader-pinwheel"
@@ -3109,16 +3415,19 @@ export type IconName =
   | "mail-check"
   | "mail-clock"
   | "mail-dot"
+  | "mail-exclamation-point"
   | "mail-minus"
   | "mail-open"
   | "mail-pen"
   | "mail-plus"
   | "mail-question-mark"
   | "mail-search"
+  | "mail-send"
   | "mail-warning"
   | "mail-x"
   | "mailbox"
   | "mails"
+  | "mango"
   | "map"
   | "map-minus"
   | "map-pin"
@@ -3136,6 +3445,13 @@ export type IconName =
   | "map-pin-x-inside"
   | "map-pinned"
   | "map-plus"
+  | "margin"
+  | "margin-bottom"
+  | "margin-horizontal"
+  | "margin-left"
+  | "margin-right"
+  | "margin-top"
+  | "margin-vertical"
   | "mars"
   | "mars-stroke"
   | "martini"
@@ -3152,6 +3468,7 @@ export type IconName =
   | "message-circle-code"
   | "message-circle-dashed"
   | "message-circle-dashed-check"
+  | "message-circle-exclamation-point"
   | "message-circle-heart"
   | "message-circle-more"
   | "message-circle-off"
@@ -3167,6 +3484,7 @@ export type IconName =
   | "message-square-dashed"
   | "message-square-diff"
   | "message-square-dot"
+  | "message-square-exclamation-point"
   | "message-square-heart"
   | "message-square-lock"
   | "message-square-more"
@@ -3199,6 +3517,7 @@ export type IconName =
   | "mirror-rectangular"
   | "mirror-round"
   | "monitor"
+  | "monitor-activity"
   | "monitor-check"
   | "monitor-cloud"
   | "monitor-cog"
@@ -3217,8 +3536,10 @@ export type IconName =
   | "moon-star"
   | "mop"
   | "mop-sparkles"
+  | "moped"
   | "mosque"
   | "motorbike"
+  | "mound-shovel"
   | "mountain"
   | "mountain-snow"
   | "mouse"
@@ -3246,14 +3567,21 @@ export type IconName =
   | "move-up-left"
   | "move-up-right"
   | "move-vertical"
+  | "music"
+  | "music-2"
+  | "music-3"
+  | "music-4"
   | "navigation"
   | "navigation-2"
   | "navigation-2-off"
   | "navigation-off"
+  | "navigation-vertical"
+  | "navigation-vertical-off"
   | "nepali-rupee"
   | "network"
   | "newspaper"
   | "nfc"
+  | "nigerian-naira"
   | "non-binary"
   | "notebook"
   | "notebook-dot"
@@ -3267,22 +3595,28 @@ export type IconName =
   | "nut-off"
   | "octagon"
   | "octagon-alert"
+  | "octagon-exclamation-point"
   | "octagon-minus"
   | "octagon-pause"
   | "octagon-x"
   | "omega"
+  | "opacity"
   | "option"
   | "orbit"
   | "origami"
   | "package"
   | "package-2"
+  | "package-arrow-bend-up-left"
   | "package-check"
   | "package-minus"
   | "package-open"
+  | "package-pen"
   | "package-plus"
+  | "package-question-mark"
   | "package-search"
   | "package-x"
   | "paint-bucket"
+  | "paint-gun"
   | "paint-roller"
   | "paintbrush"
   | "paintbrush-vertical"
@@ -3331,7 +3665,21 @@ export type IconName =
   | "pentagon"
   | "percent"
   | "perfume-bottle"
+  | "person"
+  | "person-arms-spread"
+  | "person-cycling"
+  | "person-ellipse"
+  | "person-height"
+  | "person-running"
+  | "person-sitting"
   | "person-standing"
+  | "person-swimming"
+  | "person-walking"
+  | "person-walking-cane"
+  | "person-walking-stick"
+  | "person-wheelchair"
+  | "person-wheelchair-mobility"
+  | "persons-holding-hands"
   | "phi"
   | "philippine-peso"
   | "phone"
@@ -3359,6 +3707,7 @@ export type IconName =
   | "pizza"
   | "plane"
   | "plane-landing"
+  | "plane-off"
   | "plane-takeoff"
   | "plant-pot"
   | "play"
@@ -3389,6 +3738,7 @@ export type IconName =
   | "puzzle"
   | "pyramid"
   | "qr-code"
+  | "question-mark"
   | "quote"
   | "rabbit"
   | "radar"
@@ -3416,7 +3766,10 @@ export type IconName =
   | "rectangle-ellipsis"
   | "rectangle-goggles"
   | "rectangle-horizontal"
+  | "rectangle-horizontal-play"
+  | "rectangle-horizontal-plus"
   | "rectangle-vertical"
+  | "rectangle-vertical-arrow-down"
   | "recycle"
   | "redo"
   | "redo-2"
@@ -3455,9 +3808,12 @@ export type IconName =
   | "rotate-cw-fading-clock"
   | "rotate-cw-square"
   | "route"
+  | "route-arrow-right"
   | "route-off"
   | "router"
   | "rows-2"
+  | "rows-2-plus-bottom"
+  | "rows-2-plus-top"
   | "rows-3"
   | "rows-4"
   | "rss"
@@ -3499,13 +3855,16 @@ export type IconName =
   | "screen-share"
   | "screen-share-off"
   | "screw"
+  | "screwdriver"
   | "scroll"
   | "scroll-text"
   | "search"
   | "search-alert"
   | "search-check"
   | "search-code"
+  | "search-exclamation-point"
   | "search-slash"
+  | "search-sparkles"
   | "search-x"
   | "section"
   | "send"
@@ -3534,6 +3893,7 @@ export type IconName =
   | "shield-cog"
   | "shield-cog-corner"
   | "shield-ellipsis"
+  | "shield-exclamation-point"
   | "shield-half"
   | "shield-house"
   | "shield-keyhole"
@@ -3561,6 +3921,7 @@ export type IconName =
   | "shrink"
   | "shrub"
   | "shuffle"
+  | "shuttlecock"
   | "sigma"
   | "signal"
   | "signal-high"
@@ -3609,9 +3970,17 @@ export type IconName =
   | "square"
   | "square-activity"
   | "square-arrow-down"
+  | "square-arrow-down-enter"
+  | "square-arrow-down-exit"
   | "square-arrow-down-left"
+  | "square-arrow-down-left-enter"
+  | "square-arrow-down-left-exit"
   | "square-arrow-down-right"
+  | "square-arrow-down-right-enter"
+  | "square-arrow-down-right-exit"
   | "square-arrow-left"
+  | "square-arrow-left-enter"
+  | "square-arrow-left-exit"
   | "square-arrow-out-down-left"
   | "square-arrow-out-down-right"
   | "square-arrow-out-up-left"
@@ -3620,9 +3989,19 @@ export type IconName =
   | "square-arrow-right-enter"
   | "square-arrow-right-exit"
   | "square-arrow-up"
+  | "square-arrow-up-enter"
+  | "square-arrow-up-exit"
   | "square-arrow-up-left"
+  | "square-arrow-up-left-enter"
+  | "square-arrow-up-left-exit"
   | "square-arrow-up-right"
+  | "square-arrow-up-right-enter"
+  | "square-arrow-up-right-exit"
   | "square-asterisk"
+  | "square-axis-dashed-horizontal"
+  | "square-axis-dashed-vertical"
+  | "square-axis-horizontal"
+  | "square-axis-vertical"
   | "square-bookmark"
   | "square-bottom-dashed-scissors"
   | "square-centerline-dashed-horizontal"
@@ -3645,6 +4024,7 @@ export type IconName =
   | "square-dashed-kanban"
   | "square-dashed-mouse-pointer"
   | "square-dashed-plus"
+  | "square-dashed-search"
   | "square-dashed-text"
   | "square-dashed-top-solid"
   | "square-dashed-x"
@@ -3685,10 +4065,21 @@ export type IconName =
   | "square-letter-y"
   | "square-letter-z"
   | "square-library"
+  | "square-list"
+  | "square-m"
   | "square-menu"
   | "square-minus"
   | "square-mouse-pointer"
   | "square-off"
+  | "square-padding"
+  | "square-padding-bottom"
+  | "square-padding-horizontal"
+  | "square-padding-left"
+  | "square-padding-right"
+  | "square-padding-top"
+  | "square-padding-vertical"
+  | "square-parking"
+  | "square-parking-off"
   | "square-pause"
   | "square-pen"
   | "square-percent"
@@ -3696,6 +4087,7 @@ export type IconName =
   | "square-pilcrow"
   | "square-play"
   | "square-plus"
+  | "square-plus-corner"
   | "square-power"
   | "square-radical"
   | "square-round-corner"
@@ -3711,6 +4103,15 @@ export type IconName =
   | "square-stop"
   | "square-terminal"
   | "square-text"
+  | "square-text-align-bottom-center"
+  | "square-text-align-bottom-left"
+  | "square-text-align-bottom-right"
+  | "square-text-align-middle-center"
+  | "square-text-align-middle-left"
+  | "square-text-align-middle-right"
+  | "square-text-align-top-center"
+  | "square-text-align-top-left"
+  | "square-text-align-top-right"
   | "square-user"
   | "square-user-round"
   | "square-x"
@@ -3721,6 +4122,8 @@ export type IconName =
   | "squircle"
   | "squircle-dashed"
   | "squirrel"
+  | "stairs-arrow-down-left"
+  | "stairs-arrow-up-right"
   | "stamp"
   | "star"
   | "star-check"
@@ -3729,6 +4132,7 @@ export type IconName =
   | "star-off"
   | "star-plus"
   | "star-x"
+  | "steering-wheel"
   | "step-back"
   | "step-forward"
   | "stethoscope"
@@ -3745,6 +4149,13 @@ export type IconName =
   | "stretch-horizontal"
   | "stretch-vertical"
   | "strikethrough"
+  | "stroke-line-cap-butt"
+  | "stroke-line-cap-round"
+  | "stroke-line-cap-square"
+  | "stroke-line-join-bevel"
+  | "stroke-line-join-miter"
+  | "stroke-line-join-round"
+  | "stroke-width"
   | "subscript"
   | "summary"
   | "sun"
@@ -3769,6 +4180,7 @@ export type IconName =
   | "table-of-contents"
   | "table-properties"
   | "table-rows-split"
+  | "table-tennis"
   | "tablet"
   | "tablet-smartphone"
   | "tablets"
@@ -3784,6 +4196,7 @@ export type IconName =
   | "tangent"
   | "target"
   | "telescope"
+  | "tennis-ball"
   | "tent"
   | "tent-tree"
   | "terminal"
@@ -3800,6 +4213,7 @@ export type IconName =
   | "text-cursor"
   | "text-cursor-input"
   | "text-initial"
+  | "text-pen"
   | "text-quote"
   | "text-search"
   | "text-wrap"
@@ -3843,10 +4257,12 @@ export type IconName =
   | "trailer"
   | "train-front"
   | "train-front-tunnel"
+  | "train-high-speed"
   | "train-track"
   | "tram-front"
   | "transgender"
   | "trash"
+  | "trash-leaf"
   | "trash-off"
   | "tree-deciduous"
   | "tree-palm"
@@ -3858,6 +4274,7 @@ export type IconName =
   | "triangle"
   | "triangle-alert"
   | "triangle-dashed"
+  | "triangle-exclamation-point"
   | "triangle-right"
   | "triangles-centerline-dashed-horizontal"
   | "triangles-centerline-dashed-vertical"
@@ -3892,6 +4309,7 @@ export type IconName =
   | "user"
   | "user-check"
   | "user-cog"
+  | "user-exclamation-point"
   | "user-group"
   | "user-key"
   | "user-lock"
@@ -3901,7 +4319,9 @@ export type IconName =
   | "user-round"
   | "user-round-arrow-left"
   | "user-round-check"
+  | "user-round-clock"
   | "user-round-cog"
+  | "user-round-exclamation-point"
   | "user-round-group"
   | "user-round-key"
   | "user-round-minus"
@@ -3910,6 +4330,7 @@ export type IconName =
   | "user-round-search"
   | "user-round-shield"
   | "user-round-star"
+  | "user-round-stethoscope"
   | "user-round-x"
   | "user-search"
   | "user-shield"
@@ -3954,6 +4375,7 @@ export type IconName =
   | "wand"
   | "wand-sparkles"
   | "warehouse"
+  | "warehouse-waves"
   | "washing-machine"
   | "watch"
   | "waves-arrow-down"
@@ -4014,7 +4436,7 @@ export const icons: Record<IconName, IconNode> = {
   "a-arrow-down": AArrowDown,
   "a-arrow-up": AArrowUp,
   "a-large-small": ALargeSmall,
-  "accessibility": Accessibility,
+  "accessibility": PersonWheelchairMobility,
   "activity": Activity,
   "ad": Ad,
   "air-vent": AirVent,
@@ -4058,10 +4480,17 @@ export const icons: Record<IconName, IconNode> = {
   "aperture": Aperture,
   "app-window": AppWindow,
   "app-window-mac": AppWindowMac,
+  "app-window-mac-minus": AppWindowMacMinus,
+  "app-window-mac-plus": AppWindowMacPlus,
+  "app-window-mac-x": AppWindowMacX,
+  "app-window-minus": AppWindowMinus,
+  "app-window-plus": AppWindowPlus,
+  "app-window-x": AppWindowX,
   "apple": Apple,
   "archive": Archive,
   "archive-arrow-down": ArchiveArrowDown,
   "archive-arrow-up": ArchiveArrowUp,
+  "archive-restore": ArchiveArrowUp,
   "archive-x": ArchiveX,
   "armchair": Armchair,
   "armenian-dram": ArmenianDram,
@@ -4107,8 +4536,17 @@ export const icons: Record<IconName, IconNode> = {
   "arrow-up-to-line": ArrowUpToLine,
   "arrow-up-wide-narrow": ArrowUpWideNarrow,
   "arrow-up-z-a": ArrowUpZA,
+  "arrows-from-axis-dashed-horizontal": ArrowsFromAxisDashedHorizontal,
+  "arrows-from-axis-dashed-vertical": ArrowsFromAxisDashedVertical,
+  "arrows-from-axis-horizontal": ArrowsFromAxisHorizontal,
+  "arrows-from-axis-vertical": ArrowsFromAxisVertical,
+  "arrows-to-axis-dashed-horizontal": ArrowsToAxisDashedHorizontal,
+  "arrows-to-axis-dashed-vertical": ArrowsToAxisDashedVertical,
+  "arrows-to-axis-horizontal": ArrowsToAxisHorizontal,
+  "arrows-to-axis-vertical": ArrowsToAxisVertical,
   "arrows-up-from-line": ArrowsUpFromLine,
   "asterisk": Asterisk,
+  "asterism": Asterism,
   "astroid": Astroid,
   "at-sign": AtSign,
   "atom": Atom,
@@ -4125,11 +4563,12 @@ export const icons: Record<IconName, IconNode> = {
   "backpack": Backpack,
   "bacon": Bacon,
   "badge": Badge,
-  "badge-alert": BadgeAlert,
+  "badge-alert": BadgeExclamationPoint,
   "badge-cent": BadgeCent,
   "badge-check": BadgeCheck,
   "badge-dollar-sign": BadgeDollarSign,
   "badge-euro": BadgeEuro,
+  "badge-exclamation-point": BadgeExclamationPoint,
   "badge-indian-rupee": BadgeIndianRupee,
   "badge-info": BadgeInfo,
   "badge-japanese-yen": BadgeJapaneseYen,
@@ -4143,6 +4582,7 @@ export const icons: Record<IconName, IconNode> = {
   "badge-turkish-lira": BadgeTurkishLira,
   "badge-x": BadgeX,
   "baggage-claim": BaggageClaim,
+  "balcony": Balcony,
   "ball-wave": BallWave,
   "balloon": Balloon,
   "ban": Ban,
@@ -4156,15 +4596,19 @@ export const icons: Record<IconName, IconNode> = {
   "banknote-x": BanknoteX,
   "barcode": Barcode,
   "barrel": Barrel,
+  "baseball": Baseball,
   "baseline": Baseline,
+  "basketball": Basketball,
   "bath": Bath,
   "battery": Battery,
   "battery-charging": BatteryCharging,
+  "battery-exclamation-point": BatteryExclamationPoint,
   "battery-full": BatteryFull,
   "battery-low": BatteryLow,
   "battery-medium": BatteryMedium,
   "battery-plus": BatteryPlus,
-  "battery-warning": BatteryWarning,
+  "battery-warning": BatteryExclamationPoint,
+  "beach-ball": BeachBall,
   "beaker": Beaker,
   "bean": Bean,
   "bean-off": BeanOff,
@@ -4189,7 +4633,7 @@ export const icons: Record<IconName, IconNode> = {
   "between-vertical-end": BetweenVerticalEnd,
   "between-vertical-start": BetweenVerticalStart,
   "biceps-flexed": BicepsFlexed,
-  "bike": Bike,
+  "bike": PersonCycling,
   "binary": Binary,
   "binoculars": Binoculars,
   "biohazard": Biohazard,
@@ -4204,19 +4648,21 @@ export const icons: Record<IconName, IconNode> = {
   "bluetooth-connected": BluetoothConnected,
   "bluetooth-off": BluetoothOff,
   "bluetooth-searching": BluetoothSearching,
+  "bold": LetterB,
   "bolt": Bolt,
   "bomb": Bomb,
   "bone": Bone,
   "bone-fracture": BoneFracture,
   "book": Book,
   "book-a": BookA,
-  "book-alert": BookAlert,
+  "book-alert": BookExclamationPoint,
   "book-audio": BookAudio,
   "book-bookmark": BookBookmark,
   "book-check": BookCheck,
   "book-copy": BookCopy,
   "book-dashed": BookDashed,
   "book-down": BookDown,
+  "book-exclamation-point": BookExclamationPoint,
   "book-headphones": BookHeadphones,
   "book-heart": BookHeart,
   "book-image": BookImage,
@@ -4242,14 +4688,23 @@ export const icons: Record<IconName, IconNode> = {
   "bookmark-x": BookmarkX,
   "boom-box": BoomBox,
   "bot": Bot,
+  "bot-check": BotCheck,
   "bot-message-square": BotMessageSquare,
+  "bot-minus": BotMinus,
   "bot-off": BotOff,
+  "bot-plus": BotPlus,
+  "bot-x": BotX,
   "bottle-wine": BottleWine,
   "bow-arrow": BowArrow,
+  "bowl-chopsticks": BowlChopsticks,
+  "bowling": Bowling,
   "box": Box,
+  "box-dashed": BoxDashed,
   "boxes": Boxes,
   "boxes-linked": BoxesLinked,
+  "boxing-glove": BoxingGlove,
   "braces": Braces,
+  "braces-sigma": BracesSigma,
   "brackets": Brackets,
   "brain": Brain,
   "brain-circuit": BrainCircuit,
@@ -4274,6 +4729,8 @@ export const icons: Record<IconName, IconNode> = {
   "bug": Bug,
   "bug-off": BugOff,
   "bug-play": BugPlay,
+  "bug-stop": BugStop,
+  "bug-x": BugX,
   "building": Building,
   "building-complex": BuildingComplex,
   "building-complex-plus": BuildingComplexPlus,
@@ -4305,11 +4762,14 @@ export const icons: Record<IconName, IconNode> = {
   "calendar-plus": CalendarPlus,
   "calendar-plus-2": CalendarPlus2,
   "calendar-range": CalendarRange,
+  "calendar-rss": CalendarRss,
   "calendar-search": CalendarSearch,
   "calendar-sync": CalendarSync,
   "calendar-x": CalendarX,
   "calendar-x-2": CalendarX2,
   "calendars": Calendars,
+  "camcorder": Camcorder,
+  "camcorder-off": CamcorderOff,
   "camera": Camera,
   "camera-off": CameraOff,
   "can": Can,
@@ -4319,6 +4779,7 @@ export const icons: Record<IconName, IconNode> = {
   "candy-off": CandyOff,
   "cannabis": Cannabis,
   "cannabis-off": CannabisOff,
+  "cap": Cap,
   "captions": Captions,
   "captions-off": CaptionsOff,
   "car": Car,
@@ -4327,6 +4788,14 @@ export const icons: Record<IconName, IconNode> = {
   "car-taxi-front": CarTaxiFront,
   "caravan": Caravan,
   "card-sim": CardSim,
+  "carets-from-axis-dashed-horizontal": CaretsFromAxisDashedHorizontal,
+  "carets-from-axis-dashed-vertical": CaretsFromAxisDashedVertical,
+  "carets-from-axis-horizontal": CaretsFromAxisHorizontal,
+  "carets-from-axis-vertical": CaretsFromAxisVertical,
+  "carets-to-axis-dashed-horizontal": CaretsToAxisDashedHorizontal,
+  "carets-to-axis-dashed-vertical": CaretsToAxisDashedVertical,
+  "carets-to-axis-horizontal": CaretsToAxisHorizontal,
+  "carets-to-axis-vertical": CaretsToAxisVertical,
   "carrot": Carrot,
   "carton": Carton,
   "carton-off": CartonOff,
@@ -4346,6 +4815,7 @@ export const icons: Record<IconName, IconNode> = {
   "chart-bar-decreasing": ChartBarDecreasing,
   "chart-bar-increasing": ChartBarIncreasing,
   "chart-bar-stacked": ChartBarStacked,
+  "chart-bell-curve": ChartBellCurve,
   "chart-candlestick": ChartCandlestick,
   "chart-column": ChartColumn,
   "chart-column-big": ChartColumnBig,
@@ -4368,6 +4838,7 @@ export const icons: Record<IconName, IconNode> = {
   "check": Check,
   "check-check": CheckCheck,
   "check-line": CheckLine,
+  "cheese": Cheese,
   "chef-hat": ChefHat,
   "cherry": Cherry,
   "chess-bishop": ChessBishop,
@@ -4384,26 +4855,43 @@ export const icons: Record<IconName, IconNode> = {
   "chevron-up": ChevronUp,
   "chevrons-down": ChevronsDown,
   "chevrons-down-up": ChevronsDownUp,
+  "chevrons-down-up-offset": ChevronsDownUpOffset,
+  "chevrons-from-axis-dashed-horizontal": ChevronsFromAxisDashedHorizontal,
+  "chevrons-from-axis-dashed-vertical": ChevronsFromAxisDashedVertical,
+  "chevrons-from-axis-horizontal": ChevronsFromAxisHorizontal,
+  "chevrons-from-axis-vertical": ChevronsFromAxisVertical,
   "chevrons-left": ChevronsLeft,
   "chevrons-left-right": ChevronsLeftRight,
   "chevrons-left-right-ellipsis": ChevronsLeftRightEllipsis,
   "chevrons-right": ChevronsRight,
   "chevrons-right-left": ChevronsRightLeft,
+  "chevrons-right-left-offset": ChevronsRightLeftOffset,
+  "chevrons-to-axis-dashed-horizontal": ChevronsToAxisDashedHorizontal,
+  "chevrons-to-axis-dashed-vertical": ChevronsToAxisDashedVertical,
+  "chevrons-to-axis-horizontal": ChevronsToAxisHorizontal,
+  "chevrons-to-axis-vertical": ChevronsToAxisVertical,
   "chevrons-up": ChevronsUp,
   "chevrons-up-down": ChevronsUpDown,
+  "chocolate-bar": ChocolateBar,
   "church": Church,
   "cigarette": Cigarette,
   "cigarette-off": CigaretteOff,
+  "cinema": Cinema,
   "circle": Circle,
-  "circle-alert": CircleAlert,
+  "circle-alert": CircleExclamationPoint,
   "circle-arrow-down": CircleArrowDown,
+  "circle-arrow-down-left-exit": CircleArrowDownLeftExit,
+  "circle-arrow-down-right-exit": CircleArrowDownRightExit,
   "circle-arrow-left": CircleArrowLeft,
-  "circle-arrow-out-down-left": CircleArrowOutDownLeft,
-  "circle-arrow-out-down-right": CircleArrowOutDownRight,
-  "circle-arrow-out-up-left": CircleArrowOutUpLeft,
-  "circle-arrow-out-up-right": CircleArrowOutUpRight,
+  "circle-arrow-out-down-left": CircleArrowDownLeftExit,
+  "circle-arrow-out-down-right": CircleArrowDownRightExit,
+  "circle-arrow-out-up-left": CircleArrowUpLeftExit,
+  "circle-arrow-out-up-right": CircleArrowUpRightExit,
   "circle-arrow-right": CircleArrowRight,
   "circle-arrow-up": CircleArrowUp,
+  "circle-arrow-up-left-exit": CircleArrowUpLeftExit,
+  "circle-arrow-up-right-exit": CircleArrowUpRightExit,
+  "circle-bounce": CircleBounce,
   "circle-check": CircleCheck,
   "circle-check-big": CircleCheckBig,
   "circle-chevron-down": CircleChevronDown,
@@ -4423,7 +4911,9 @@ export const icons: Record<IconName, IconNode> = {
   "circle-ellipsis": CircleEllipsis,
   "circle-equal": CircleEqual,
   "circle-euro": CircleEuro,
+  "circle-exclamation-point": CircleExclamationPoint,
   "circle-fading-arrow-up": CircleFadingArrowUp,
+  "circle-fading-check": CircleFadingCheck,
   "circle-fading-play": CircleFadingPlay,
   "circle-fading-plus": CircleFadingPlus,
   "circle-gauge": CircleGauge,
@@ -4454,10 +4944,14 @@ export const icons: Record<IconName, IconNode> = {
   "circle-letter-x": CircleLetterX,
   "circle-letter-y": CircleLetterY,
   "circle-letter-z": CircleLetterZ,
+  "circle-list": CircleList,
   "circle-minus": CircleMinus,
   "circle-off": CircleOff,
+  "circle-parking": CircleLetterP,
+  "circle-parking-off": CircleLetterPOff,
   "circle-pause": CirclePause,
   "circle-percent": CirclePercent,
+  "circle-person-arms-spread": CirclePersonArmsSpread,
   "circle-pile": CirclePile,
   "circle-play": CirclePlay,
   "circle-plus": CirclePlus,
@@ -4467,6 +4961,7 @@ export const icons: Record<IconName, IconNode> = {
   "circle-slash": CircleSlash,
   "circle-slash-2": CircleSlash2,
   "circle-small": CircleSmall,
+  "circle-speed-lines": CircleSpeedLines,
   "circle-star": CircleStar,
   "circle-stop": CircleStop,
   "circle-user": CircleUser,
@@ -4503,22 +4998,24 @@ export const icons: Record<IconName, IconNode> = {
   "clock-7": Clock7,
   "clock-8": Clock8,
   "clock-9": Clock9,
-  "clock-alert": ClockAlert,
+  "clock-alert": ClockExclamationPoint,
   "clock-arrow-down": ClockArrowDown,
   "clock-arrow-left": ClockArrowLeft,
   "clock-arrow-right": ClockArrowRight,
   "clock-arrow-up": ClockArrowUp,
   "clock-check": ClockCheck,
+  "clock-exclamation-point": ClockExclamationPoint,
   "clock-fading": ClockFading,
   "clock-plus": ClockPlus,
   "closed-caption": ClosedCaption,
   "cloud": Cloud,
-  "cloud-alert": CloudAlert,
+  "cloud-alert": CloudExclamationPoint,
   "cloud-backup": CloudBackup,
   "cloud-check": CloudCheck,
   "cloud-cog": CloudCog,
   "cloud-download": CloudDownload,
   "cloud-drizzle": CloudDrizzle,
+  "cloud-exclamation-point": CloudExclamationPoint,
   "cloud-fog": CloudFog,
   "cloud-hail": CloudHail,
   "cloud-lightning": CloudLightning,
@@ -4541,6 +5038,8 @@ export const icons: Record<IconName, IconNode> = {
   "cog": Cog,
   "coins": Coins,
   "columns-2": Columns2,
+  "columns-2-plus-left": Columns2PlusLeft,
+  "columns-2-plus-right": Columns2PlusRight,
   "columns-3": Columns3,
   "columns-3-cog": Columns3Cog,
   "columns-4": Columns4,
@@ -4565,7 +5064,7 @@ export const icons: Record<IconName, IconNode> = {
   "copy-slash": CopySlash,
   "copy-x": CopyX,
   "copyleft": Copyleft,
-  "copyright": Copyright,
+  "copyright": CircleLetterC,
   "corner-down-left": CornerDownLeft,
   "corner-down-right": CornerDownRight,
   "corner-left-down": CornerLeftDown,
@@ -4609,6 +5108,9 @@ export const icons: Record<IconName, IconNode> = {
   "decimals-arrow-right": DecimalsArrowRight,
   "delete": Delete,
   "dessert": Dessert,
+  "diagram-flow-horizontal": DiagramFlowHorizontal,
+  "diagram-flow-vertical": DiagramFlowVertical,
+  "diagram-sankey": DiagramSankey,
   "diameter": Diameter,
   "diamond": Diamond,
   "diamond-minus": DiamondMinus,
@@ -4626,11 +5128,13 @@ export const icons: Record<IconName, IconNode> = {
   "disc-2": Disc2,
   "disc-3": Disc3,
   "disc-album": DiscAlbum,
+  "display-port": DisplayPort,
   "divide": Divide,
   "dna": Dna,
   "dna-off": DnaOff,
   "dock": Dock,
   "dog": Dog,
+  "doghouse": Doghouse,
   "dollar-sign": DollarSign,
   "dome": Dome,
   "donut": Donut,
@@ -4665,6 +5169,7 @@ export const icons: Record<IconName, IconNode> = {
   "eighth-note": EighthNote,
   "eighth-notes": EighthNotes,
   "eject": Eject,
+  "elevator": Elevator,
   "ellipse": Ellipse,
   "ellipsis": Ellipsis,
   "ellipsis-vertical": EllipsisVertical,
@@ -4678,6 +5183,7 @@ export const icons: Record<IconName, IconNode> = {
   "ethernet-port": EthernetPort,
   "euro": Euro,
   "ev-charger": EvCharger,
+  "exclamation-mark": ExclamationMark,
   "expand": Expand,
   "external-link": ExternalLink,
   "eye": Eye,
@@ -4715,6 +5221,7 @@ export const icons: Record<IconName, IconNode> = {
   "file-code": FileCode,
   "file-code-corner": FileCodeCorner,
   "file-cog": FileCog,
+  "file-database": FileDatabase,
   "file-diff": FileDiff,
   "file-digit": FileDigit,
   "file-down": FileDown,
@@ -4745,6 +5252,7 @@ export const icons: Record<IconName, IconNode> = {
   "file-symlink": FileSymlink,
   "file-terminal": FileTerminal,
   "file-text": FileText,
+  "file-text-sparkles": FileTextSparkles,
   "file-type": FileType,
   "file-type-corner": FileTypeCorner,
   "file-up": FileUp,
@@ -4776,8 +5284,8 @@ export const icons: Record<IconName, IconNode> = {
   "flower": Flower,
   "flower-2": Flower2,
   "focus": Focus,
-  "fold-horizontal": FoldHorizontal,
-  "fold-vertical": FoldVertical,
+  "fold-horizontal": ArrowsToAxisDashedVertical,
+  "fold-vertical": ArrowsToAxisDashedHorizontal,
   "folder": Folder,
   "folder-archive": FolderArchive,
   "folder-bookmark": FolderBookmark,
@@ -4796,11 +5304,13 @@ export const icons: Record<IconName, IconNode> = {
   "folder-key": FolderKey,
   "folder-lock": FolderLock,
   "folder-minus": FolderMinus,
+  "folder-network": FolderNetwork,
   "folder-open": FolderOpen,
   "folder-open-dot": FolderOpenDot,
   "folder-output": FolderOutput,
   "folder-pen": FolderPen,
   "folder-plus": FolderPlus,
+  "folder-plus-corner": FolderPlusCorner,
   "folder-root": FolderRoot,
   "folder-search": FolderSearch,
   "folder-search-2": FolderSearch2,
@@ -4812,6 +5322,8 @@ export const icons: Record<IconName, IconNode> = {
   "folder-users": FolderUsers,
   "folder-x": FolderX,
   "folders": Folders,
+  "football": Football,
+  "football-helmet": FootballHelmet,
   "footprints": Footprints,
   "forklift": Forklift,
   "form": Form,
@@ -4861,16 +5373,22 @@ export const icons: Record<IconName, IconNode> = {
   "glass-water": GlassWater,
   "glasses": Glasses,
   "globe": Globe,
+  "globe-ban": GlobeBan,
   "globe-check": GlobeCheck,
+  "globe-clock": GlobeClock,
   "globe-code": GlobeCode,
   "globe-lock": GlobeLock,
   "globe-off": GlobeOff,
+  "globe-plus": GlobePlus,
   "globe-x": GlobeX,
   "goal": Goal,
+  "golf-ball": GolfBall,
   "gpu": Gpu,
   "graduation-cap": GraduationCap,
   "grape": Grape,
   "graph-hub": GraphHub,
+  "graph-path": GraphPath,
+  "graph-ring": GraphRing,
   "graph-star": GraphStar,
   "grid-2x2": Grid2x2,
   "grid-2x2-check": Grid2x2Check,
@@ -4878,6 +5396,10 @@ export const icons: Record<IconName, IconNode> = {
   "grid-2x2-x": Grid2x2X,
   "grid-3x2": Grid3x2,
   "grid-3x3": Grid3x3,
+  "grid-3x3-off": Grid3x3Off,
+  "grid-lines": GridLines,
+  "grid-lines-horizontal": GridLinesHorizontal,
+  "grid-lines-vertical": GridLinesVertical,
   "grip": Grip,
   "grip-horizontal": GripHorizontal,
   "grip-vertical": GripVertical,
@@ -4897,8 +5419,10 @@ export const icons: Record<IconName, IconNode> = {
   "hand-helping": HandHelping,
   "hand-metal": HandMetal,
   "hand-platter": HandPlatter,
+  "hand-truck": HandTruck,
   "handbag": Handbag,
   "handle-bottom-right": HandleBottomRight,
+  "hands-folded": HandsFolded,
   "handshake": Handshake,
   "hard-drive": HardDrive,
   "hard-drive-download": HardDriveDownload,
@@ -4909,6 +5433,7 @@ export const icons: Record<IconName, IconNode> = {
   "haze": Haze,
   "hd": Hd,
   "hdmi-port": HdmiPort,
+  "heading": LetterH,
   "heading-1": Heading1,
   "heading-2": Heading2,
   "heading-3": Heading3,
@@ -4932,6 +5457,7 @@ export const icons: Record<IconName, IconNode> = {
   "highlighter": Highlighter,
   "hiking-stick": HikingStick,
   "hockey-stick": HockeyStick,
+  "hole": Hole,
   "hop": Hop,
   "hop-off": HopOff,
   "hospital": Hospital,
@@ -4940,22 +5466,28 @@ export const icons: Record<IconName, IconNode> = {
   "hourglass": Hourglass,
   "hourglass-cog": HourglassCog,
   "house": House,
+  "house-arrow-left": HouseArrowLeft,
+  "house-arrow-right": HouseArrowRight,
   "house-cog": HouseCog,
   "house-heart": HouseHeart,
   "house-plug": HousePlug,
   "house-plus": HousePlus,
+  "house-plus-center": HousePlusCenter,
   "house-wifi": HouseWifi,
   "houses": Houses,
   "ice-cream-bowl": IceCreamBowl,
   "ice-cream-cone": IceCreamCone,
+  "ice-skate": IceSkate,
   "id-card": IdCard,
   "id-card-lanyard": IdCardLanyard,
   "image": Image,
   "image-down": ImageDown,
+  "image-exclamation-point": ImageExclamationPoint,
   "image-minus": ImageMinus,
   "image-off": ImageOff,
   "image-play": ImagePlay,
   "image-plus": ImagePlus,
+  "image-sparkles": ImageSparkles,
   "image-up": ImageUp,
   "image-upscale": ImageUpscale,
   "images": Images,
@@ -4969,6 +5501,7 @@ export const icons: Record<IconName, IconNode> = {
   "iteration-ccw": IterationCcw,
   "iteration-cw": IterationCw,
   "iv-bag": IvBag,
+  "jacket": Jacket,
   "japanese-yen": JapaneseYen,
   "joystick": Joystick,
   "kanban": Kanban,
@@ -5010,6 +5543,7 @@ export const icons: Record<IconName, IconNode> = {
   "layout-freeform": LayoutFreeform,
   "layout-grid": LayoutGrid,
   "layout-grid-circles": LayoutGridCircles,
+  "layout-grid-plus": LayoutGridPlus,
   "layout-list": LayoutList,
   "layout-panel-left": LayoutPanelLeft,
   "layout-panel-top": LayoutPanelTop,
@@ -5063,8 +5597,14 @@ export const icons: Record<IconName, IconNode> = {
   "line-squiggle": LineSquiggle,
   "line-style": LineStyle,
   "link": Link,
-  "link-2": Link2,
-  "link-2-off": Link2Off,
+  "link-2": LinkHorizontal,
+  "link-2-off": LinkHorizontalOff,
+  "link-broken": LinkBroken,
+  "link-horizontal": LinkHorizontal,
+  "link-horizontal-broken": LinkHorizontalBroken,
+  "link-horizontal-off": LinkHorizontalOff,
+  "link-interlocked": LinkInterlocked,
+  "link-off": LinkOff,
   "list": List,
   "list-check": ListCheck,
   "list-checks": ListChecks,
@@ -5089,6 +5629,7 @@ export const icons: Record<IconName, IconNode> = {
   "list-tree": ListTree,
   "list-video": ListVideo,
   "list-x": ListX,
+  "list-x-corner": ListXCorner,
   "loader": Loader,
   "loader-circle": LoaderCircle,
   "loader-pinwheel": LoaderPinwheel,
@@ -5110,16 +5651,19 @@ export const icons: Record<IconName, IconNode> = {
   "mail-check": MailCheck,
   "mail-clock": MailClock,
   "mail-dot": MailDot,
+  "mail-exclamation-point": MailExclamationPoint,
   "mail-minus": MailMinus,
   "mail-open": MailOpen,
   "mail-pen": MailPen,
   "mail-plus": MailPlus,
   "mail-question-mark": MailQuestionMark,
   "mail-search": MailSearch,
-  "mail-warning": MailWarning,
+  "mail-send": MailSend,
+  "mail-warning": MailExclamationPoint,
   "mail-x": MailX,
   "mailbox": Mailbox,
   "mails": Mails,
+  "mango": Mango,
   "map": Map,
   "map-minus": MapMinus,
   "map-pin": MapPin,
@@ -5137,6 +5681,13 @@ export const icons: Record<IconName, IconNode> = {
   "map-pin-x-inside": MapPinXInside,
   "map-pinned": MapPinned,
   "map-plus": MapPlus,
+  "margin": Margin,
+  "margin-bottom": MarginBottom,
+  "margin-horizontal": MarginHorizontal,
+  "margin-left": MarginLeft,
+  "margin-right": MarginRight,
+  "margin-top": MarginTop,
+  "margin-vertical": MarginVertical,
   "mars": Mars,
   "mars-stroke": MarsStroke,
   "martini": Martini,
@@ -5153,6 +5704,7 @@ export const icons: Record<IconName, IconNode> = {
   "message-circle-code": MessageCircleCode,
   "message-circle-dashed": MessageCircleDashed,
   "message-circle-dashed-check": MessageCircleDashedCheck,
+  "message-circle-exclamation-point": MessageCircleExclamationPoint,
   "message-circle-heart": MessageCircleHeart,
   "message-circle-more": MessageCircleMore,
   "message-circle-off": MessageCircleOff,
@@ -5160,7 +5712,7 @@ export const icons: Record<IconName, IconNode> = {
   "message-circle-question-mark": MessageCircleQuestionMark,
   "message-circle-reply": MessageCircleReply,
   "message-circle-text": MessageCircleText,
-  "message-circle-warning": MessageCircleWarning,
+  "message-circle-warning": MessageCircleExclamationPoint,
   "message-circle-x": MessageCircleX,
   "message-square": MessageSquare,
   "message-square-check": MessageSquareCheck,
@@ -5168,6 +5720,7 @@ export const icons: Record<IconName, IconNode> = {
   "message-square-dashed": MessageSquareDashed,
   "message-square-diff": MessageSquareDiff,
   "message-square-dot": MessageSquareDot,
+  "message-square-exclamation-point": MessageSquareExclamationPoint,
   "message-square-heart": MessageSquareHeart,
   "message-square-lock": MessageSquareLock,
   "message-square-more": MessageSquareMore,
@@ -5177,7 +5730,7 @@ export const icons: Record<IconName, IconNode> = {
   "message-square-reply": MessageSquareReply,
   "message-square-share": MessageSquareShare,
   "message-square-text": MessageSquareText,
-  "message-square-warning": MessageSquareWarning,
+  "message-square-warning": MessageSquareExclamationPoint,
   "message-square-x": MessageSquareX,
   "messages-circle": MessagesCircle,
   "messages-square": MessagesSquare,
@@ -5200,6 +5753,7 @@ export const icons: Record<IconName, IconNode> = {
   "mirror-rectangular": MirrorRectangular,
   "mirror-round": MirrorRound,
   "monitor": Monitor,
+  "monitor-activity": MonitorActivity,
   "monitor-check": MonitorCheck,
   "monitor-cloud": MonitorCloud,
   "monitor-cog": MonitorCog,
@@ -5218,8 +5772,10 @@ export const icons: Record<IconName, IconNode> = {
   "moon-star": MoonStar,
   "mop": Mop,
   "mop-sparkles": MopSparkles,
+  "moped": Moped,
   "mosque": Mosque,
   "motorbike": Motorbike,
+  "mound-shovel": MoundShovel,
   "mountain": Mountain,
   "mountain-snow": MountainSnow,
   "mouse": Mouse,
@@ -5247,14 +5803,21 @@ export const icons: Record<IconName, IconNode> = {
   "move-up-left": MoveUpLeft,
   "move-up-right": MoveUpRight,
   "move-vertical": MoveVertical,
+  "music": EighthNotes,
+  "music-2": EighthNote,
+  "music-3": HalfNote,
+  "music-4": SixteenthNotes,
   "navigation": Navigation,
-  "navigation-2": Navigation2,
-  "navigation-2-off": Navigation2Off,
+  "navigation-2": NavigationVertical,
+  "navigation-2-off": NavigationVerticalOff,
   "navigation-off": NavigationOff,
+  "navigation-vertical": NavigationVertical,
+  "navigation-vertical-off": NavigationVerticalOff,
   "nepali-rupee": NepaliRupee,
   "network": Network,
   "newspaper": Newspaper,
   "nfc": Nfc,
+  "nigerian-naira": NigerianNaira,
   "non-binary": NonBinary,
   "notebook": Notebook,
   "notebook-dot": NotebookDot,
@@ -5267,23 +5830,29 @@ export const icons: Record<IconName, IconNode> = {
   "nut": Nut,
   "nut-off": NutOff,
   "octagon": Octagon,
-  "octagon-alert": OctagonAlert,
+  "octagon-alert": OctagonExclamationPoint,
+  "octagon-exclamation-point": OctagonExclamationPoint,
   "octagon-minus": OctagonMinus,
   "octagon-pause": OctagonPause,
   "octagon-x": OctagonX,
   "omega": Omega,
+  "opacity": Opacity,
   "option": Option,
   "orbit": Orbit,
   "origami": Origami,
   "package": Package,
   "package-2": Package2,
+  "package-arrow-bend-up-left": PackageArrowBendUpLeft,
   "package-check": PackageCheck,
   "package-minus": PackageMinus,
   "package-open": PackageOpen,
+  "package-pen": PackagePen,
   "package-plus": PackagePlus,
+  "package-question-mark": PackageQuestionMark,
   "package-search": PackageSearch,
   "package-x": PackageX,
   "paint-bucket": PaintBucket,
+  "paint-gun": PaintGun,
   "paint-roller": PaintRoller,
   "paintbrush": Paintbrush,
   "paintbrush-vertical": PaintbrushVertical,
@@ -5332,7 +5901,21 @@ export const icons: Record<IconName, IconNode> = {
   "pentagon": Pentagon,
   "percent": Percent,
   "perfume-bottle": PerfumeBottle,
-  "person-standing": PersonStanding,
+  "person": Person,
+  "person-arms-spread": PersonArmsSpread,
+  "person-cycling": PersonCycling,
+  "person-ellipse": PersonEllipse,
+  "person-height": PersonHeight,
+  "person-running": PersonRunning,
+  "person-sitting": PersonSitting,
+  "person-standing": PersonArmsSpread,
+  "person-swimming": PersonSwimming,
+  "person-walking": PersonWalking,
+  "person-walking-cane": PersonWalkingCane,
+  "person-walking-stick": PersonWalkingStick,
+  "person-wheelchair": PersonWheelchair,
+  "person-wheelchair-mobility": PersonWheelchairMobility,
+  "persons-holding-hands": PersonsHoldingHands,
   "phi": Phi,
   "philippine-peso": PhilippinePeso,
   "phone": Phone,
@@ -5360,6 +5943,7 @@ export const icons: Record<IconName, IconNode> = {
   "pizza": Pizza,
   "plane": Plane,
   "plane-landing": PlaneLanding,
+  "plane-off": PlaneOff,
   "plane-takeoff": PlaneTakeoff,
   "plant-pot": PlantPot,
   "play": Play,
@@ -5390,6 +5974,7 @@ export const icons: Record<IconName, IconNode> = {
   "puzzle": Puzzle,
   "pyramid": Pyramid,
   "qr-code": QrCode,
+  "question-mark": QuestionMark,
   "quote": Quote,
   "rabbit": Rabbit,
   "radar": Radar,
@@ -5417,7 +6002,10 @@ export const icons: Record<IconName, IconNode> = {
   "rectangle-ellipsis": RectangleEllipsis,
   "rectangle-goggles": RectangleGoggles,
   "rectangle-horizontal": RectangleHorizontal,
+  "rectangle-horizontal-play": RectangleHorizontalPlay,
+  "rectangle-horizontal-plus": RectangleHorizontalPlus,
   "rectangle-vertical": RectangleVertical,
+  "rectangle-vertical-arrow-down": RectangleVerticalArrowDown,
   "recycle": Recycle,
   "redo": Redo,
   "redo-2": Redo2,
@@ -5456,9 +6044,12 @@ export const icons: Record<IconName, IconNode> = {
   "rotate-cw-fading-clock": RotateCwFadingClock,
   "rotate-cw-square": RotateCwSquare,
   "route": Route,
+  "route-arrow-right": RouteArrowRight,
   "route-off": RouteOff,
   "router": Router,
   "rows-2": Rows2,
+  "rows-2-plus-bottom": Rows2PlusBottom,
+  "rows-2-plus-top": Rows2PlusTop,
   "rows-3": Rows3,
   "rows-4": Rows4,
   "rss": Rss,
@@ -5500,13 +6091,16 @@ export const icons: Record<IconName, IconNode> = {
   "screen-share": ScreenShare,
   "screen-share-off": ScreenShareOff,
   "screw": Screw,
+  "screwdriver": Screwdriver,
   "scroll": Scroll,
   "scroll-text": ScrollText,
   "search": Search,
-  "search-alert": SearchAlert,
+  "search-alert": SearchExclamationPoint,
   "search-check": SearchCheck,
   "search-code": SearchCode,
+  "search-exclamation-point": SearchExclamationPoint,
   "search-slash": SearchSlash,
+  "search-sparkles": SearchSparkles,
   "search-x": SearchX,
   "section": Section,
   "send": Send,
@@ -5529,12 +6123,13 @@ export const icons: Record<IconName, IconNode> = {
   "shell": Shell,
   "shelving-unit": ShelvingUnit,
   "shield": Shield,
-  "shield-alert": ShieldAlert,
+  "shield-alert": ShieldExclamationPoint,
   "shield-ban": ShieldBan,
   "shield-check": ShieldCheck,
   "shield-cog": ShieldCog,
   "shield-cog-corner": ShieldCogCorner,
   "shield-ellipsis": ShieldEllipsis,
+  "shield-exclamation-point": ShieldExclamationPoint,
   "shield-half": ShieldHalf,
   "shield-house": ShieldHouse,
   "shield-keyhole": ShieldKeyhole,
@@ -5562,6 +6157,7 @@ export const icons: Record<IconName, IconNode> = {
   "shrink": Shrink,
   "shrub": Shrub,
   "shuffle": Shuffle,
+  "shuttlecock": Shuttlecock,
   "sigma": Sigma,
   "signal": Signal,
   "signal-high": SignalHigh,
@@ -5610,24 +6206,42 @@ export const icons: Record<IconName, IconNode> = {
   "square": Square,
   "square-activity": SquareActivity,
   "square-arrow-down": SquareArrowDown,
+  "square-arrow-down-enter": SquareArrowDownEnter,
+  "square-arrow-down-exit": SquareArrowDownExit,
   "square-arrow-down-left": SquareArrowDownLeft,
+  "square-arrow-down-left-enter": SquareArrowDownLeftEnter,
+  "square-arrow-down-left-exit": SquareArrowDownLeftExit,
   "square-arrow-down-right": SquareArrowDownRight,
+  "square-arrow-down-right-enter": SquareArrowDownRightEnter,
+  "square-arrow-down-right-exit": SquareArrowDownRightExit,
   "square-arrow-left": SquareArrowLeft,
-  "square-arrow-out-down-left": SquareArrowOutDownLeft,
-  "square-arrow-out-down-right": SquareArrowOutDownRight,
-  "square-arrow-out-up-left": SquareArrowOutUpLeft,
-  "square-arrow-out-up-right": SquareArrowOutUpRight,
+  "square-arrow-left-enter": SquareArrowLeftEnter,
+  "square-arrow-left-exit": SquareArrowLeftExit,
+  "square-arrow-out-down-left": SquareArrowDownLeftExit,
+  "square-arrow-out-down-right": SquareArrowDownRightExit,
+  "square-arrow-out-up-left": SquareArrowUpLeftExit,
+  "square-arrow-out-up-right": SquareArrowUpRightExit,
   "square-arrow-right": SquareArrowRight,
   "square-arrow-right-enter": SquareArrowRightEnter,
   "square-arrow-right-exit": SquareArrowRightExit,
   "square-arrow-up": SquareArrowUp,
+  "square-arrow-up-enter": SquareArrowUpEnter,
+  "square-arrow-up-exit": SquareArrowUpExit,
   "square-arrow-up-left": SquareArrowUpLeft,
+  "square-arrow-up-left-enter": SquareArrowUpLeftEnter,
+  "square-arrow-up-left-exit": SquareArrowUpLeftExit,
   "square-arrow-up-right": SquareArrowUpRight,
+  "square-arrow-up-right-enter": SquareArrowUpRightEnter,
+  "square-arrow-up-right-exit": SquareArrowUpRightExit,
   "square-asterisk": SquareAsterisk,
+  "square-axis-dashed-horizontal": SquareAxisDashedHorizontal,
+  "square-axis-dashed-vertical": SquareAxisDashedVertical,
+  "square-axis-horizontal": SquareAxisHorizontal,
+  "square-axis-vertical": SquareAxisVertical,
   "square-bookmark": SquareBookmark,
   "square-bottom-dashed-scissors": SquareBottomDashedScissors,
-  "square-centerline-dashed-horizontal": SquareCenterlineDashedHorizontal,
-  "square-centerline-dashed-vertical": SquareCenterlineDashedVertical,
+  "square-centerline-dashed-horizontal": SquareAxisDashedVertical,
+  "square-centerline-dashed-vertical": SquareAxisDashedHorizontal,
   "square-chart-gantt": SquareChartGantt,
   "square-check": SquareCheck,
   "square-check-big": SquareCheckBig,
@@ -5646,6 +6260,7 @@ export const icons: Record<IconName, IconNode> = {
   "square-dashed-kanban": SquareDashedKanban,
   "square-dashed-mouse-pointer": SquareDashedMousePointer,
   "square-dashed-plus": SquareDashedPlus,
+  "square-dashed-search": SquareDashedSearch,
   "square-dashed-text": SquareDashedText,
   "square-dashed-top-solid": SquareDashedTopSolid,
   "square-dashed-x": SquareDashedX,
@@ -5686,10 +6301,21 @@ export const icons: Record<IconName, IconNode> = {
   "square-letter-y": SquareLetterY,
   "square-letter-z": SquareLetterZ,
   "square-library": SquareLibrary,
+  "square-list": SquareList,
+  "square-m": SquareLetterM,
   "square-menu": SquareMenu,
   "square-minus": SquareMinus,
   "square-mouse-pointer": SquareMousePointer,
   "square-off": SquareOff,
+  "square-padding": SquarePadding,
+  "square-padding-bottom": SquarePaddingBottom,
+  "square-padding-horizontal": SquarePaddingHorizontal,
+  "square-padding-left": SquarePaddingLeft,
+  "square-padding-right": SquarePaddingRight,
+  "square-padding-top": SquarePaddingTop,
+  "square-padding-vertical": SquarePaddingVertical,
+  "square-parking": SquareLetterP,
+  "square-parking-off": SquareLetterPOff,
   "square-pause": SquarePause,
   "square-pen": SquarePen,
   "square-percent": SquarePercent,
@@ -5697,6 +6323,7 @@ export const icons: Record<IconName, IconNode> = {
   "square-pilcrow": SquarePilcrow,
   "square-play": SquarePlay,
   "square-plus": SquarePlus,
+  "square-plus-corner": SquarePlusCorner,
   "square-power": SquarePower,
   "square-radical": SquareRadical,
   "square-round-corner": SquareRoundCorner,
@@ -5704,14 +6331,23 @@ export const icons: Record<IconName, IconNode> = {
   "square-sigma": SquareSigma,
   "square-slash": SquareSlash,
   "square-sparkles": SquareSparkles,
-  "square-split-horizontal": SquareSplitHorizontal,
-  "square-split-vertical": SquareSplitVertical,
+  "square-split-horizontal": SquareAxisVertical,
+  "square-split-vertical": SquareAxisHorizontal,
   "square-square": SquareSquare,
   "square-stack": SquareStack,
   "square-star": SquareStar,
   "square-stop": SquareStop,
   "square-terminal": SquareTerminal,
   "square-text": SquareText,
+  "square-text-align-bottom-center": SquareTextAlignBottomCenter,
+  "square-text-align-bottom-left": SquareTextAlignBottomLeft,
+  "square-text-align-bottom-right": SquareTextAlignBottomRight,
+  "square-text-align-middle-center": SquareTextAlignMiddleCenter,
+  "square-text-align-middle-left": SquareTextAlignMiddleLeft,
+  "square-text-align-middle-right": SquareTextAlignMiddleRight,
+  "square-text-align-top-center": SquareTextAlignTopCenter,
+  "square-text-align-top-left": SquareTextAlignTopLeft,
+  "square-text-align-top-right": SquareTextAlignTopRight,
   "square-user": SquareUser,
   "square-user-round": SquareUserRound,
   "square-x": SquareX,
@@ -5722,6 +6358,8 @@ export const icons: Record<IconName, IconNode> = {
   "squircle": Squircle,
   "squircle-dashed": SquircleDashed,
   "squirrel": Squirrel,
+  "stairs-arrow-down-left": StairsArrowDownLeft,
+  "stairs-arrow-up-right": StairsArrowUpRight,
   "stamp": Stamp,
   "star": Star,
   "star-check": StarCheck,
@@ -5730,6 +6368,7 @@ export const icons: Record<IconName, IconNode> = {
   "star-off": StarOff,
   "star-plus": StarPlus,
   "star-x": StarX,
+  "steering-wheel": SteeringWheel,
   "step-back": StepBack,
   "step-forward": StepForward,
   "stethoscope": Stethoscope,
@@ -5746,6 +6385,13 @@ export const icons: Record<IconName, IconNode> = {
   "stretch-horizontal": StretchHorizontal,
   "stretch-vertical": StretchVertical,
   "strikethrough": Strikethrough,
+  "stroke-line-cap-butt": StrokeLineCapButt,
+  "stroke-line-cap-round": StrokeLineCapRound,
+  "stroke-line-cap-square": StrokeLineCapSquare,
+  "stroke-line-join-bevel": StrokeLineJoinBevel,
+  "stroke-line-join-miter": StrokeLineJoinMiter,
+  "stroke-line-join-round": StrokeLineJoinRound,
+  "stroke-width": StrokeWidth,
   "subscript": Subscript,
   "summary": Summary,
   "sun": Sun,
@@ -5770,6 +6416,7 @@ export const icons: Record<IconName, IconNode> = {
   "table-of-contents": TableOfContents,
   "table-properties": TableProperties,
   "table-rows-split": TableRowsSplit,
+  "table-tennis": TableTennis,
   "tablet": Tablet,
   "tablet-smartphone": TabletSmartphone,
   "tablets": Tablets,
@@ -5785,6 +6432,7 @@ export const icons: Record<IconName, IconNode> = {
   "tangent": Tangent,
   "target": Target,
   "telescope": Telescope,
+  "tennis-ball": TennisBall,
   "tent": Tent,
   "tent-tree": TentTree,
   "terminal": Terminal,
@@ -5801,6 +6449,7 @@ export const icons: Record<IconName, IconNode> = {
   "text-cursor": TextCursor,
   "text-cursor-input": TextCursorInput,
   "text-initial": TextInitial,
+  "text-pen": TextPen,
   "text-quote": TextQuote,
   "text-search": TextSearch,
   "text-wrap": TextWrap,
@@ -5844,10 +6493,12 @@ export const icons: Record<IconName, IconNode> = {
   "trailer": Trailer,
   "train-front": TrainFront,
   "train-front-tunnel": TrainFrontTunnel,
+  "train-high-speed": TrainHighSpeed,
   "train-track": TrainTrack,
   "tram-front": TramFront,
   "transgender": Transgender,
   "trash": Trash,
+  "trash-leaf": TrashLeaf,
   "trash-off": TrashOff,
   "tree-deciduous": TreeDeciduous,
   "tree-palm": TreePalm,
@@ -5857,11 +6508,12 @@ export const icons: Record<IconName, IconNode> = {
   "trending-up": TrendingUp,
   "trending-up-down": TrendingUpDown,
   "triangle": Triangle,
-  "triangle-alert": TriangleAlert,
+  "triangle-alert": TriangleExclamationPoint,
   "triangle-dashed": TriangleDashed,
+  "triangle-exclamation-point": TriangleExclamationPoint,
   "triangle-right": TriangleRight,
-  "triangles-centerline-dashed-horizontal": TrianglesCenterlineDashedHorizontal,
-  "triangles-centerline-dashed-vertical": TrianglesCenterlineDashedVertical,
+  "triangles-centerline-dashed-horizontal": CaretsToAxisDashedHorizontal,
+  "triangles-centerline-dashed-vertical": CaretsToAxisDashedVertical,
   "trophy": Trophy,
   "truck": Truck,
   "truck-electric": TruckElectric,
@@ -5880,12 +6532,12 @@ export const icons: Record<IconName, IconNode> = {
   "undo": Undo,
   "undo-2": Undo2,
   "undo-dot": UndoDot,
-  "unfold-horizontal": UnfoldHorizontal,
-  "unfold-vertical": UnfoldVertical,
+  "unfold-horizontal": ArrowsFromAxisDashedVertical,
+  "unfold-vertical": ArrowsFromAxisDashedHorizontal,
   "ungroup": Ungroup,
   "university": University,
-  "unlink": Unlink,
-  "unlink-2": Unlink2,
+  "unlink": LinkBroken,
+  "unlink-2": LinkHorizontalBroken,
   "unplug": Unplug,
   "upload": Upload,
   "usb": Usb,
@@ -5893,6 +6545,7 @@ export const icons: Record<IconName, IconNode> = {
   "user": User,
   "user-check": UserCheck,
   "user-cog": UserCog,
+  "user-exclamation-point": UserExclamationPoint,
   "user-group": UserGroup,
   "user-key": UserKey,
   "user-lock": UserLock,
@@ -5902,7 +6555,9 @@ export const icons: Record<IconName, IconNode> = {
   "user-round": UserRound,
   "user-round-arrow-left": UserRoundArrowLeft,
   "user-round-check": UserRoundCheck,
+  "user-round-clock": UserRoundClock,
   "user-round-cog": UserRoundCog,
+  "user-round-exclamation-point": UserRoundExclamationPoint,
   "user-round-group": UserRoundGroup,
   "user-round-key": UserRoundKey,
   "user-round-minus": UserRoundMinus,
@@ -5911,6 +6566,7 @@ export const icons: Record<IconName, IconNode> = {
   "user-round-search": UserRoundSearch,
   "user-round-shield": UserRoundShield,
   "user-round-star": UserRoundStar,
+  "user-round-stethoscope": UserRoundStethoscope,
   "user-round-x": UserRoundX,
   "user-search": UserSearch,
   "user-shield": UserShield,
@@ -5955,6 +6611,7 @@ export const icons: Record<IconName, IconNode> = {
   "wand": Wand,
   "wand-sparkles": WandSparkles,
   "warehouse": Warehouse,
+  "warehouse-waves": WarehouseWaves,
   "washing-machine": WashingMachine,
   "watch": Watch,
   "waves-arrow-down": WavesArrowDown,
@@ -6012,12 +6669,71 @@ export const icons: Record<IconName, IconNode> = {
   "zoom-out": ZoomOut,
 };
 
-/** Every canonical name, sorted — for galleries and dynamic demos. */
+/**
+ * Names Lucide has renamed, mapped to the current name. The old names keep
+ * working and draw the same icon; prefer the new ones in new code.
+ */
+export const renamedIcons = {
+  "accessibility": "person-wheelchair-mobility",
+  "archive-restore": "archive-arrow-up",
+  "badge-alert": "badge-exclamation-point",
+  "battery-warning": "battery-exclamation-point",
+  "bike": "person-cycling",
+  "bold": "letter-b",
+  "book-alert": "book-exclamation-point",
+  "circle-alert": "circle-exclamation-point",
+  "circle-arrow-out-down-left": "circle-arrow-down-left-exit",
+  "circle-arrow-out-down-right": "circle-arrow-down-right-exit",
+  "circle-arrow-out-up-left": "circle-arrow-up-left-exit",
+  "circle-arrow-out-up-right": "circle-arrow-up-right-exit",
+  "circle-parking": "circle-letter-p",
+  "circle-parking-off": "circle-letter-p-off",
+  "clock-alert": "clock-exclamation-point",
+  "cloud-alert": "cloud-exclamation-point",
+  "copyright": "circle-letter-c",
+  "fold-horizontal": "arrows-to-axis-dashed-vertical",
+  "fold-vertical": "arrows-to-axis-dashed-horizontal",
+  "heading": "letter-h",
+  "link-2": "link-horizontal",
+  "link-2-off": "link-horizontal-off",
+  "mail-warning": "mail-exclamation-point",
+  "message-circle-warning": "message-circle-exclamation-point",
+  "message-square-warning": "message-square-exclamation-point",
+  "music": "eighth-notes",
+  "music-2": "eighth-note",
+  "music-3": "half-note",
+  "music-4": "sixteenth-notes",
+  "navigation-2": "navigation-vertical",
+  "navigation-2-off": "navigation-vertical-off",
+  "octagon-alert": "octagon-exclamation-point",
+  "person-standing": "person-arms-spread",
+  "search-alert": "search-exclamation-point",
+  "shield-alert": "shield-exclamation-point",
+  "square-arrow-out-down-left": "square-arrow-down-left-exit",
+  "square-arrow-out-down-right": "square-arrow-down-right-exit",
+  "square-arrow-out-up-left": "square-arrow-up-left-exit",
+  "square-arrow-out-up-right": "square-arrow-up-right-exit",
+  "square-centerline-dashed-horizontal": "square-axis-dashed-vertical",
+  "square-centerline-dashed-vertical": "square-axis-dashed-horizontal",
+  "square-m": "square-letter-m",
+  "square-parking": "square-letter-p",
+  "square-parking-off": "square-letter-p-off",
+  "square-split-horizontal": "square-axis-vertical",
+  "square-split-vertical": "square-axis-horizontal",
+  "triangle-alert": "triangle-exclamation-point",
+  "triangles-centerline-dashed-horizontal": "carets-to-axis-dashed-horizontal",
+  "triangles-centerline-dashed-vertical": "carets-to-axis-dashed-vertical",
+  "unfold-horizontal": "arrows-from-axis-dashed-vertical",
+  "unfold-vertical": "arrows-from-axis-dashed-horizontal",
+  "unlink": "link-broken",
+  "unlink-2": "link-horizontal-broken",
+} as const satisfies Partial<Record<IconName, IconName>>;
+
+/** Every current name, sorted — for galleries and dynamic demos. Renamed names are left out. */
 export const iconNames: readonly IconName[] = [
   "a-arrow-down",
   "a-arrow-up",
   "a-large-small",
-  "accessibility",
   "activity",
   "ad",
   "air-vent",
@@ -6061,6 +6777,12 @@ export const iconNames: readonly IconName[] = [
   "aperture",
   "app-window",
   "app-window-mac",
+  "app-window-mac-minus",
+  "app-window-mac-plus",
+  "app-window-mac-x",
+  "app-window-minus",
+  "app-window-plus",
+  "app-window-x",
   "apple",
   "archive",
   "archive-arrow-down",
@@ -6110,8 +6832,17 @@ export const iconNames: readonly IconName[] = [
   "arrow-up-to-line",
   "arrow-up-wide-narrow",
   "arrow-up-z-a",
+  "arrows-from-axis-dashed-horizontal",
+  "arrows-from-axis-dashed-vertical",
+  "arrows-from-axis-horizontal",
+  "arrows-from-axis-vertical",
+  "arrows-to-axis-dashed-horizontal",
+  "arrows-to-axis-dashed-vertical",
+  "arrows-to-axis-horizontal",
+  "arrows-to-axis-vertical",
   "arrows-up-from-line",
   "asterisk",
+  "asterism",
   "astroid",
   "at-sign",
   "atom",
@@ -6128,11 +6859,11 @@ export const iconNames: readonly IconName[] = [
   "backpack",
   "bacon",
   "badge",
-  "badge-alert",
   "badge-cent",
   "badge-check",
   "badge-dollar-sign",
   "badge-euro",
+  "badge-exclamation-point",
   "badge-indian-rupee",
   "badge-info",
   "badge-japanese-yen",
@@ -6146,6 +6877,7 @@ export const iconNames: readonly IconName[] = [
   "badge-turkish-lira",
   "badge-x",
   "baggage-claim",
+  "balcony",
   "ball-wave",
   "balloon",
   "ban",
@@ -6159,15 +6891,18 @@ export const iconNames: readonly IconName[] = [
   "banknote-x",
   "barcode",
   "barrel",
+  "baseball",
   "baseline",
+  "basketball",
   "bath",
   "battery",
   "battery-charging",
+  "battery-exclamation-point",
   "battery-full",
   "battery-low",
   "battery-medium",
   "battery-plus",
-  "battery-warning",
+  "beach-ball",
   "beaker",
   "bean",
   "bean-off",
@@ -6192,7 +6927,6 @@ export const iconNames: readonly IconName[] = [
   "between-vertical-end",
   "between-vertical-start",
   "biceps-flexed",
-  "bike",
   "binary",
   "binoculars",
   "biohazard",
@@ -6213,13 +6947,13 @@ export const iconNames: readonly IconName[] = [
   "bone-fracture",
   "book",
   "book-a",
-  "book-alert",
   "book-audio",
   "book-bookmark",
   "book-check",
   "book-copy",
   "book-dashed",
   "book-down",
+  "book-exclamation-point",
   "book-headphones",
   "book-heart",
   "book-image",
@@ -6245,14 +6979,23 @@ export const iconNames: readonly IconName[] = [
   "bookmark-x",
   "boom-box",
   "bot",
+  "bot-check",
   "bot-message-square",
+  "bot-minus",
   "bot-off",
+  "bot-plus",
+  "bot-x",
   "bottle-wine",
   "bow-arrow",
+  "bowl-chopsticks",
+  "bowling",
   "box",
+  "box-dashed",
   "boxes",
   "boxes-linked",
+  "boxing-glove",
   "braces",
+  "braces-sigma",
   "brackets",
   "brain",
   "brain-circuit",
@@ -6277,6 +7020,8 @@ export const iconNames: readonly IconName[] = [
   "bug",
   "bug-off",
   "bug-play",
+  "bug-stop",
+  "bug-x",
   "building",
   "building-complex",
   "building-complex-plus",
@@ -6308,11 +7053,14 @@ export const iconNames: readonly IconName[] = [
   "calendar-plus",
   "calendar-plus-2",
   "calendar-range",
+  "calendar-rss",
   "calendar-search",
   "calendar-sync",
   "calendar-x",
   "calendar-x-2",
   "calendars",
+  "camcorder",
+  "camcorder-off",
   "camera",
   "camera-off",
   "can",
@@ -6322,6 +7070,7 @@ export const iconNames: readonly IconName[] = [
   "candy-off",
   "cannabis",
   "cannabis-off",
+  "cap",
   "captions",
   "captions-off",
   "car",
@@ -6330,6 +7079,14 @@ export const iconNames: readonly IconName[] = [
   "car-taxi-front",
   "caravan",
   "card-sim",
+  "carets-from-axis-dashed-horizontal",
+  "carets-from-axis-dashed-vertical",
+  "carets-from-axis-horizontal",
+  "carets-from-axis-vertical",
+  "carets-to-axis-dashed-horizontal",
+  "carets-to-axis-dashed-vertical",
+  "carets-to-axis-horizontal",
+  "carets-to-axis-vertical",
   "carrot",
   "carton",
   "carton-off",
@@ -6349,6 +7106,7 @@ export const iconNames: readonly IconName[] = [
   "chart-bar-decreasing",
   "chart-bar-increasing",
   "chart-bar-stacked",
+  "chart-bell-curve",
   "chart-candlestick",
   "chart-column",
   "chart-column-big",
@@ -6371,6 +7129,7 @@ export const iconNames: readonly IconName[] = [
   "check",
   "check-check",
   "check-line",
+  "cheese",
   "chef-hat",
   "cherry",
   "chess-bishop",
@@ -6387,26 +7146,38 @@ export const iconNames: readonly IconName[] = [
   "chevron-up",
   "chevrons-down",
   "chevrons-down-up",
+  "chevrons-down-up-offset",
+  "chevrons-from-axis-dashed-horizontal",
+  "chevrons-from-axis-dashed-vertical",
+  "chevrons-from-axis-horizontal",
+  "chevrons-from-axis-vertical",
   "chevrons-left",
   "chevrons-left-right",
   "chevrons-left-right-ellipsis",
   "chevrons-right",
   "chevrons-right-left",
+  "chevrons-right-left-offset",
+  "chevrons-to-axis-dashed-horizontal",
+  "chevrons-to-axis-dashed-vertical",
+  "chevrons-to-axis-horizontal",
+  "chevrons-to-axis-vertical",
   "chevrons-up",
   "chevrons-up-down",
+  "chocolate-bar",
   "church",
   "cigarette",
   "cigarette-off",
+  "cinema",
   "circle",
-  "circle-alert",
   "circle-arrow-down",
+  "circle-arrow-down-left-exit",
+  "circle-arrow-down-right-exit",
   "circle-arrow-left",
-  "circle-arrow-out-down-left",
-  "circle-arrow-out-down-right",
-  "circle-arrow-out-up-left",
-  "circle-arrow-out-up-right",
   "circle-arrow-right",
   "circle-arrow-up",
+  "circle-arrow-up-left-exit",
+  "circle-arrow-up-right-exit",
+  "circle-bounce",
   "circle-check",
   "circle-check-big",
   "circle-chevron-down",
@@ -6426,7 +7197,9 @@ export const iconNames: readonly IconName[] = [
   "circle-ellipsis",
   "circle-equal",
   "circle-euro",
+  "circle-exclamation-point",
   "circle-fading-arrow-up",
+  "circle-fading-check",
   "circle-fading-play",
   "circle-fading-plus",
   "circle-gauge",
@@ -6457,10 +7230,12 @@ export const iconNames: readonly IconName[] = [
   "circle-letter-x",
   "circle-letter-y",
   "circle-letter-z",
+  "circle-list",
   "circle-minus",
   "circle-off",
   "circle-pause",
   "circle-percent",
+  "circle-person-arms-spread",
   "circle-pile",
   "circle-play",
   "circle-plus",
@@ -6470,6 +7245,7 @@ export const iconNames: readonly IconName[] = [
   "circle-slash",
   "circle-slash-2",
   "circle-small",
+  "circle-speed-lines",
   "circle-star",
   "circle-stop",
   "circle-user",
@@ -6506,22 +7282,22 @@ export const iconNames: readonly IconName[] = [
   "clock-7",
   "clock-8",
   "clock-9",
-  "clock-alert",
   "clock-arrow-down",
   "clock-arrow-left",
   "clock-arrow-right",
   "clock-arrow-up",
   "clock-check",
+  "clock-exclamation-point",
   "clock-fading",
   "clock-plus",
   "closed-caption",
   "cloud",
-  "cloud-alert",
   "cloud-backup",
   "cloud-check",
   "cloud-cog",
   "cloud-download",
   "cloud-drizzle",
+  "cloud-exclamation-point",
   "cloud-fog",
   "cloud-hail",
   "cloud-lightning",
@@ -6544,6 +7320,8 @@ export const iconNames: readonly IconName[] = [
   "cog",
   "coins",
   "columns-2",
+  "columns-2-plus-left",
+  "columns-2-plus-right",
   "columns-3",
   "columns-3-cog",
   "columns-4",
@@ -6568,7 +7346,6 @@ export const iconNames: readonly IconName[] = [
   "copy-slash",
   "copy-x",
   "copyleft",
-  "copyright",
   "corner-down-left",
   "corner-down-right",
   "corner-left-down",
@@ -6612,6 +7389,9 @@ export const iconNames: readonly IconName[] = [
   "decimals-arrow-right",
   "delete",
   "dessert",
+  "diagram-flow-horizontal",
+  "diagram-flow-vertical",
+  "diagram-sankey",
   "diameter",
   "diamond",
   "diamond-minus",
@@ -6629,11 +7409,13 @@ export const iconNames: readonly IconName[] = [
   "disc-2",
   "disc-3",
   "disc-album",
+  "display-port",
   "divide",
   "dna",
   "dna-off",
   "dock",
   "dog",
+  "doghouse",
   "dollar-sign",
   "dome",
   "donut",
@@ -6668,6 +7450,7 @@ export const iconNames: readonly IconName[] = [
   "eighth-note",
   "eighth-notes",
   "eject",
+  "elevator",
   "ellipse",
   "ellipsis",
   "ellipsis-vertical",
@@ -6681,6 +7464,7 @@ export const iconNames: readonly IconName[] = [
   "ethernet-port",
   "euro",
   "ev-charger",
+  "exclamation-mark",
   "expand",
   "external-link",
   "eye",
@@ -6718,6 +7502,7 @@ export const iconNames: readonly IconName[] = [
   "file-code",
   "file-code-corner",
   "file-cog",
+  "file-database",
   "file-diff",
   "file-digit",
   "file-down",
@@ -6748,6 +7533,7 @@ export const iconNames: readonly IconName[] = [
   "file-symlink",
   "file-terminal",
   "file-text",
+  "file-text-sparkles",
   "file-type",
   "file-type-corner",
   "file-up",
@@ -6779,8 +7565,6 @@ export const iconNames: readonly IconName[] = [
   "flower",
   "flower-2",
   "focus",
-  "fold-horizontal",
-  "fold-vertical",
   "folder",
   "folder-archive",
   "folder-bookmark",
@@ -6799,11 +7583,13 @@ export const iconNames: readonly IconName[] = [
   "folder-key",
   "folder-lock",
   "folder-minus",
+  "folder-network",
   "folder-open",
   "folder-open-dot",
   "folder-output",
   "folder-pen",
   "folder-plus",
+  "folder-plus-corner",
   "folder-root",
   "folder-search",
   "folder-search-2",
@@ -6815,6 +7601,8 @@ export const iconNames: readonly IconName[] = [
   "folder-users",
   "folder-x",
   "folders",
+  "football",
+  "football-helmet",
   "footprints",
   "forklift",
   "form",
@@ -6864,16 +7652,22 @@ export const iconNames: readonly IconName[] = [
   "glass-water",
   "glasses",
   "globe",
+  "globe-ban",
   "globe-check",
+  "globe-clock",
   "globe-code",
   "globe-lock",
   "globe-off",
+  "globe-plus",
   "globe-x",
   "goal",
+  "golf-ball",
   "gpu",
   "graduation-cap",
   "grape",
   "graph-hub",
+  "graph-path",
+  "graph-ring",
   "graph-star",
   "grid-2x2",
   "grid-2x2-check",
@@ -6881,6 +7675,10 @@ export const iconNames: readonly IconName[] = [
   "grid-2x2-x",
   "grid-3x2",
   "grid-3x3",
+  "grid-3x3-off",
+  "grid-lines",
+  "grid-lines-horizontal",
+  "grid-lines-vertical",
   "grip",
   "grip-horizontal",
   "grip-vertical",
@@ -6900,8 +7698,10 @@ export const iconNames: readonly IconName[] = [
   "hand-helping",
   "hand-metal",
   "hand-platter",
+  "hand-truck",
   "handbag",
   "handle-bottom-right",
+  "hands-folded",
   "handshake",
   "hard-drive",
   "hard-drive-download",
@@ -6935,6 +7735,7 @@ export const iconNames: readonly IconName[] = [
   "highlighter",
   "hiking-stick",
   "hockey-stick",
+  "hole",
   "hop",
   "hop-off",
   "hospital",
@@ -6943,22 +7744,28 @@ export const iconNames: readonly IconName[] = [
   "hourglass",
   "hourglass-cog",
   "house",
+  "house-arrow-left",
+  "house-arrow-right",
   "house-cog",
   "house-heart",
   "house-plug",
   "house-plus",
+  "house-plus-center",
   "house-wifi",
   "houses",
   "ice-cream-bowl",
   "ice-cream-cone",
+  "ice-skate",
   "id-card",
   "id-card-lanyard",
   "image",
   "image-down",
+  "image-exclamation-point",
   "image-minus",
   "image-off",
   "image-play",
   "image-plus",
+  "image-sparkles",
   "image-up",
   "image-upscale",
   "images",
@@ -6972,6 +7779,7 @@ export const iconNames: readonly IconName[] = [
   "iteration-ccw",
   "iteration-cw",
   "iv-bag",
+  "jacket",
   "japanese-yen",
   "joystick",
   "kanban",
@@ -7013,6 +7821,7 @@ export const iconNames: readonly IconName[] = [
   "layout-freeform",
   "layout-grid",
   "layout-grid-circles",
+  "layout-grid-plus",
   "layout-list",
   "layout-panel-left",
   "layout-panel-top",
@@ -7066,8 +7875,12 @@ export const iconNames: readonly IconName[] = [
   "line-squiggle",
   "line-style",
   "link",
-  "link-2",
-  "link-2-off",
+  "link-broken",
+  "link-horizontal",
+  "link-horizontal-broken",
+  "link-horizontal-off",
+  "link-interlocked",
+  "link-off",
   "list",
   "list-check",
   "list-checks",
@@ -7092,6 +7905,7 @@ export const iconNames: readonly IconName[] = [
   "list-tree",
   "list-video",
   "list-x",
+  "list-x-corner",
   "loader",
   "loader-circle",
   "loader-pinwheel",
@@ -7113,16 +7927,18 @@ export const iconNames: readonly IconName[] = [
   "mail-check",
   "mail-clock",
   "mail-dot",
+  "mail-exclamation-point",
   "mail-minus",
   "mail-open",
   "mail-pen",
   "mail-plus",
   "mail-question-mark",
   "mail-search",
-  "mail-warning",
+  "mail-send",
   "mail-x",
   "mailbox",
   "mails",
+  "mango",
   "map",
   "map-minus",
   "map-pin",
@@ -7140,6 +7956,13 @@ export const iconNames: readonly IconName[] = [
   "map-pin-x-inside",
   "map-pinned",
   "map-plus",
+  "margin",
+  "margin-bottom",
+  "margin-horizontal",
+  "margin-left",
+  "margin-right",
+  "margin-top",
+  "margin-vertical",
   "mars",
   "mars-stroke",
   "martini",
@@ -7156,6 +7979,7 @@ export const iconNames: readonly IconName[] = [
   "message-circle-code",
   "message-circle-dashed",
   "message-circle-dashed-check",
+  "message-circle-exclamation-point",
   "message-circle-heart",
   "message-circle-more",
   "message-circle-off",
@@ -7163,7 +7987,6 @@ export const iconNames: readonly IconName[] = [
   "message-circle-question-mark",
   "message-circle-reply",
   "message-circle-text",
-  "message-circle-warning",
   "message-circle-x",
   "message-square",
   "message-square-check",
@@ -7171,6 +7994,7 @@ export const iconNames: readonly IconName[] = [
   "message-square-dashed",
   "message-square-diff",
   "message-square-dot",
+  "message-square-exclamation-point",
   "message-square-heart",
   "message-square-lock",
   "message-square-more",
@@ -7180,7 +8004,6 @@ export const iconNames: readonly IconName[] = [
   "message-square-reply",
   "message-square-share",
   "message-square-text",
-  "message-square-warning",
   "message-square-x",
   "messages-circle",
   "messages-square",
@@ -7203,6 +8026,7 @@ export const iconNames: readonly IconName[] = [
   "mirror-rectangular",
   "mirror-round",
   "monitor",
+  "monitor-activity",
   "monitor-check",
   "monitor-cloud",
   "monitor-cog",
@@ -7221,8 +8045,10 @@ export const iconNames: readonly IconName[] = [
   "moon-star",
   "mop",
   "mop-sparkles",
+  "moped",
   "mosque",
   "motorbike",
+  "mound-shovel",
   "mountain",
   "mountain-snow",
   "mouse",
@@ -7251,13 +8077,14 @@ export const iconNames: readonly IconName[] = [
   "move-up-right",
   "move-vertical",
   "navigation",
-  "navigation-2",
-  "navigation-2-off",
   "navigation-off",
+  "navigation-vertical",
+  "navigation-vertical-off",
   "nepali-rupee",
   "network",
   "newspaper",
   "nfc",
+  "nigerian-naira",
   "non-binary",
   "notebook",
   "notebook-dot",
@@ -7270,23 +8097,28 @@ export const iconNames: readonly IconName[] = [
   "nut",
   "nut-off",
   "octagon",
-  "octagon-alert",
+  "octagon-exclamation-point",
   "octagon-minus",
   "octagon-pause",
   "octagon-x",
   "omega",
+  "opacity",
   "option",
   "orbit",
   "origami",
   "package",
   "package-2",
+  "package-arrow-bend-up-left",
   "package-check",
   "package-minus",
   "package-open",
+  "package-pen",
   "package-plus",
+  "package-question-mark",
   "package-search",
   "package-x",
   "paint-bucket",
+  "paint-gun",
   "paint-roller",
   "paintbrush",
   "paintbrush-vertical",
@@ -7335,7 +8167,20 @@ export const iconNames: readonly IconName[] = [
   "pentagon",
   "percent",
   "perfume-bottle",
-  "person-standing",
+  "person",
+  "person-arms-spread",
+  "person-cycling",
+  "person-ellipse",
+  "person-height",
+  "person-running",
+  "person-sitting",
+  "person-swimming",
+  "person-walking",
+  "person-walking-cane",
+  "person-walking-stick",
+  "person-wheelchair",
+  "person-wheelchair-mobility",
+  "persons-holding-hands",
   "phi",
   "philippine-peso",
   "phone",
@@ -7363,6 +8208,7 @@ export const iconNames: readonly IconName[] = [
   "pizza",
   "plane",
   "plane-landing",
+  "plane-off",
   "plane-takeoff",
   "plant-pot",
   "play",
@@ -7393,6 +8239,7 @@ export const iconNames: readonly IconName[] = [
   "puzzle",
   "pyramid",
   "qr-code",
+  "question-mark",
   "quote",
   "rabbit",
   "radar",
@@ -7420,7 +8267,10 @@ export const iconNames: readonly IconName[] = [
   "rectangle-ellipsis",
   "rectangle-goggles",
   "rectangle-horizontal",
+  "rectangle-horizontal-play",
+  "rectangle-horizontal-plus",
   "rectangle-vertical",
+  "rectangle-vertical-arrow-down",
   "recycle",
   "redo",
   "redo-2",
@@ -7459,9 +8309,12 @@ export const iconNames: readonly IconName[] = [
   "rotate-cw-fading-clock",
   "rotate-cw-square",
   "route",
+  "route-arrow-right",
   "route-off",
   "router",
   "rows-2",
+  "rows-2-plus-bottom",
+  "rows-2-plus-top",
   "rows-3",
   "rows-4",
   "rss",
@@ -7503,13 +8356,15 @@ export const iconNames: readonly IconName[] = [
   "screen-share",
   "screen-share-off",
   "screw",
+  "screwdriver",
   "scroll",
   "scroll-text",
   "search",
-  "search-alert",
   "search-check",
   "search-code",
+  "search-exclamation-point",
   "search-slash",
+  "search-sparkles",
   "search-x",
   "section",
   "send",
@@ -7532,12 +8387,12 @@ export const iconNames: readonly IconName[] = [
   "shell",
   "shelving-unit",
   "shield",
-  "shield-alert",
   "shield-ban",
   "shield-check",
   "shield-cog",
   "shield-cog-corner",
   "shield-ellipsis",
+  "shield-exclamation-point",
   "shield-half",
   "shield-house",
   "shield-keyhole",
@@ -7565,6 +8420,7 @@ export const iconNames: readonly IconName[] = [
   "shrink",
   "shrub",
   "shuffle",
+  "shuttlecock",
   "sigma",
   "signal",
   "signal-high",
@@ -7613,24 +8469,36 @@ export const iconNames: readonly IconName[] = [
   "square",
   "square-activity",
   "square-arrow-down",
+  "square-arrow-down-enter",
+  "square-arrow-down-exit",
   "square-arrow-down-left",
+  "square-arrow-down-left-enter",
+  "square-arrow-down-left-exit",
   "square-arrow-down-right",
+  "square-arrow-down-right-enter",
+  "square-arrow-down-right-exit",
   "square-arrow-left",
-  "square-arrow-out-down-left",
-  "square-arrow-out-down-right",
-  "square-arrow-out-up-left",
-  "square-arrow-out-up-right",
+  "square-arrow-left-enter",
+  "square-arrow-left-exit",
   "square-arrow-right",
   "square-arrow-right-enter",
   "square-arrow-right-exit",
   "square-arrow-up",
+  "square-arrow-up-enter",
+  "square-arrow-up-exit",
   "square-arrow-up-left",
+  "square-arrow-up-left-enter",
+  "square-arrow-up-left-exit",
   "square-arrow-up-right",
+  "square-arrow-up-right-enter",
+  "square-arrow-up-right-exit",
   "square-asterisk",
+  "square-axis-dashed-horizontal",
+  "square-axis-dashed-vertical",
+  "square-axis-horizontal",
+  "square-axis-vertical",
   "square-bookmark",
   "square-bottom-dashed-scissors",
-  "square-centerline-dashed-horizontal",
-  "square-centerline-dashed-vertical",
   "square-chart-gantt",
   "square-check",
   "square-check-big",
@@ -7649,6 +8517,7 @@ export const iconNames: readonly IconName[] = [
   "square-dashed-kanban",
   "square-dashed-mouse-pointer",
   "square-dashed-plus",
+  "square-dashed-search",
   "square-dashed-text",
   "square-dashed-top-solid",
   "square-dashed-x",
@@ -7689,10 +8558,18 @@ export const iconNames: readonly IconName[] = [
   "square-letter-y",
   "square-letter-z",
   "square-library",
+  "square-list",
   "square-menu",
   "square-minus",
   "square-mouse-pointer",
   "square-off",
+  "square-padding",
+  "square-padding-bottom",
+  "square-padding-horizontal",
+  "square-padding-left",
+  "square-padding-right",
+  "square-padding-top",
+  "square-padding-vertical",
   "square-pause",
   "square-pen",
   "square-percent",
@@ -7700,6 +8577,7 @@ export const iconNames: readonly IconName[] = [
   "square-pilcrow",
   "square-play",
   "square-plus",
+  "square-plus-corner",
   "square-power",
   "square-radical",
   "square-round-corner",
@@ -7707,14 +8585,21 @@ export const iconNames: readonly IconName[] = [
   "square-sigma",
   "square-slash",
   "square-sparkles",
-  "square-split-horizontal",
-  "square-split-vertical",
   "square-square",
   "square-stack",
   "square-star",
   "square-stop",
   "square-terminal",
   "square-text",
+  "square-text-align-bottom-center",
+  "square-text-align-bottom-left",
+  "square-text-align-bottom-right",
+  "square-text-align-middle-center",
+  "square-text-align-middle-left",
+  "square-text-align-middle-right",
+  "square-text-align-top-center",
+  "square-text-align-top-left",
+  "square-text-align-top-right",
   "square-user",
   "square-user-round",
   "square-x",
@@ -7725,6 +8610,8 @@ export const iconNames: readonly IconName[] = [
   "squircle",
   "squircle-dashed",
   "squirrel",
+  "stairs-arrow-down-left",
+  "stairs-arrow-up-right",
   "stamp",
   "star",
   "star-check",
@@ -7733,6 +8620,7 @@ export const iconNames: readonly IconName[] = [
   "star-off",
   "star-plus",
   "star-x",
+  "steering-wheel",
   "step-back",
   "step-forward",
   "stethoscope",
@@ -7749,6 +8637,13 @@ export const iconNames: readonly IconName[] = [
   "stretch-horizontal",
   "stretch-vertical",
   "strikethrough",
+  "stroke-line-cap-butt",
+  "stroke-line-cap-round",
+  "stroke-line-cap-square",
+  "stroke-line-join-bevel",
+  "stroke-line-join-miter",
+  "stroke-line-join-round",
+  "stroke-width",
   "subscript",
   "summary",
   "sun",
@@ -7773,6 +8668,7 @@ export const iconNames: readonly IconName[] = [
   "table-of-contents",
   "table-properties",
   "table-rows-split",
+  "table-tennis",
   "tablet",
   "tablet-smartphone",
   "tablets",
@@ -7788,6 +8684,7 @@ export const iconNames: readonly IconName[] = [
   "tangent",
   "target",
   "telescope",
+  "tennis-ball",
   "tent",
   "tent-tree",
   "terminal",
@@ -7804,6 +8701,7 @@ export const iconNames: readonly IconName[] = [
   "text-cursor",
   "text-cursor-input",
   "text-initial",
+  "text-pen",
   "text-quote",
   "text-search",
   "text-wrap",
@@ -7847,10 +8745,12 @@ export const iconNames: readonly IconName[] = [
   "trailer",
   "train-front",
   "train-front-tunnel",
+  "train-high-speed",
   "train-track",
   "tram-front",
   "transgender",
   "trash",
+  "trash-leaf",
   "trash-off",
   "tree-deciduous",
   "tree-palm",
@@ -7860,11 +8760,9 @@ export const iconNames: readonly IconName[] = [
   "trending-up",
   "trending-up-down",
   "triangle",
-  "triangle-alert",
   "triangle-dashed",
+  "triangle-exclamation-point",
   "triangle-right",
-  "triangles-centerline-dashed-horizontal",
-  "triangles-centerline-dashed-vertical",
   "trophy",
   "truck",
   "truck-electric",
@@ -7883,12 +8781,8 @@ export const iconNames: readonly IconName[] = [
   "undo",
   "undo-2",
   "undo-dot",
-  "unfold-horizontal",
-  "unfold-vertical",
   "ungroup",
   "university",
-  "unlink",
-  "unlink-2",
   "unplug",
   "upload",
   "usb",
@@ -7896,6 +8790,7 @@ export const iconNames: readonly IconName[] = [
   "user",
   "user-check",
   "user-cog",
+  "user-exclamation-point",
   "user-group",
   "user-key",
   "user-lock",
@@ -7905,7 +8800,9 @@ export const iconNames: readonly IconName[] = [
   "user-round",
   "user-round-arrow-left",
   "user-round-check",
+  "user-round-clock",
   "user-round-cog",
+  "user-round-exclamation-point",
   "user-round-group",
   "user-round-key",
   "user-round-minus",
@@ -7914,6 +8811,7 @@ export const iconNames: readonly IconName[] = [
   "user-round-search",
   "user-round-shield",
   "user-round-star",
+  "user-round-stethoscope",
   "user-round-x",
   "user-search",
   "user-shield",
@@ -7958,6 +8856,7 @@ export const iconNames: readonly IconName[] = [
   "wand",
   "wand-sparkles",
   "warehouse",
+  "warehouse-waves",
   "washing-machine",
   "watch",
   "waves-arrow-down",

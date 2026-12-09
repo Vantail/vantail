@@ -8,7 +8,9 @@ import { test } from "node:test";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
+import * as reactIcons from "../dist/react.js";
 import { AArrowDown, House, Icon, Rocket, Settings } from "../dist/react.js";
+import { renamedIcons } from "../dist/index.js";
 import { resetUnknownIconWarnings } from "../dist/shared.js";
 
 function render(element) {
@@ -103,4 +105,26 @@ test("React APIs work with icons outside the original subset", () => {
   assert.equal(viaStatic, viaDynamic);
 
   assert.match(render(React.createElement(AArrowDown)), /data-icon="a-arrow-down"/);
+});
+
+test("a renamed icon keeps its old component, drawing the new artwork", () => {
+  const pascal = (kebab) =>
+    kebab
+      .split("-")
+      .map((part) => part[0].toUpperCase() + part.slice(1))
+      .join("");
+  assert.ok(Object.keys(renamedIcons).length > 0, "expected at least one renamed icon");
+  for (const [old, current] of Object.entries(renamedIcons)) {
+    const Old = reactIcons[pascal(old)];
+    const Current = reactIcons[pascal(current)];
+    assert.equal(typeof Old, "function", `${pascal(old)} component is missing`);
+    const oldHtml = render(React.createElement(Old));
+    const currentHtml = render(React.createElement(Current));
+    assert.match(oldHtml, new RegExp(`data-icon="${old}"`));
+    assert.equal(
+      oldHtml.replace(`data-icon="${old}"`, ""),
+      currentHtml.replace(`data-icon="${current}"`, ""),
+      `${pascal(old)} should draw the same icon as ${pascal(current)}`,
+    );
+  }
 });
