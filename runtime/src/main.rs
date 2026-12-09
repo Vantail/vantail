@@ -396,7 +396,9 @@ fn run() -> Result<(), String> {
                         let Some(entry) = windows.by_id_mut(window_id) else {
                             return;
                         };
-                        entry.size = size.to_logical::<f64>(entry.window.scale_factor());
+                        let reported = size.to_logical::<f64>(entry.window.scale_factor());
+                        let content = crate::windows::content_size(&entry.window, size);
+                        entry.resized(reported, content);
                         let size = entry.size;
                         // A resize puts the traffic lights back where the
                         // platform wants them, so a window that moved them has

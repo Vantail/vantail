@@ -832,9 +832,8 @@ if (image) {
 
 Reading and writing are separate permissions: `clipboard: { read, write }`.
 
-On Linux the clipboard needs X11 or XWayland. Under Wayland with neither, it
-answers `UNSUPPORTED` rather than hanging - worth handling if you target
-minimal Wayland sessions.
+On Linux the clipboard is GTK's, so it works on Wayland and X11 alike, with
+no XWayland needed.
 
 Images cross as PNG rather than raw pixels, since that is what goes straight
 into an `<img>`, a `Blob`, or a file. The clipboard itself holds RGBA, so the
@@ -1738,6 +1737,10 @@ Registration is system-wide, so it fails with `ALREADY_EXISTS` when another
 application already owns the combination. That is worth handling: it is a
 normal thing to happen, and there is nothing you can do about the other
 application. Needs `permissions.shortcut`.
+
+On a Linux Wayland session, `register` fails with `UNSUPPORTED`. The X11 key
+grab this uses only fires while an X11 window has focus, and Vantail's windows
+there are Wayland windows. Under X11 shortcuts work as on the other platforms.
 
 ## autostart
 
