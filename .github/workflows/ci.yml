@@ -97,7 +97,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-14, windows-2022, ubuntu-22.04]
+        # The oldest macOS image GitHub still offers, on purpose: releases
+        # build on `macos-26` for the current SDK (see release.yml), so
+        # testing here on an older system is what checks that the runtime
+        # still works on the macOS versions users have not upgraded from.
+        # `macos-14` was retired and fails before any step runs; when this
+        # one goes the same way, move to the next oldest image.
+        os: [macos-15, windows-2022, ubuntu-22.04]
         node: ["24.22.2"]
         include:
           # One extra job on Node 26, the newest LTS line. What it catches is
