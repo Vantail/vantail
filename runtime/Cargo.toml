@@ -6,6 +6,7 @@ edition.workspace = true
 # that does not opt in simply has no MSRV, so cargo enforces nothing.
 rust-version.workspace = true
 license.workspace = true
+repository.workspace = true
 description = "The Vantail native runtime: a thin native layer for JavaScript applications."
 
 [[bin]]
