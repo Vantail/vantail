@@ -1,8 +1,8 @@
 # @vantail/icons
 
 Lucide-powered icons for [Vantail](https://github.com/Vantail/vantail)
-applications — the complete file-backed Lucide catalogue (1890 icons in
-lucide@1.57.0) with a vanilla DOM API and a React adapter that draw
+applications — the complete file-backed Lucide catalogue (2181 icons in
+lucide@1.89.0) with a vanilla DOM API and a React adapter that draw
 identically.
 
 ```bash
@@ -91,7 +91,7 @@ React runtime shared by both fixtures):
 | Import style | Bundle | Contents |
 | --- | --- | --- |
 | `import { House } from "@vantail/icons/react"` | 57.5 kB | one icon + runtime |
-| `import { Icon } from "@vantail/icons/react"` | 833.3 kB | full 1890-icon catalogue |
+| `import { Icon } from "@vantail/icons/react"` | 833.3 kB | full catalogue (measured at 1890 icons) |
 | showcase icons panel (vanilla dynamic) | 486 kB js / 119 kB gzip | full app incl. catalogue |
 
 ## Regeneration and Lucide upgrades

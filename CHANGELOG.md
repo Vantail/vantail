@@ -93,30 +93,75 @@ Notable changes per release.
 ### Deprecated
 
 - **Icon names Lucide has renamed keep working.** `@vantail/icons` is
-  generated from Lucide 1.64 now, which renamed twelve icons and keeps the
-  old names only as deprecated aliases. Those aliases used to be left out of
-  the registry, so an upgrade like this one quietly broke every application
-  that used an old name. A name Vantail has published now stays: it draws
-  the renamed icon, its React component is marked `@deprecated`, and the new
-  `renamedIcons` export maps each old name to the current one. `iconNames`
-  lists only current names. A Lucide upgrade that drops a published name
-  altogether now fails the build instead of shipping. See
-  [icons](docs/icons.md#names).
+  generated from Lucide 1.89 now (1.57 in 0.1.26), which renamed 53 of the
+  icons Vantail has published and keeps the old names only as deprecated
+  aliases. Those aliases used to be left out of the registry, so an upgrade
+  like this one quietly broke every application that used an old name. A
+  name Vantail has published now stays: it draws the renamed icon, its React
+  component is marked `@deprecated` (`TriangleAlert` still works and draws
+  `TriangleExclamationPoint`), and the new `renamedIcons` export maps each
+  old name to the current one. `iconNames` lists only current names. A
+  Lucide upgrade that drops a published name altogether now fails the build
+  instead of shipping. See [icons](docs/icons.md#names).
 
-  | Old name             | New name              |
-  | -------------------- | --------------------- |
-  | `archive-restore`    | `archive-arrow-up`    |
-  | `bold`               | `letter-b`            |
-  | `circle-parking`     | `circle-letter-p`     |
-  | `circle-parking-off` | `circle-letter-p-off` |
-  | `heading`            | `letter-h`            |
-  | `music`              | `eighth-notes`        |
-  | `music-2`            | `eighth-note`         |
-  | `music-3`            | `half-note`           |
-  | `music-4`            | `sixteenth-notes`     |
-  | `square-m`           | `square-letter-m`     |
-  | `square-parking`     | `square-letter-p`     |
-  | `square-parking-off` | `square-letter-p-off` |
+  The catalogue grows from 1890 to 2181 icons. The renamed ones, if you want
+  to move to the new names:
+
+  | Old name                                 | New name                             |
+  | ---------------------------------------- | ------------------------------------ |
+  | `accessibility`                          | `person-wheelchair-mobility`         |
+  | `archive-restore`                        | `archive-arrow-up`                   |
+  | `badge-alert`                            | `badge-exclamation-point`            |
+  | `battery-warning`                        | `battery-exclamation-point`          |
+  | `bike`                                   | `person-cycling`                     |
+  | `bold`                                   | `letter-b`                           |
+  | `book-alert`                             | `book-exclamation-point`             |
+  | `circle-alert`                           | `circle-exclamation-point`           |
+  | `circle-arrow-out-down-left`             | `circle-arrow-down-left-exit`        |
+  | `circle-arrow-out-down-right`            | `circle-arrow-down-right-exit`       |
+  | `circle-arrow-out-up-left`               | `circle-arrow-up-left-exit`          |
+  | `circle-arrow-out-up-right`              | `circle-arrow-up-right-exit`         |
+  | `circle-parking`                         | `circle-letter-p`                    |
+  | `circle-parking-off`                     | `circle-letter-p-off`                |
+  | `clock-alert`                            | `clock-exclamation-point`            |
+  | `cloud-alert`                            | `cloud-exclamation-point`            |
+  | `copyright`                              | `circle-letter-c`                    |
+  | `fold-horizontal`                        | `arrows-to-axis-dashed-vertical`     |
+  | `fold-vertical`                          | `arrows-to-axis-dashed-horizontal`   |
+  | `heading`                                | `letter-h`                           |
+  | `link-2`                                 | `link-horizontal`                    |
+  | `link-2-off`                             | `link-horizontal-off`                |
+  | `mail-warning`                           | `mail-exclamation-point`             |
+  | `message-circle-warning`                 | `message-circle-exclamation-point`   |
+  | `message-square-warning`                 | `message-square-exclamation-point`   |
+  | `music`                                  | `eighth-notes`                       |
+  | `music-2`                                | `eighth-note`                        |
+  | `music-3`                                | `half-note`                          |
+  | `music-4`                                | `sixteenth-notes`                    |
+  | `navigation-2`                           | `navigation-vertical`                |
+  | `navigation-2-off`                       | `navigation-vertical-off`            |
+  | `octagon-alert`                          | `octagon-exclamation-point`          |
+  | `person-standing`                        | `person-arms-spread`                 |
+  | `search-alert`                           | `search-exclamation-point`           |
+  | `shield-alert`                           | `shield-exclamation-point`           |
+  | `square-arrow-out-down-left`             | `square-arrow-down-left-exit`        |
+  | `square-arrow-out-down-right`            | `square-arrow-down-right-exit`       |
+  | `square-arrow-out-up-left`               | `square-arrow-up-left-exit`          |
+  | `square-arrow-out-up-right`              | `square-arrow-up-right-exit`         |
+  | `square-centerline-dashed-horizontal`    | `square-axis-dashed-vertical`        |
+  | `square-centerline-dashed-vertical`      | `square-axis-dashed-horizontal`      |
+  | `square-m`                               | `square-letter-m`                    |
+  | `square-parking`                         | `square-letter-p`                    |
+  | `square-parking-off`                     | `square-letter-p-off`                |
+  | `square-split-horizontal`                | `square-axis-vertical`               |
+  | `square-split-vertical`                  | `square-axis-horizontal`             |
+  | `triangle-alert`                         | `triangle-exclamation-point`         |
+  | `triangles-centerline-dashed-horizontal` | `carets-to-axis-dashed-horizontal`   |
+  | `triangles-centerline-dashed-vertical`   | `carets-to-axis-dashed-vertical`     |
+  | `unfold-horizontal`                      | `arrows-from-axis-dashed-vertical`   |
+  | `unfold-vertical`                        | `arrows-from-axis-dashed-horizontal` |
+  | `unlink`                                 | `link-broken`                        |
+  | `unlink-2`                               | `link-horizontal-broken`             |
 
 ## 0.1.26
 

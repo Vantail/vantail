@@ -1,7 +1,7 @@
 /**
  * Tree-shakeable React components — one per canonical icon.
  *
- * GENERATED from lucide@1.64.0 — do not edit by hand.
+ * GENERATED from lucide@1.89.0 — do not edit by hand.
  * Regenerate with: pnpm --filter @vantail/icons run generate
  * Source of truth: dist/esm/icons/*.mjs in the installed lucide package
  * (filenames are canonical kebab-case names; files declare the artwork).
@@ -10,7 +10,6 @@ import {
   AArrowDown as AArrowDownNode,
   AArrowUp as AArrowUpNode,
   ALargeSmall as ALargeSmallNode,
-  Accessibility as AccessibilityNode,
   Activity as ActivityNode,
   Ad as AdNode,
   AirVent as AirVentNode,
@@ -54,6 +53,12 @@ import {
   Aperture as ApertureNode,
   AppWindow as AppWindowNode,
   AppWindowMac as AppWindowMacNode,
+  AppWindowMacMinus as AppWindowMacMinusNode,
+  AppWindowMacPlus as AppWindowMacPlusNode,
+  AppWindowMacX as AppWindowMacXNode,
+  AppWindowMinus as AppWindowMinusNode,
+  AppWindowPlus as AppWindowPlusNode,
+  AppWindowX as AppWindowXNode,
   Apple as AppleNode,
   Archive as ArchiveNode,
   ArchiveArrowDown as ArchiveArrowDownNode,
@@ -103,8 +108,17 @@ import {
   ArrowUpToLine as ArrowUpToLineNode,
   ArrowUpWideNarrow as ArrowUpWideNarrowNode,
   ArrowUpZA as ArrowUpZANode,
+  ArrowsFromAxisDashedHorizontal as ArrowsFromAxisDashedHorizontalNode,
+  ArrowsFromAxisDashedVertical as ArrowsFromAxisDashedVerticalNode,
+  ArrowsFromAxisHorizontal as ArrowsFromAxisHorizontalNode,
+  ArrowsFromAxisVertical as ArrowsFromAxisVerticalNode,
+  ArrowsToAxisDashedHorizontal as ArrowsToAxisDashedHorizontalNode,
+  ArrowsToAxisDashedVertical as ArrowsToAxisDashedVerticalNode,
+  ArrowsToAxisHorizontal as ArrowsToAxisHorizontalNode,
+  ArrowsToAxisVertical as ArrowsToAxisVerticalNode,
   ArrowsUpFromLine as ArrowsUpFromLineNode,
   Asterisk as AsteriskNode,
+  Asterism as AsterismNode,
   Astroid as AstroidNode,
   AtSign as AtSignNode,
   Atom as AtomNode,
@@ -121,11 +135,11 @@ import {
   Backpack as BackpackNode,
   Bacon as BaconNode,
   Badge as BadgeNode,
-  BadgeAlert as BadgeAlertNode,
   BadgeCent as BadgeCentNode,
   BadgeCheck as BadgeCheckNode,
   BadgeDollarSign as BadgeDollarSignNode,
   BadgeEuro as BadgeEuroNode,
+  BadgeExclamationPoint as BadgeExclamationPointNode,
   BadgeIndianRupee as BadgeIndianRupeeNode,
   BadgeInfo as BadgeInfoNode,
   BadgeJapaneseYen as BadgeJapaneseYenNode,
@@ -139,6 +153,7 @@ import {
   BadgeTurkishLira as BadgeTurkishLiraNode,
   BadgeX as BadgeXNode,
   BaggageClaim as BaggageClaimNode,
+  Balcony as BalconyNode,
   BallWave as BallWaveNode,
   Balloon as BalloonNode,
   Ban as BanNode,
@@ -152,15 +167,18 @@ import {
   BanknoteX as BanknoteXNode,
   Barcode as BarcodeNode,
   Barrel as BarrelNode,
+  Baseball as BaseballNode,
   Baseline as BaselineNode,
+  Basketball as BasketballNode,
   Bath as BathNode,
   Battery as BatteryNode,
   BatteryCharging as BatteryChargingNode,
+  BatteryExclamationPoint as BatteryExclamationPointNode,
   BatteryFull as BatteryFullNode,
   BatteryLow as BatteryLowNode,
   BatteryMedium as BatteryMediumNode,
   BatteryPlus as BatteryPlusNode,
-  BatteryWarning as BatteryWarningNode,
+  BeachBall as BeachBallNode,
   Beaker as BeakerNode,
   Bean as BeanNode,
   BeanOff as BeanOffNode,
@@ -185,7 +203,6 @@ import {
   BetweenVerticalEnd as BetweenVerticalEndNode,
   BetweenVerticalStart as BetweenVerticalStartNode,
   BicepsFlexed as BicepsFlexedNode,
-  Bike as BikeNode,
   Binary as BinaryNode,
   Binoculars as BinocularsNode,
   Biohazard as BiohazardNode,
@@ -206,13 +223,13 @@ import {
   BoneFracture as BoneFractureNode,
   Book as BookNode,
   BookA as BookANode,
-  BookAlert as BookAlertNode,
   BookAudio as BookAudioNode,
   BookBookmark as BookBookmarkNode,
   BookCheck as BookCheckNode,
   BookCopy as BookCopyNode,
   BookDashed as BookDashedNode,
   BookDown as BookDownNode,
+  BookExclamationPoint as BookExclamationPointNode,
   BookHeadphones as BookHeadphonesNode,
   BookHeart as BookHeartNode,
   BookImage as BookImageNode,
@@ -238,14 +255,23 @@ import {
   BookmarkX as BookmarkXNode,
   BoomBox as BoomBoxNode,
   Bot as BotNode,
+  BotCheck as BotCheckNode,
   BotMessageSquare as BotMessageSquareNode,
+  BotMinus as BotMinusNode,
   BotOff as BotOffNode,
+  BotPlus as BotPlusNode,
+  BotX as BotXNode,
   BottleWine as BottleWineNode,
   BowArrow as BowArrowNode,
+  BowlChopsticks as BowlChopsticksNode,
+  Bowling as BowlingNode,
   Box as BoxNode,
+  BoxDashed as BoxDashedNode,
   Boxes as BoxesNode,
   BoxesLinked as BoxesLinkedNode,
+  BoxingGlove as BoxingGloveNode,
   Braces as BracesNode,
+  BracesSigma as BracesSigmaNode,
   Brackets as BracketsNode,
   Brain as BrainNode,
   BrainCircuit as BrainCircuitNode,
@@ -270,6 +296,8 @@ import {
   Bug as BugNode,
   BugOff as BugOffNode,
   BugPlay as BugPlayNode,
+  BugStop as BugStopNode,
+  BugX as BugXNode,
   Building as BuildingNode,
   BuildingComplex as BuildingComplexNode,
   BuildingComplexPlus as BuildingComplexPlusNode,
@@ -301,11 +329,14 @@ import {
   CalendarPlus as CalendarPlusNode,
   CalendarPlus2 as CalendarPlus2Node,
   CalendarRange as CalendarRangeNode,
+  CalendarRss as CalendarRssNode,
   CalendarSearch as CalendarSearchNode,
   CalendarSync as CalendarSyncNode,
   CalendarX as CalendarXNode,
   CalendarX2 as CalendarX2Node,
   Calendars as CalendarsNode,
+  Camcorder as CamcorderNode,
+  CamcorderOff as CamcorderOffNode,
   Camera as CameraNode,
   CameraOff as CameraOffNode,
   Can as CanNode,
@@ -315,6 +346,7 @@ import {
   CandyOff as CandyOffNode,
   Cannabis as CannabisNode,
   CannabisOff as CannabisOffNode,
+  Cap as CapNode,
   Captions as CaptionsNode,
   CaptionsOff as CaptionsOffNode,
   Car as CarNode,
@@ -323,6 +355,14 @@ import {
   CarTaxiFront as CarTaxiFrontNode,
   Caravan as CaravanNode,
   CardSim as CardSimNode,
+  CaretsFromAxisDashedHorizontal as CaretsFromAxisDashedHorizontalNode,
+  CaretsFromAxisDashedVertical as CaretsFromAxisDashedVerticalNode,
+  CaretsFromAxisHorizontal as CaretsFromAxisHorizontalNode,
+  CaretsFromAxisVertical as CaretsFromAxisVerticalNode,
+  CaretsToAxisDashedHorizontal as CaretsToAxisDashedHorizontalNode,
+  CaretsToAxisDashedVertical as CaretsToAxisDashedVerticalNode,
+  CaretsToAxisHorizontal as CaretsToAxisHorizontalNode,
+  CaretsToAxisVertical as CaretsToAxisVerticalNode,
   Carrot as CarrotNode,
   Carton as CartonNode,
   CartonOff as CartonOffNode,
@@ -342,6 +382,7 @@ import {
   ChartBarDecreasing as ChartBarDecreasingNode,
   ChartBarIncreasing as ChartBarIncreasingNode,
   ChartBarStacked as ChartBarStackedNode,
+  ChartBellCurve as ChartBellCurveNode,
   ChartCandlestick as ChartCandlestickNode,
   ChartColumn as ChartColumnNode,
   ChartColumnBig as ChartColumnBigNode,
@@ -364,6 +405,7 @@ import {
   Check as CheckNode,
   CheckCheck as CheckCheckNode,
   CheckLine as CheckLineNode,
+  Cheese as CheeseNode,
   ChefHat as ChefHatNode,
   Cherry as CherryNode,
   ChessBishop as ChessBishopNode,
@@ -380,26 +422,38 @@ import {
   ChevronUp as ChevronUpNode,
   ChevronsDown as ChevronsDownNode,
   ChevronsDownUp as ChevronsDownUpNode,
+  ChevronsDownUpOffset as ChevronsDownUpOffsetNode,
+  ChevronsFromAxisDashedHorizontal as ChevronsFromAxisDashedHorizontalNode,
+  ChevronsFromAxisDashedVertical as ChevronsFromAxisDashedVerticalNode,
+  ChevronsFromAxisHorizontal as ChevronsFromAxisHorizontalNode,
+  ChevronsFromAxisVertical as ChevronsFromAxisVerticalNode,
   ChevronsLeft as ChevronsLeftNode,
   ChevronsLeftRight as ChevronsLeftRightNode,
   ChevronsLeftRightEllipsis as ChevronsLeftRightEllipsisNode,
   ChevronsRight as ChevronsRightNode,
   ChevronsRightLeft as ChevronsRightLeftNode,
+  ChevronsRightLeftOffset as ChevronsRightLeftOffsetNode,
+  ChevronsToAxisDashedHorizontal as ChevronsToAxisDashedHorizontalNode,
+  ChevronsToAxisDashedVertical as ChevronsToAxisDashedVerticalNode,
+  ChevronsToAxisHorizontal as ChevronsToAxisHorizontalNode,
+  ChevronsToAxisVertical as ChevronsToAxisVerticalNode,
   ChevronsUp as ChevronsUpNode,
   ChevronsUpDown as ChevronsUpDownNode,
+  ChocolateBar as ChocolateBarNode,
   Church as ChurchNode,
   Cigarette as CigaretteNode,
   CigaretteOff as CigaretteOffNode,
+  Cinema as CinemaNode,
   Circle as CircleNode,
-  CircleAlert as CircleAlertNode,
   CircleArrowDown as CircleArrowDownNode,
+  CircleArrowDownLeftExit as CircleArrowDownLeftExitNode,
+  CircleArrowDownRightExit as CircleArrowDownRightExitNode,
   CircleArrowLeft as CircleArrowLeftNode,
-  CircleArrowOutDownLeft as CircleArrowOutDownLeftNode,
-  CircleArrowOutDownRight as CircleArrowOutDownRightNode,
-  CircleArrowOutUpLeft as CircleArrowOutUpLeftNode,
-  CircleArrowOutUpRight as CircleArrowOutUpRightNode,
   CircleArrowRight as CircleArrowRightNode,
   CircleArrowUp as CircleArrowUpNode,
+  CircleArrowUpLeftExit as CircleArrowUpLeftExitNode,
+  CircleArrowUpRightExit as CircleArrowUpRightExitNode,
+  CircleBounce as CircleBounceNode,
   CircleCheck as CircleCheckNode,
   CircleCheckBig as CircleCheckBigNode,
   CircleChevronDown as CircleChevronDownNode,
@@ -419,7 +473,9 @@ import {
   CircleEllipsis as CircleEllipsisNode,
   CircleEqual as CircleEqualNode,
   CircleEuro as CircleEuroNode,
+  CircleExclamationPoint as CircleExclamationPointNode,
   CircleFadingArrowUp as CircleFadingArrowUpNode,
+  CircleFadingCheck as CircleFadingCheckNode,
   CircleFadingPlay as CircleFadingPlayNode,
   CircleFadingPlus as CircleFadingPlusNode,
   CircleGauge as CircleGaugeNode,
@@ -450,10 +506,12 @@ import {
   CircleLetterX as CircleLetterXNode,
   CircleLetterY as CircleLetterYNode,
   CircleLetterZ as CircleLetterZNode,
+  CircleList as CircleListNode,
   CircleMinus as CircleMinusNode,
   CircleOff as CircleOffNode,
   CirclePause as CirclePauseNode,
   CirclePercent as CirclePercentNode,
+  CirclePersonArmsSpread as CirclePersonArmsSpreadNode,
   CirclePile as CirclePileNode,
   CirclePlay as CirclePlayNode,
   CirclePlus as CirclePlusNode,
@@ -463,6 +521,7 @@ import {
   CircleSlash as CircleSlashNode,
   CircleSlash2 as CircleSlash2Node,
   CircleSmall as CircleSmallNode,
+  CircleSpeedLines as CircleSpeedLinesNode,
   CircleStar as CircleStarNode,
   CircleStop as CircleStopNode,
   CircleUser as CircleUserNode,
@@ -499,22 +558,22 @@ import {
   Clock7 as Clock7Node,
   Clock8 as Clock8Node,
   Clock9 as Clock9Node,
-  ClockAlert as ClockAlertNode,
   ClockArrowDown as ClockArrowDownNode,
   ClockArrowLeft as ClockArrowLeftNode,
   ClockArrowRight as ClockArrowRightNode,
   ClockArrowUp as ClockArrowUpNode,
   ClockCheck as ClockCheckNode,
+  ClockExclamationPoint as ClockExclamationPointNode,
   ClockFading as ClockFadingNode,
   ClockPlus as ClockPlusNode,
   ClosedCaption as ClosedCaptionNode,
   Cloud as CloudNode,
-  CloudAlert as CloudAlertNode,
   CloudBackup as CloudBackupNode,
   CloudCheck as CloudCheckNode,
   CloudCog as CloudCogNode,
   CloudDownload as CloudDownloadNode,
   CloudDrizzle as CloudDrizzleNode,
+  CloudExclamationPoint as CloudExclamationPointNode,
   CloudFog as CloudFogNode,
   CloudHail as CloudHailNode,
   CloudLightning as CloudLightningNode,
@@ -537,6 +596,8 @@ import {
   Cog as CogNode,
   Coins as CoinsNode,
   Columns2 as Columns2Node,
+  Columns2PlusLeft as Columns2PlusLeftNode,
+  Columns2PlusRight as Columns2PlusRightNode,
   Columns3 as Columns3Node,
   Columns3Cog as Columns3CogNode,
   Columns4 as Columns4Node,
@@ -561,7 +622,6 @@ import {
   CopySlash as CopySlashNode,
   CopyX as CopyXNode,
   Copyleft as CopyleftNode,
-  Copyright as CopyrightNode,
   CornerDownLeft as CornerDownLeftNode,
   CornerDownRight as CornerDownRightNode,
   CornerLeftDown as CornerLeftDownNode,
@@ -605,6 +665,9 @@ import {
   DecimalsArrowRight as DecimalsArrowRightNode,
   Delete as DeleteNode,
   Dessert as DessertNode,
+  DiagramFlowHorizontal as DiagramFlowHorizontalNode,
+  DiagramFlowVertical as DiagramFlowVerticalNode,
+  DiagramSankey as DiagramSankeyNode,
   Diameter as DiameterNode,
   Diamond as DiamondNode,
   DiamondMinus as DiamondMinusNode,
@@ -622,11 +685,13 @@ import {
   Disc2 as Disc2Node,
   Disc3 as Disc3Node,
   DiscAlbum as DiscAlbumNode,
+  DisplayPort as DisplayPortNode,
   Divide as DivideNode,
   Dna as DnaNode,
   DnaOff as DnaOffNode,
   Dock as DockNode,
   Dog as DogNode,
+  Doghouse as DoghouseNode,
   DollarSign as DollarSignNode,
   Dome as DomeNode,
   Donut as DonutNode,
@@ -661,6 +726,7 @@ import {
   EighthNote as EighthNoteNode,
   EighthNotes as EighthNotesNode,
   Eject as EjectNode,
+  Elevator as ElevatorNode,
   Ellipse as EllipseNode,
   Ellipsis as EllipsisNode,
   EllipsisVertical as EllipsisVerticalNode,
@@ -674,6 +740,7 @@ import {
   EthernetPort as EthernetPortNode,
   Euro as EuroNode,
   EvCharger as EvChargerNode,
+  ExclamationMark as ExclamationMarkNode,
   Expand as ExpandNode,
   ExternalLink as ExternalLinkNode,
   Eye as EyeNode,
@@ -711,6 +778,7 @@ import {
   FileCode as FileCodeNode,
   FileCodeCorner as FileCodeCornerNode,
   FileCog as FileCogNode,
+  FileDatabase as FileDatabaseNode,
   FileDiff as FileDiffNode,
   FileDigit as FileDigitNode,
   FileDown as FileDownNode,
@@ -741,6 +809,7 @@ import {
   FileSymlink as FileSymlinkNode,
   FileTerminal as FileTerminalNode,
   FileText as FileTextNode,
+  FileTextSparkles as FileTextSparklesNode,
   FileType as FileTypeNode,
   FileTypeCorner as FileTypeCornerNode,
   FileUp as FileUpNode,
@@ -772,8 +841,6 @@ import {
   Flower as FlowerNode,
   Flower2 as Flower2Node,
   Focus as FocusNode,
-  FoldHorizontal as FoldHorizontalNode,
-  FoldVertical as FoldVerticalNode,
   Folder as FolderNode,
   FolderArchive as FolderArchiveNode,
   FolderBookmark as FolderBookmarkNode,
@@ -792,11 +859,13 @@ import {
   FolderKey as FolderKeyNode,
   FolderLock as FolderLockNode,
   FolderMinus as FolderMinusNode,
+  FolderNetwork as FolderNetworkNode,
   FolderOpen as FolderOpenNode,
   FolderOpenDot as FolderOpenDotNode,
   FolderOutput as FolderOutputNode,
   FolderPen as FolderPenNode,
   FolderPlus as FolderPlusNode,
+  FolderPlusCorner as FolderPlusCornerNode,
   FolderRoot as FolderRootNode,
   FolderSearch as FolderSearchNode,
   FolderSearch2 as FolderSearch2Node,
@@ -808,6 +877,8 @@ import {
   FolderUsers as FolderUsersNode,
   FolderX as FolderXNode,
   Folders as FoldersNode,
+  Football as FootballNode,
+  FootballHelmet as FootballHelmetNode,
   Footprints as FootprintsNode,
   Forklift as ForkliftNode,
   Form as FormNode,
@@ -857,16 +928,22 @@ import {
   GlassWater as GlassWaterNode,
   Glasses as GlassesNode,
   Globe as GlobeNode,
+  GlobeBan as GlobeBanNode,
   GlobeCheck as GlobeCheckNode,
+  GlobeClock as GlobeClockNode,
   GlobeCode as GlobeCodeNode,
   GlobeLock as GlobeLockNode,
   GlobeOff as GlobeOffNode,
+  GlobePlus as GlobePlusNode,
   GlobeX as GlobeXNode,
   Goal as GoalNode,
+  GolfBall as GolfBallNode,
   Gpu as GpuNode,
   GraduationCap as GraduationCapNode,
   Grape as GrapeNode,
   GraphHub as GraphHubNode,
+  GraphPath as GraphPathNode,
+  GraphRing as GraphRingNode,
   GraphStar as GraphStarNode,
   Grid2x2 as Grid2x2Node,
   Grid2x2Check as Grid2x2CheckNode,
@@ -874,6 +951,10 @@ import {
   Grid2x2X as Grid2x2XNode,
   Grid3x2 as Grid3x2Node,
   Grid3x3 as Grid3x3Node,
+  Grid3x3Off as Grid3x3OffNode,
+  GridLines as GridLinesNode,
+  GridLinesHorizontal as GridLinesHorizontalNode,
+  GridLinesVertical as GridLinesVerticalNode,
   Grip as GripNode,
   GripHorizontal as GripHorizontalNode,
   GripVertical as GripVerticalNode,
@@ -893,8 +974,10 @@ import {
   HandHelping as HandHelpingNode,
   HandMetal as HandMetalNode,
   HandPlatter as HandPlatterNode,
+  HandTruck as HandTruckNode,
   Handbag as HandbagNode,
   HandleBottomRight as HandleBottomRightNode,
+  HandsFolded as HandsFoldedNode,
   Handshake as HandshakeNode,
   HardDrive as HardDriveNode,
   HardDriveDownload as HardDriveDownloadNode,
@@ -928,6 +1011,7 @@ import {
   Highlighter as HighlighterNode,
   HikingStick as HikingStickNode,
   HockeyStick as HockeyStickNode,
+  Hole as HoleNode,
   Hop as HopNode,
   HopOff as HopOffNode,
   Hospital as HospitalNode,
@@ -936,22 +1020,28 @@ import {
   Hourglass as HourglassNode,
   HourglassCog as HourglassCogNode,
   House as HouseNode,
+  HouseArrowLeft as HouseArrowLeftNode,
+  HouseArrowRight as HouseArrowRightNode,
   HouseCog as HouseCogNode,
   HouseHeart as HouseHeartNode,
   HousePlug as HousePlugNode,
   HousePlus as HousePlusNode,
+  HousePlusCenter as HousePlusCenterNode,
   HouseWifi as HouseWifiNode,
   Houses as HousesNode,
   IceCreamBowl as IceCreamBowlNode,
   IceCreamCone as IceCreamConeNode,
+  IceSkate as IceSkateNode,
   IdCard as IdCardNode,
   IdCardLanyard as IdCardLanyardNode,
   Image as ImageNode,
   ImageDown as ImageDownNode,
+  ImageExclamationPoint as ImageExclamationPointNode,
   ImageMinus as ImageMinusNode,
   ImageOff as ImageOffNode,
   ImagePlay as ImagePlayNode,
   ImagePlus as ImagePlusNode,
+  ImageSparkles as ImageSparklesNode,
   ImageUp as ImageUpNode,
   ImageUpscale as ImageUpscaleNode,
   Images as ImagesNode,
@@ -965,6 +1055,7 @@ import {
   IterationCcw as IterationCcwNode,
   IterationCw as IterationCwNode,
   IvBag as IvBagNode,
+  Jacket as JacketNode,
   JapaneseYen as JapaneseYenNode,
   Joystick as JoystickNode,
   Kanban as KanbanNode,
@@ -1006,6 +1097,7 @@ import {
   LayoutFreeform as LayoutFreeformNode,
   LayoutGrid as LayoutGridNode,
   LayoutGridCircles as LayoutGridCirclesNode,
+  LayoutGridPlus as LayoutGridPlusNode,
   LayoutList as LayoutListNode,
   LayoutPanelLeft as LayoutPanelLeftNode,
   LayoutPanelTop as LayoutPanelTopNode,
@@ -1059,8 +1151,12 @@ import {
   LineSquiggle as LineSquiggleNode,
   LineStyle as LineStyleNode,
   Link as LinkNode,
-  Link2 as Link2Node,
-  Link2Off as Link2OffNode,
+  LinkBroken as LinkBrokenNode,
+  LinkHorizontal as LinkHorizontalNode,
+  LinkHorizontalBroken as LinkHorizontalBrokenNode,
+  LinkHorizontalOff as LinkHorizontalOffNode,
+  LinkInterlocked as LinkInterlockedNode,
+  LinkOff as LinkOffNode,
   List as ListNode,
   ListCheck as ListCheckNode,
   ListChecks as ListChecksNode,
@@ -1085,6 +1181,7 @@ import {
   ListTree as ListTreeNode,
   ListVideo as ListVideoNode,
   ListX as ListXNode,
+  ListXCorner as ListXCornerNode,
   Loader as LoaderNode,
   LoaderCircle as LoaderCircleNode,
   LoaderPinwheel as LoaderPinwheelNode,
@@ -1106,16 +1203,18 @@ import {
   MailCheck as MailCheckNode,
   MailClock as MailClockNode,
   MailDot as MailDotNode,
+  MailExclamationPoint as MailExclamationPointNode,
   MailMinus as MailMinusNode,
   MailOpen as MailOpenNode,
   MailPen as MailPenNode,
   MailPlus as MailPlusNode,
   MailQuestionMark as MailQuestionMarkNode,
   MailSearch as MailSearchNode,
-  MailWarning as MailWarningNode,
+  MailSend as MailSendNode,
   MailX as MailXNode,
   Mailbox as MailboxNode,
   Mails as MailsNode,
+  Mango as MangoNode,
   Map as MapNode,
   MapMinus as MapMinusNode,
   MapPin as MapPinNode,
@@ -1133,6 +1232,13 @@ import {
   MapPinXInside as MapPinXInsideNode,
   MapPinned as MapPinnedNode,
   MapPlus as MapPlusNode,
+  Margin as MarginNode,
+  MarginBottom as MarginBottomNode,
+  MarginHorizontal as MarginHorizontalNode,
+  MarginLeft as MarginLeftNode,
+  MarginRight as MarginRightNode,
+  MarginTop as MarginTopNode,
+  MarginVertical as MarginVerticalNode,
   Mars as MarsNode,
   MarsStroke as MarsStrokeNode,
   Martini as MartiniNode,
@@ -1149,6 +1255,7 @@ import {
   MessageCircleCode as MessageCircleCodeNode,
   MessageCircleDashed as MessageCircleDashedNode,
   MessageCircleDashedCheck as MessageCircleDashedCheckNode,
+  MessageCircleExclamationPoint as MessageCircleExclamationPointNode,
   MessageCircleHeart as MessageCircleHeartNode,
   MessageCircleMore as MessageCircleMoreNode,
   MessageCircleOff as MessageCircleOffNode,
@@ -1156,7 +1263,6 @@ import {
   MessageCircleQuestionMark as MessageCircleQuestionMarkNode,
   MessageCircleReply as MessageCircleReplyNode,
   MessageCircleText as MessageCircleTextNode,
-  MessageCircleWarning as MessageCircleWarningNode,
   MessageCircleX as MessageCircleXNode,
   MessageSquare as MessageSquareNode,
   MessageSquareCheck as MessageSquareCheckNode,
@@ -1164,6 +1270,7 @@ import {
   MessageSquareDashed as MessageSquareDashedNode,
   MessageSquareDiff as MessageSquareDiffNode,
   MessageSquareDot as MessageSquareDotNode,
+  MessageSquareExclamationPoint as MessageSquareExclamationPointNode,
   MessageSquareHeart as MessageSquareHeartNode,
   MessageSquareLock as MessageSquareLockNode,
   MessageSquareMore as MessageSquareMoreNode,
@@ -1173,7 +1280,6 @@ import {
   MessageSquareReply as MessageSquareReplyNode,
   MessageSquareShare as MessageSquareShareNode,
   MessageSquareText as MessageSquareTextNode,
-  MessageSquareWarning as MessageSquareWarningNode,
   MessageSquareX as MessageSquareXNode,
   MessagesCircle as MessagesCircleNode,
   MessagesSquare as MessagesSquareNode,
@@ -1196,6 +1302,7 @@ import {
   MirrorRectangular as MirrorRectangularNode,
   MirrorRound as MirrorRoundNode,
   Monitor as MonitorNode,
+  MonitorActivity as MonitorActivityNode,
   MonitorCheck as MonitorCheckNode,
   MonitorCloud as MonitorCloudNode,
   MonitorCog as MonitorCogNode,
@@ -1214,8 +1321,10 @@ import {
   MoonStar as MoonStarNode,
   Mop as MopNode,
   MopSparkles as MopSparklesNode,
+  Moped as MopedNode,
   Mosque as MosqueNode,
   Motorbike as MotorbikeNode,
+  MoundShovel as MoundShovelNode,
   Mountain as MountainNode,
   MountainSnow as MountainSnowNode,
   Mouse as MouseNode,
@@ -1244,13 +1353,14 @@ import {
   MoveUpRight as MoveUpRightNode,
   MoveVertical as MoveVerticalNode,
   Navigation as NavigationNode,
-  Navigation2 as Navigation2Node,
-  Navigation2Off as Navigation2OffNode,
   NavigationOff as NavigationOffNode,
+  NavigationVertical as NavigationVerticalNode,
+  NavigationVerticalOff as NavigationVerticalOffNode,
   NepaliRupee as NepaliRupeeNode,
   Network as NetworkNode,
   Newspaper as NewspaperNode,
   Nfc as NfcNode,
+  NigerianNaira as NigerianNairaNode,
   NonBinary as NonBinaryNode,
   Notebook as NotebookNode,
   NotebookDot as NotebookDotNode,
@@ -1263,23 +1373,28 @@ import {
   Nut as NutNode,
   NutOff as NutOffNode,
   Octagon as OctagonNode,
-  OctagonAlert as OctagonAlertNode,
+  OctagonExclamationPoint as OctagonExclamationPointNode,
   OctagonMinus as OctagonMinusNode,
   OctagonPause as OctagonPauseNode,
   OctagonX as OctagonXNode,
   Omega as OmegaNode,
+  Opacity as OpacityNode,
   Option as OptionNode,
   Orbit as OrbitNode,
   Origami as OrigamiNode,
   Package as PackageNode,
   Package2 as Package2Node,
+  PackageArrowBendUpLeft as PackageArrowBendUpLeftNode,
   PackageCheck as PackageCheckNode,
   PackageMinus as PackageMinusNode,
   PackageOpen as PackageOpenNode,
+  PackagePen as PackagePenNode,
   PackagePlus as PackagePlusNode,
+  PackageQuestionMark as PackageQuestionMarkNode,
   PackageSearch as PackageSearchNode,
   PackageX as PackageXNode,
   PaintBucket as PaintBucketNode,
+  PaintGun as PaintGunNode,
   PaintRoller as PaintRollerNode,
   Paintbrush as PaintbrushNode,
   PaintbrushVertical as PaintbrushVerticalNode,
@@ -1328,7 +1443,20 @@ import {
   Pentagon as PentagonNode,
   Percent as PercentNode,
   PerfumeBottle as PerfumeBottleNode,
-  PersonStanding as PersonStandingNode,
+  Person as PersonNode,
+  PersonArmsSpread as PersonArmsSpreadNode,
+  PersonCycling as PersonCyclingNode,
+  PersonEllipse as PersonEllipseNode,
+  PersonHeight as PersonHeightNode,
+  PersonRunning as PersonRunningNode,
+  PersonSitting as PersonSittingNode,
+  PersonSwimming as PersonSwimmingNode,
+  PersonWalking as PersonWalkingNode,
+  PersonWalkingCane as PersonWalkingCaneNode,
+  PersonWalkingStick as PersonWalkingStickNode,
+  PersonWheelchair as PersonWheelchairNode,
+  PersonWheelchairMobility as PersonWheelchairMobilityNode,
+  PersonsHoldingHands as PersonsHoldingHandsNode,
   Phi as PhiNode,
   PhilippinePeso as PhilippinePesoNode,
   Phone as PhoneNode,
@@ -1356,6 +1484,7 @@ import {
   Pizza as PizzaNode,
   Plane as PlaneNode,
   PlaneLanding as PlaneLandingNode,
+  PlaneOff as PlaneOffNode,
   PlaneTakeoff as PlaneTakeoffNode,
   PlantPot as PlantPotNode,
   Play as PlayNode,
@@ -1386,6 +1515,7 @@ import {
   Puzzle as PuzzleNode,
   Pyramid as PyramidNode,
   QrCode as QrCodeNode,
+  QuestionMark as QuestionMarkNode,
   Quote as QuoteNode,
   Rabbit as RabbitNode,
   Radar as RadarNode,
@@ -1413,7 +1543,10 @@ import {
   RectangleEllipsis as RectangleEllipsisNode,
   RectangleGoggles as RectangleGogglesNode,
   RectangleHorizontal as RectangleHorizontalNode,
+  RectangleHorizontalPlay as RectangleHorizontalPlayNode,
+  RectangleHorizontalPlus as RectangleHorizontalPlusNode,
   RectangleVertical as RectangleVerticalNode,
+  RectangleVerticalArrowDown as RectangleVerticalArrowDownNode,
   Recycle as RecycleNode,
   Redo as RedoNode,
   Redo2 as Redo2Node,
@@ -1452,9 +1585,12 @@ import {
   RotateCwFadingClock as RotateCwFadingClockNode,
   RotateCwSquare as RotateCwSquareNode,
   Route as RouteNode,
+  RouteArrowRight as RouteArrowRightNode,
   RouteOff as RouteOffNode,
   Router as RouterNode,
   Rows2 as Rows2Node,
+  Rows2PlusBottom as Rows2PlusBottomNode,
+  Rows2PlusTop as Rows2PlusTopNode,
   Rows3 as Rows3Node,
   Rows4 as Rows4Node,
   Rss as RssNode,
@@ -1496,13 +1632,15 @@ import {
   ScreenShare as ScreenShareNode,
   ScreenShareOff as ScreenShareOffNode,
   Screw as ScrewNode,
+  Screwdriver as ScrewdriverNode,
   Scroll as ScrollNode,
   ScrollText as ScrollTextNode,
   Search as SearchNode,
-  SearchAlert as SearchAlertNode,
   SearchCheck as SearchCheckNode,
   SearchCode as SearchCodeNode,
+  SearchExclamationPoint as SearchExclamationPointNode,
   SearchSlash as SearchSlashNode,
+  SearchSparkles as SearchSparklesNode,
   SearchX as SearchXNode,
   Section as SectionNode,
   Send as SendNode,
@@ -1525,12 +1663,12 @@ import {
   Shell as ShellNode,
   ShelvingUnit as ShelvingUnitNode,
   Shield as ShieldNode,
-  ShieldAlert as ShieldAlertNode,
   ShieldBan as ShieldBanNode,
   ShieldCheck as ShieldCheckNode,
   ShieldCog as ShieldCogNode,
   ShieldCogCorner as ShieldCogCornerNode,
   ShieldEllipsis as ShieldEllipsisNode,
+  ShieldExclamationPoint as ShieldExclamationPointNode,
   ShieldHalf as ShieldHalfNode,
   ShieldHouse as ShieldHouseNode,
   ShieldKeyhole as ShieldKeyholeNode,
@@ -1558,6 +1696,7 @@ import {
   Shrink as ShrinkNode,
   Shrub as ShrubNode,
   Shuffle as ShuffleNode,
+  Shuttlecock as ShuttlecockNode,
   Sigma as SigmaNode,
   Signal as SignalNode,
   SignalHigh as SignalHighNode,
@@ -1606,24 +1745,36 @@ import {
   Square as SquareNode,
   SquareActivity as SquareActivityNode,
   SquareArrowDown as SquareArrowDownNode,
+  SquareArrowDownEnter as SquareArrowDownEnterNode,
+  SquareArrowDownExit as SquareArrowDownExitNode,
   SquareArrowDownLeft as SquareArrowDownLeftNode,
+  SquareArrowDownLeftEnter as SquareArrowDownLeftEnterNode,
+  SquareArrowDownLeftExit as SquareArrowDownLeftExitNode,
   SquareArrowDownRight as SquareArrowDownRightNode,
+  SquareArrowDownRightEnter as SquareArrowDownRightEnterNode,
+  SquareArrowDownRightExit as SquareArrowDownRightExitNode,
   SquareArrowLeft as SquareArrowLeftNode,
-  SquareArrowOutDownLeft as SquareArrowOutDownLeftNode,
-  SquareArrowOutDownRight as SquareArrowOutDownRightNode,
-  SquareArrowOutUpLeft as SquareArrowOutUpLeftNode,
-  SquareArrowOutUpRight as SquareArrowOutUpRightNode,
+  SquareArrowLeftEnter as SquareArrowLeftEnterNode,
+  SquareArrowLeftExit as SquareArrowLeftExitNode,
   SquareArrowRight as SquareArrowRightNode,
   SquareArrowRightEnter as SquareArrowRightEnterNode,
   SquareArrowRightExit as SquareArrowRightExitNode,
   SquareArrowUp as SquareArrowUpNode,
+  SquareArrowUpEnter as SquareArrowUpEnterNode,
+  SquareArrowUpExit as SquareArrowUpExitNode,
   SquareArrowUpLeft as SquareArrowUpLeftNode,
+  SquareArrowUpLeftEnter as SquareArrowUpLeftEnterNode,
+  SquareArrowUpLeftExit as SquareArrowUpLeftExitNode,
   SquareArrowUpRight as SquareArrowUpRightNode,
+  SquareArrowUpRightEnter as SquareArrowUpRightEnterNode,
+  SquareArrowUpRightExit as SquareArrowUpRightExitNode,
   SquareAsterisk as SquareAsteriskNode,
+  SquareAxisDashedHorizontal as SquareAxisDashedHorizontalNode,
+  SquareAxisDashedVertical as SquareAxisDashedVerticalNode,
+  SquareAxisHorizontal as SquareAxisHorizontalNode,
+  SquareAxisVertical as SquareAxisVerticalNode,
   SquareBookmark as SquareBookmarkNode,
   SquareBottomDashedScissors as SquareBottomDashedScissorsNode,
-  SquareCenterlineDashedHorizontal as SquareCenterlineDashedHorizontalNode,
-  SquareCenterlineDashedVertical as SquareCenterlineDashedVerticalNode,
   SquareChartGantt as SquareChartGanttNode,
   SquareCheck as SquareCheckNode,
   SquareCheckBig as SquareCheckBigNode,
@@ -1642,6 +1793,7 @@ import {
   SquareDashedKanban as SquareDashedKanbanNode,
   SquareDashedMousePointer as SquareDashedMousePointerNode,
   SquareDashedPlus as SquareDashedPlusNode,
+  SquareDashedSearch as SquareDashedSearchNode,
   SquareDashedText as SquareDashedTextNode,
   SquareDashedTopSolid as SquareDashedTopSolidNode,
   SquareDashedX as SquareDashedXNode,
@@ -1682,10 +1834,18 @@ import {
   SquareLetterY as SquareLetterYNode,
   SquareLetterZ as SquareLetterZNode,
   SquareLibrary as SquareLibraryNode,
+  SquareList as SquareListNode,
   SquareMenu as SquareMenuNode,
   SquareMinus as SquareMinusNode,
   SquareMousePointer as SquareMousePointerNode,
   SquareOff as SquareOffNode,
+  SquarePadding as SquarePaddingNode,
+  SquarePaddingBottom as SquarePaddingBottomNode,
+  SquarePaddingHorizontal as SquarePaddingHorizontalNode,
+  SquarePaddingLeft as SquarePaddingLeftNode,
+  SquarePaddingRight as SquarePaddingRightNode,
+  SquarePaddingTop as SquarePaddingTopNode,
+  SquarePaddingVertical as SquarePaddingVerticalNode,
   SquarePause as SquarePauseNode,
   SquarePen as SquarePenNode,
   SquarePercent as SquarePercentNode,
@@ -1693,6 +1853,7 @@ import {
   SquarePilcrow as SquarePilcrowNode,
   SquarePlay as SquarePlayNode,
   SquarePlus as SquarePlusNode,
+  SquarePlusCorner as SquarePlusCornerNode,
   SquarePower as SquarePowerNode,
   SquareRadical as SquareRadicalNode,
   SquareRoundCorner as SquareRoundCornerNode,
@@ -1700,14 +1861,21 @@ import {
   SquareSigma as SquareSigmaNode,
   SquareSlash as SquareSlashNode,
   SquareSparkles as SquareSparklesNode,
-  SquareSplitHorizontal as SquareSplitHorizontalNode,
-  SquareSplitVertical as SquareSplitVerticalNode,
   SquareSquare as SquareSquareNode,
   SquareStack as SquareStackNode,
   SquareStar as SquareStarNode,
   SquareStop as SquareStopNode,
   SquareTerminal as SquareTerminalNode,
   SquareText as SquareTextNode,
+  SquareTextAlignBottomCenter as SquareTextAlignBottomCenterNode,
+  SquareTextAlignBottomLeft as SquareTextAlignBottomLeftNode,
+  SquareTextAlignBottomRight as SquareTextAlignBottomRightNode,
+  SquareTextAlignMiddleCenter as SquareTextAlignMiddleCenterNode,
+  SquareTextAlignMiddleLeft as SquareTextAlignMiddleLeftNode,
+  SquareTextAlignMiddleRight as SquareTextAlignMiddleRightNode,
+  SquareTextAlignTopCenter as SquareTextAlignTopCenterNode,
+  SquareTextAlignTopLeft as SquareTextAlignTopLeftNode,
+  SquareTextAlignTopRight as SquareTextAlignTopRightNode,
   SquareUser as SquareUserNode,
   SquareUserRound as SquareUserRoundNode,
   SquareX as SquareXNode,
@@ -1718,6 +1886,8 @@ import {
   Squircle as SquircleNode,
   SquircleDashed as SquircleDashedNode,
   Squirrel as SquirrelNode,
+  StairsArrowDownLeft as StairsArrowDownLeftNode,
+  StairsArrowUpRight as StairsArrowUpRightNode,
   Stamp as StampNode,
   Star as StarNode,
   StarCheck as StarCheckNode,
@@ -1726,6 +1896,7 @@ import {
   StarOff as StarOffNode,
   StarPlus as StarPlusNode,
   StarX as StarXNode,
+  SteeringWheel as SteeringWheelNode,
   StepBack as StepBackNode,
   StepForward as StepForwardNode,
   Stethoscope as StethoscopeNode,
@@ -1742,6 +1913,13 @@ import {
   StretchHorizontal as StretchHorizontalNode,
   StretchVertical as StretchVerticalNode,
   Strikethrough as StrikethroughNode,
+  StrokeLineCapButt as StrokeLineCapButtNode,
+  StrokeLineCapRound as StrokeLineCapRoundNode,
+  StrokeLineCapSquare as StrokeLineCapSquareNode,
+  StrokeLineJoinBevel as StrokeLineJoinBevelNode,
+  StrokeLineJoinMiter as StrokeLineJoinMiterNode,
+  StrokeLineJoinRound as StrokeLineJoinRoundNode,
+  StrokeWidth as StrokeWidthNode,
   Subscript as SubscriptNode,
   Summary as SummaryNode,
   Sun as SunNode,
@@ -1766,6 +1944,7 @@ import {
   TableOfContents as TableOfContentsNode,
   TableProperties as TablePropertiesNode,
   TableRowsSplit as TableRowsSplitNode,
+  TableTennis as TableTennisNode,
   Tablet as TabletNode,
   TabletSmartphone as TabletSmartphoneNode,
   Tablets as TabletsNode,
@@ -1781,6 +1960,7 @@ import {
   Tangent as TangentNode,
   Target as TargetNode,
   Telescope as TelescopeNode,
+  TennisBall as TennisBallNode,
   Tent as TentNode,
   TentTree as TentTreeNode,
   Terminal as TerminalNode,
@@ -1797,6 +1977,7 @@ import {
   TextCursor as TextCursorNode,
   TextCursorInput as TextCursorInputNode,
   TextInitial as TextInitialNode,
+  TextPen as TextPenNode,
   TextQuote as TextQuoteNode,
   TextSearch as TextSearchNode,
   TextWrap as TextWrapNode,
@@ -1840,10 +2021,12 @@ import {
   Trailer as TrailerNode,
   TrainFront as TrainFrontNode,
   TrainFrontTunnel as TrainFrontTunnelNode,
+  TrainHighSpeed as TrainHighSpeedNode,
   TrainTrack as TrainTrackNode,
   TramFront as TramFrontNode,
   Transgender as TransgenderNode,
   Trash as TrashNode,
+  TrashLeaf as TrashLeafNode,
   TrashOff as TrashOffNode,
   TreeDeciduous as TreeDeciduousNode,
   TreePalm as TreePalmNode,
@@ -1853,11 +2036,9 @@ import {
   TrendingUp as TrendingUpNode,
   TrendingUpDown as TrendingUpDownNode,
   Triangle as TriangleNode,
-  TriangleAlert as TriangleAlertNode,
   TriangleDashed as TriangleDashedNode,
+  TriangleExclamationPoint as TriangleExclamationPointNode,
   TriangleRight as TriangleRightNode,
-  TrianglesCenterlineDashedHorizontal as TrianglesCenterlineDashedHorizontalNode,
-  TrianglesCenterlineDashedVertical as TrianglesCenterlineDashedVerticalNode,
   Trophy as TrophyNode,
   Truck as TruckNode,
   TruckElectric as TruckElectricNode,
@@ -1876,12 +2057,8 @@ import {
   Undo as UndoNode,
   Undo2 as Undo2Node,
   UndoDot as UndoDotNode,
-  UnfoldHorizontal as UnfoldHorizontalNode,
-  UnfoldVertical as UnfoldVerticalNode,
   Ungroup as UngroupNode,
   University as UniversityNode,
-  Unlink as UnlinkNode,
-  Unlink2 as Unlink2Node,
   Unplug as UnplugNode,
   Upload as UploadNode,
   Usb as UsbNode,
@@ -1889,6 +2066,7 @@ import {
   User as UserNode,
   UserCheck as UserCheckNode,
   UserCog as UserCogNode,
+  UserExclamationPoint as UserExclamationPointNode,
   UserGroup as UserGroupNode,
   UserKey as UserKeyNode,
   UserLock as UserLockNode,
@@ -1898,7 +2076,9 @@ import {
   UserRound as UserRoundNode,
   UserRoundArrowLeft as UserRoundArrowLeftNode,
   UserRoundCheck as UserRoundCheckNode,
+  UserRoundClock as UserRoundClockNode,
   UserRoundCog as UserRoundCogNode,
+  UserRoundExclamationPoint as UserRoundExclamationPointNode,
   UserRoundGroup as UserRoundGroupNode,
   UserRoundKey as UserRoundKeyNode,
   UserRoundMinus as UserRoundMinusNode,
@@ -1907,6 +2087,7 @@ import {
   UserRoundSearch as UserRoundSearchNode,
   UserRoundShield as UserRoundShieldNode,
   UserRoundStar as UserRoundStarNode,
+  UserRoundStethoscope as UserRoundStethoscopeNode,
   UserRoundX as UserRoundXNode,
   UserSearch as UserSearchNode,
   UserShield as UserShieldNode,
@@ -1951,6 +2132,7 @@ import {
   Wand as WandNode,
   WandSparkles as WandSparklesNode,
   Warehouse as WarehouseNode,
+  WarehouseWaves as WarehouseWavesNode,
   WashingMachine as WashingMachineNode,
   Watch as WatchNode,
   WavesArrowDown as WavesArrowDownNode,
@@ -2020,10 +2202,6 @@ export function AArrowUp(props: BaseIconProps): ReactElement {
 
 export function ALargeSmall(props: BaseIconProps): ReactElement {
   return baseReactIcon(ALargeSmallNode, "a-large-small", true, props);
-}
-
-export function Accessibility(props: BaseIconProps): ReactElement {
-  return baseReactIcon(AccessibilityNode, "accessibility", true, props);
 }
 
 export function Activity(props: BaseIconProps): ReactElement {
@@ -2196,6 +2374,30 @@ export function AppWindow(props: BaseIconProps): ReactElement {
 
 export function AppWindowMac(props: BaseIconProps): ReactElement {
   return baseReactIcon(AppWindowMacNode, "app-window-mac", true, props);
+}
+
+export function AppWindowMacMinus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowMacMinusNode, "app-window-mac-minus", true, props);
+}
+
+export function AppWindowMacPlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowMacPlusNode, "app-window-mac-plus", true, props);
+}
+
+export function AppWindowMacX(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowMacXNode, "app-window-mac-x", true, props);
+}
+
+export function AppWindowMinus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowMinusNode, "app-window-minus", true, props);
+}
+
+export function AppWindowPlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowPlusNode, "app-window-plus", true, props);
+}
+
+export function AppWindowX(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AppWindowXNode, "app-window-x", true, props);
 }
 
 export function Apple(props: BaseIconProps): ReactElement {
@@ -2394,12 +2596,48 @@ export function ArrowUpZA(props: BaseIconProps): ReactElement {
   return baseReactIcon(ArrowUpZANode, "arrow-up-z-a", true, props);
 }
 
+export function ArrowsFromAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisDashedHorizontalNode, "arrows-from-axis-dashed-horizontal", true, props);
+}
+
+export function ArrowsFromAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisDashedVerticalNode, "arrows-from-axis-dashed-vertical", true, props);
+}
+
+export function ArrowsFromAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisHorizontalNode, "arrows-from-axis-horizontal", true, props);
+}
+
+export function ArrowsFromAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisVerticalNode, "arrows-from-axis-vertical", true, props);
+}
+
+export function ArrowsToAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisDashedHorizontalNode, "arrows-to-axis-dashed-horizontal", true, props);
+}
+
+export function ArrowsToAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisDashedVerticalNode, "arrows-to-axis-dashed-vertical", true, props);
+}
+
+export function ArrowsToAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisHorizontalNode, "arrows-to-axis-horizontal", true, props);
+}
+
+export function ArrowsToAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisVerticalNode, "arrows-to-axis-vertical", true, props);
+}
+
 export function ArrowsUpFromLine(props: BaseIconProps): ReactElement {
   return baseReactIcon(ArrowsUpFromLineNode, "arrows-up-from-line", true, props);
 }
 
 export function Asterisk(props: BaseIconProps): ReactElement {
   return baseReactIcon(AsteriskNode, "asterisk", true, props);
+}
+
+export function Asterism(props: BaseIconProps): ReactElement {
+  return baseReactIcon(AsterismNode, "asterism", true, props);
 }
 
 export function Astroid(props: BaseIconProps): ReactElement {
@@ -2466,10 +2704,6 @@ export function Badge(props: BaseIconProps): ReactElement {
   return baseReactIcon(BadgeNode, "badge", true, props);
 }
 
-export function BadgeAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(BadgeAlertNode, "badge-alert", true, props);
-}
-
 export function BadgeCent(props: BaseIconProps): ReactElement {
   return baseReactIcon(BadgeCentNode, "badge-cent", true, props);
 }
@@ -2484,6 +2718,10 @@ export function BadgeDollarSign(props: BaseIconProps): ReactElement {
 
 export function BadgeEuro(props: BaseIconProps): ReactElement {
   return baseReactIcon(BadgeEuroNode, "badge-euro", true, props);
+}
+
+export function BadgeExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BadgeExclamationPointNode, "badge-exclamation-point", true, props);
 }
 
 export function BadgeIndianRupee(props: BaseIconProps): ReactElement {
@@ -2538,6 +2776,10 @@ export function BaggageClaim(props: BaseIconProps): ReactElement {
   return baseReactIcon(BaggageClaimNode, "baggage-claim", true, props);
 }
 
+export function Balcony(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BalconyNode, "balcony", true, props);
+}
+
 export function BallWave(props: BaseIconProps): ReactElement {
   return baseReactIcon(BallWaveNode, "ball-wave", true, props);
 }
@@ -2590,8 +2832,16 @@ export function Barrel(props: BaseIconProps): ReactElement {
   return baseReactIcon(BarrelNode, "barrel", true, props);
 }
 
+export function Baseball(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BaseballNode, "baseball", true, props);
+}
+
 export function Baseline(props: BaseIconProps): ReactElement {
   return baseReactIcon(BaselineNode, "baseline", true, props);
+}
+
+export function Basketball(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BasketballNode, "basketball", true, props);
 }
 
 export function Bath(props: BaseIconProps): ReactElement {
@@ -2604,6 +2854,10 @@ export function Battery(props: BaseIconProps): ReactElement {
 
 export function BatteryCharging(props: BaseIconProps): ReactElement {
   return baseReactIcon(BatteryChargingNode, "battery-charging", true, props);
+}
+
+export function BatteryExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BatteryExclamationPointNode, "battery-exclamation-point", true, props);
 }
 
 export function BatteryFull(props: BaseIconProps): ReactElement {
@@ -2622,8 +2876,8 @@ export function BatteryPlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(BatteryPlusNode, "battery-plus", true, props);
 }
 
-export function BatteryWarning(props: BaseIconProps): ReactElement {
-  return baseReactIcon(BatteryWarningNode, "battery-warning", true, props);
+export function BeachBall(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BeachBallNode, "beach-ball", true, props);
 }
 
 export function Beaker(props: BaseIconProps): ReactElement {
@@ -2722,10 +2976,6 @@ export function BicepsFlexed(props: BaseIconProps): ReactElement {
   return baseReactIcon(BicepsFlexedNode, "biceps-flexed", true, props);
 }
 
-export function Bike(props: BaseIconProps): ReactElement {
-  return baseReactIcon(BikeNode, "bike", true, props);
-}
-
 export function Binary(props: BaseIconProps): ReactElement {
   return baseReactIcon(BinaryNode, "binary", true, props);
 }
@@ -2806,10 +3056,6 @@ export function BookA(props: BaseIconProps): ReactElement {
   return baseReactIcon(BookANode, "book-a", true, props);
 }
 
-export function BookAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(BookAlertNode, "book-alert", true, props);
-}
-
 export function BookAudio(props: BaseIconProps): ReactElement {
   return baseReactIcon(BookAudioNode, "book-audio", true, props);
 }
@@ -2832,6 +3078,10 @@ export function BookDashed(props: BaseIconProps): ReactElement {
 
 export function BookDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(BookDownNode, "book-down", true, props);
+}
+
+export function BookExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BookExclamationPointNode, "book-exclamation-point", true, props);
 }
 
 export function BookHeadphones(props: BaseIconProps): ReactElement {
@@ -2934,12 +3184,28 @@ export function Bot(props: BaseIconProps): ReactElement {
   return baseReactIcon(BotNode, "bot", true, props);
 }
 
+export function BotCheck(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BotCheckNode, "bot-check", true, props);
+}
+
 export function BotMessageSquare(props: BaseIconProps): ReactElement {
   return baseReactIcon(BotMessageSquareNode, "bot-message-square", true, props);
 }
 
+export function BotMinus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BotMinusNode, "bot-minus", true, props);
+}
+
 export function BotOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(BotOffNode, "bot-off", true, props);
+}
+
+export function BotPlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BotPlusNode, "bot-plus", true, props);
+}
+
+export function BotX(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BotXNode, "bot-x", true, props);
 }
 
 export function BottleWine(props: BaseIconProps): ReactElement {
@@ -2950,8 +3216,20 @@ export function BowArrow(props: BaseIconProps): ReactElement {
   return baseReactIcon(BowArrowNode, "bow-arrow", true, props);
 }
 
+export function BowlChopsticks(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BowlChopsticksNode, "bowl-chopsticks", true, props);
+}
+
+export function Bowling(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BowlingNode, "bowling", true, props);
+}
+
 export function Box(props: BaseIconProps): ReactElement {
   return baseReactIcon(BoxNode, "box", true, props);
+}
+
+export function BoxDashed(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BoxDashedNode, "box-dashed", true, props);
 }
 
 export function Boxes(props: BaseIconProps): ReactElement {
@@ -2962,8 +3240,16 @@ export function BoxesLinked(props: BaseIconProps): ReactElement {
   return baseReactIcon(BoxesLinkedNode, "boxes-linked", true, props);
 }
 
+export function BoxingGlove(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BoxingGloveNode, "boxing-glove", true, props);
+}
+
 export function Braces(props: BaseIconProps): ReactElement {
   return baseReactIcon(BracesNode, "braces", true, props);
+}
+
+export function BracesSigma(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BracesSigmaNode, "braces-sigma", true, props);
 }
 
 export function Brackets(props: BaseIconProps): ReactElement {
@@ -3060,6 +3346,14 @@ export function BugOff(props: BaseIconProps): ReactElement {
 
 export function BugPlay(props: BaseIconProps): ReactElement {
   return baseReactIcon(BugPlayNode, "bug-play", true, props);
+}
+
+export function BugStop(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BugStopNode, "bug-stop", true, props);
+}
+
+export function BugX(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BugXNode, "bug-x", true, props);
 }
 
 export function Building(props: BaseIconProps): ReactElement {
@@ -3186,6 +3480,10 @@ export function CalendarRange(props: BaseIconProps): ReactElement {
   return baseReactIcon(CalendarRangeNode, "calendar-range", true, props);
 }
 
+export function CalendarRss(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CalendarRssNode, "calendar-rss", true, props);
+}
+
 export function CalendarSearch(props: BaseIconProps): ReactElement {
   return baseReactIcon(CalendarSearchNode, "calendar-search", true, props);
 }
@@ -3204,6 +3502,14 @@ export function CalendarX2(props: BaseIconProps): ReactElement {
 
 export function Calendars(props: BaseIconProps): ReactElement {
   return baseReactIcon(CalendarsNode, "calendars", true, props);
+}
+
+export function Camcorder(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CamcorderNode, "camcorder", true, props);
+}
+
+export function CamcorderOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CamcorderOffNode, "camcorder-off", true, props);
 }
 
 export function Camera(props: BaseIconProps): ReactElement {
@@ -3242,6 +3548,10 @@ export function CannabisOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(CannabisOffNode, "cannabis-off", true, props);
 }
 
+export function Cap(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CapNode, "cap", true, props);
+}
+
 export function Captions(props: BaseIconProps): ReactElement {
   return baseReactIcon(CaptionsNode, "captions", true, props);
 }
@@ -3272,6 +3582,38 @@ export function Caravan(props: BaseIconProps): ReactElement {
 
 export function CardSim(props: BaseIconProps): ReactElement {
   return baseReactIcon(CardSimNode, "card-sim", true, props);
+}
+
+export function CaretsFromAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsFromAxisDashedHorizontalNode, "carets-from-axis-dashed-horizontal", true, props);
+}
+
+export function CaretsFromAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsFromAxisDashedVerticalNode, "carets-from-axis-dashed-vertical", true, props);
+}
+
+export function CaretsFromAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsFromAxisHorizontalNode, "carets-from-axis-horizontal", true, props);
+}
+
+export function CaretsFromAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsFromAxisVerticalNode, "carets-from-axis-vertical", true, props);
+}
+
+export function CaretsToAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisDashedHorizontalNode, "carets-to-axis-dashed-horizontal", true, props);
+}
+
+export function CaretsToAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisDashedVerticalNode, "carets-to-axis-dashed-vertical", true, props);
+}
+
+export function CaretsToAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisHorizontalNode, "carets-to-axis-horizontal", true, props);
+}
+
+export function CaretsToAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisVerticalNode, "carets-to-axis-vertical", true, props);
 }
 
 export function Carrot(props: BaseIconProps): ReactElement {
@@ -3348,6 +3690,10 @@ export function ChartBarIncreasing(props: BaseIconProps): ReactElement {
 
 export function ChartBarStacked(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChartBarStackedNode, "chart-bar-stacked", true, props);
+}
+
+export function ChartBellCurve(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChartBellCurveNode, "chart-bell-curve", true, props);
 }
 
 export function ChartCandlestick(props: BaseIconProps): ReactElement {
@@ -3438,6 +3784,10 @@ export function CheckLine(props: BaseIconProps): ReactElement {
   return baseReactIcon(CheckLineNode, "check-line", true, props);
 }
 
+export function Cheese(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CheeseNode, "cheese", true, props);
+}
+
 export function ChefHat(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChefHatNode, "chef-hat", true, props);
 }
@@ -3502,6 +3852,26 @@ export function ChevronsDownUp(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChevronsDownUpNode, "chevrons-down-up", true, props);
 }
 
+export function ChevronsDownUpOffset(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsDownUpOffsetNode, "chevrons-down-up-offset", true, props);
+}
+
+export function ChevronsFromAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsFromAxisDashedHorizontalNode, "chevrons-from-axis-dashed-horizontal", true, props);
+}
+
+export function ChevronsFromAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsFromAxisDashedVerticalNode, "chevrons-from-axis-dashed-vertical", true, props);
+}
+
+export function ChevronsFromAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsFromAxisHorizontalNode, "chevrons-from-axis-horizontal", true, props);
+}
+
+export function ChevronsFromAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsFromAxisVerticalNode, "chevrons-from-axis-vertical", true, props);
+}
+
 export function ChevronsLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChevronsLeftNode, "chevrons-left", true, props);
 }
@@ -3522,12 +3892,36 @@ export function ChevronsRightLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChevronsRightLeftNode, "chevrons-right-left", true, props);
 }
 
+export function ChevronsRightLeftOffset(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsRightLeftOffsetNode, "chevrons-right-left-offset", true, props);
+}
+
+export function ChevronsToAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsToAxisDashedHorizontalNode, "chevrons-to-axis-dashed-horizontal", true, props);
+}
+
+export function ChevronsToAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsToAxisDashedVerticalNode, "chevrons-to-axis-dashed-vertical", true, props);
+}
+
+export function ChevronsToAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsToAxisHorizontalNode, "chevrons-to-axis-horizontal", true, props);
+}
+
+export function ChevronsToAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChevronsToAxisVerticalNode, "chevrons-to-axis-vertical", true, props);
+}
+
 export function ChevronsUp(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChevronsUpNode, "chevrons-up", true, props);
 }
 
 export function ChevronsUpDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(ChevronsUpDownNode, "chevrons-up-down", true, props);
+}
+
+export function ChocolateBar(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ChocolateBarNode, "chocolate-bar", true, props);
 }
 
 export function Church(props: BaseIconProps): ReactElement {
@@ -3542,36 +3936,28 @@ export function CigaretteOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(CigaretteOffNode, "cigarette-off", true, props);
 }
 
-export function Circle(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleNode, "circle", true, props);
+export function Cinema(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CinemaNode, "cinema", true, props);
 }
 
-export function CircleAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleAlertNode, "circle-alert", true, props);
+export function Circle(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleNode, "circle", true, props);
 }
 
 export function CircleArrowDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleArrowDownNode, "circle-arrow-down", true, props);
 }
 
+export function CircleArrowDownLeftExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowDownLeftExitNode, "circle-arrow-down-left-exit", true, props);
+}
+
+export function CircleArrowDownRightExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowDownRightExitNode, "circle-arrow-down-right-exit", true, props);
+}
+
 export function CircleArrowLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleArrowLeftNode, "circle-arrow-left", true, props);
-}
-
-export function CircleArrowOutDownLeft(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleArrowOutDownLeftNode, "circle-arrow-out-down-left", true, props);
-}
-
-export function CircleArrowOutDownRight(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleArrowOutDownRightNode, "circle-arrow-out-down-right", true, props);
-}
-
-export function CircleArrowOutUpLeft(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleArrowOutUpLeftNode, "circle-arrow-out-up-left", true, props);
-}
-
-export function CircleArrowOutUpRight(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CircleArrowOutUpRightNode, "circle-arrow-out-up-right", true, props);
 }
 
 export function CircleArrowRight(props: BaseIconProps): ReactElement {
@@ -3580,6 +3966,18 @@ export function CircleArrowRight(props: BaseIconProps): ReactElement {
 
 export function CircleArrowUp(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleArrowUpNode, "circle-arrow-up", true, props);
+}
+
+export function CircleArrowUpLeftExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowUpLeftExitNode, "circle-arrow-up-left-exit", true, props);
+}
+
+export function CircleArrowUpRightExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowUpRightExitNode, "circle-arrow-up-right-exit", true, props);
+}
+
+export function CircleBounce(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleBounceNode, "circle-bounce", true, props);
 }
 
 export function CircleCheck(props: BaseIconProps): ReactElement {
@@ -3658,8 +4056,16 @@ export function CircleEuro(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleEuroNode, "circle-euro", true, props);
 }
 
+export function CircleExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleExclamationPointNode, "circle-exclamation-point", true, props);
+}
+
 export function CircleFadingArrowUp(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleFadingArrowUpNode, "circle-fading-arrow-up", true, props);
+}
+
+export function CircleFadingCheck(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleFadingCheckNode, "circle-fading-check", true, props);
 }
 
 export function CircleFadingPlay(props: BaseIconProps): ReactElement {
@@ -3782,6 +4188,10 @@ export function CircleLetterZ(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleLetterZNode, "circle-letter-z", true, props);
 }
 
+export function CircleList(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleListNode, "circle-list", true, props);
+}
+
 export function CircleMinus(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleMinusNode, "circle-minus", true, props);
 }
@@ -3796,6 +4206,10 @@ export function CirclePause(props: BaseIconProps): ReactElement {
 
 export function CirclePercent(props: BaseIconProps): ReactElement {
   return baseReactIcon(CirclePercentNode, "circle-percent", true, props);
+}
+
+export function CirclePersonArmsSpread(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CirclePersonArmsSpreadNode, "circle-person-arms-spread", true, props);
 }
 
 export function CirclePile(props: BaseIconProps): ReactElement {
@@ -3832,6 +4246,10 @@ export function CircleSlash2(props: BaseIconProps): ReactElement {
 
 export function CircleSmall(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleSmallNode, "circle-small", true, props);
+}
+
+export function CircleSpeedLines(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleSpeedLinesNode, "circle-speed-lines", true, props);
 }
 
 export function CircleStar(props: BaseIconProps): ReactElement {
@@ -3978,10 +4396,6 @@ export function Clock9(props: BaseIconProps): ReactElement {
   return baseReactIcon(Clock9Node, "clock-9", true, props);
 }
 
-export function ClockAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(ClockAlertNode, "clock-alert", true, props);
-}
-
 export function ClockArrowDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(ClockArrowDownNode, "clock-arrow-down", true, props);
 }
@@ -4002,6 +4416,10 @@ export function ClockCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(ClockCheckNode, "clock-check", true, props);
 }
 
+export function ClockExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ClockExclamationPointNode, "clock-exclamation-point", true, props);
+}
+
 export function ClockFading(props: BaseIconProps): ReactElement {
   return baseReactIcon(ClockFadingNode, "clock-fading", true, props);
 }
@@ -4016,10 +4434,6 @@ export function ClosedCaption(props: BaseIconProps): ReactElement {
 
 export function Cloud(props: BaseIconProps): ReactElement {
   return baseReactIcon(CloudNode, "cloud", true, props);
-}
-
-export function CloudAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CloudAlertNode, "cloud-alert", true, props);
 }
 
 export function CloudBackup(props: BaseIconProps): ReactElement {
@@ -4040,6 +4454,10 @@ export function CloudDownload(props: BaseIconProps): ReactElement {
 
 export function CloudDrizzle(props: BaseIconProps): ReactElement {
   return baseReactIcon(CloudDrizzleNode, "cloud-drizzle", true, props);
+}
+
+export function CloudExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CloudExclamationPointNode, "cloud-exclamation-point", true, props);
 }
 
 export function CloudFog(props: BaseIconProps): ReactElement {
@@ -4128,6 +4546,14 @@ export function Coins(props: BaseIconProps): ReactElement {
 
 export function Columns2(props: BaseIconProps): ReactElement {
   return baseReactIcon(Columns2Node, "columns-2", true, props);
+}
+
+export function Columns2PlusLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(Columns2PlusLeftNode, "columns-2-plus-left", true, props);
+}
+
+export function Columns2PlusRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(Columns2PlusRightNode, "columns-2-plus-right", true, props);
 }
 
 export function Columns3(props: BaseIconProps): ReactElement {
@@ -4224,10 +4650,6 @@ export function CopyX(props: BaseIconProps): ReactElement {
 
 export function Copyleft(props: BaseIconProps): ReactElement {
   return baseReactIcon(CopyleftNode, "copyleft", true, props);
-}
-
-export function Copyright(props: BaseIconProps): ReactElement {
-  return baseReactIcon(CopyrightNode, "copyright", true, props);
 }
 
 export function CornerDownLeft(props: BaseIconProps): ReactElement {
@@ -4402,6 +4824,18 @@ export function Dessert(props: BaseIconProps): ReactElement {
   return baseReactIcon(DessertNode, "dessert", true, props);
 }
 
+export function DiagramFlowHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(DiagramFlowHorizontalNode, "diagram-flow-horizontal", true, props);
+}
+
+export function DiagramFlowVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(DiagramFlowVerticalNode, "diagram-flow-vertical", true, props);
+}
+
+export function DiagramSankey(props: BaseIconProps): ReactElement {
+  return baseReactIcon(DiagramSankeyNode, "diagram-sankey", true, props);
+}
+
 export function Diameter(props: BaseIconProps): ReactElement {
   return baseReactIcon(DiameterNode, "diameter", true, props);
 }
@@ -4470,6 +4904,10 @@ export function DiscAlbum(props: BaseIconProps): ReactElement {
   return baseReactIcon(DiscAlbumNode, "disc-album", true, props);
 }
 
+export function DisplayPort(props: BaseIconProps): ReactElement {
+  return baseReactIcon(DisplayPortNode, "display-port", true, props);
+}
+
 export function Divide(props: BaseIconProps): ReactElement {
   return baseReactIcon(DivideNode, "divide", true, props);
 }
@@ -4488,6 +4926,10 @@ export function Dock(props: BaseIconProps): ReactElement {
 
 export function Dog(props: BaseIconProps): ReactElement {
   return baseReactIcon(DogNode, "dog", true, props);
+}
+
+export function Doghouse(props: BaseIconProps): ReactElement {
+  return baseReactIcon(DoghouseNode, "doghouse", true, props);
 }
 
 export function DollarSign(props: BaseIconProps): ReactElement {
@@ -4626,6 +5068,10 @@ export function Eject(props: BaseIconProps): ReactElement {
   return baseReactIcon(EjectNode, "eject", true, props);
 }
 
+export function Elevator(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ElevatorNode, "elevator", true, props);
+}
+
 export function Ellipse(props: BaseIconProps): ReactElement {
   return baseReactIcon(EllipseNode, "ellipse", true, props);
 }
@@ -4676,6 +5122,10 @@ export function Euro(props: BaseIconProps): ReactElement {
 
 export function EvCharger(props: BaseIconProps): ReactElement {
   return baseReactIcon(EvChargerNode, "ev-charger", true, props);
+}
+
+export function ExclamationMark(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ExclamationMarkNode, "exclamation-mark", true, props);
 }
 
 export function Expand(props: BaseIconProps): ReactElement {
@@ -4826,6 +5276,10 @@ export function FileCog(props: BaseIconProps): ReactElement {
   return baseReactIcon(FileCogNode, "file-cog", true, props);
 }
 
+export function FileDatabase(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FileDatabaseNode, "file-database", true, props);
+}
+
 export function FileDiff(props: BaseIconProps): ReactElement {
   return baseReactIcon(FileDiffNode, "file-diff", true, props);
 }
@@ -4944,6 +5398,10 @@ export function FileTerminal(props: BaseIconProps): ReactElement {
 
 export function FileText(props: BaseIconProps): ReactElement {
   return baseReactIcon(FileTextNode, "file-text", true, props);
+}
+
+export function FileTextSparkles(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FileTextSparklesNode, "file-text-sparkles", true, props);
 }
 
 export function FileType(props: BaseIconProps): ReactElement {
@@ -5070,14 +5528,6 @@ export function Focus(props: BaseIconProps): ReactElement {
   return baseReactIcon(FocusNode, "focus", true, props);
 }
 
-export function FoldHorizontal(props: BaseIconProps): ReactElement {
-  return baseReactIcon(FoldHorizontalNode, "fold-horizontal", true, props);
-}
-
-export function FoldVertical(props: BaseIconProps): ReactElement {
-  return baseReactIcon(FoldVerticalNode, "fold-vertical", true, props);
-}
-
 export function Folder(props: BaseIconProps): ReactElement {
   return baseReactIcon(FolderNode, "folder", true, props);
 }
@@ -5150,6 +5600,10 @@ export function FolderMinus(props: BaseIconProps): ReactElement {
   return baseReactIcon(FolderMinusNode, "folder-minus", true, props);
 }
 
+export function FolderNetwork(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FolderNetworkNode, "folder-network", true, props);
+}
+
 export function FolderOpen(props: BaseIconProps): ReactElement {
   return baseReactIcon(FolderOpenNode, "folder-open", true, props);
 }
@@ -5168,6 +5622,10 @@ export function FolderPen(props: BaseIconProps): ReactElement {
 
 export function FolderPlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(FolderPlusNode, "folder-plus", true, props);
+}
+
+export function FolderPlusCorner(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FolderPlusCornerNode, "folder-plus-corner", true, props);
 }
 
 export function FolderRoot(props: BaseIconProps): ReactElement {
@@ -5212,6 +5670,14 @@ export function FolderX(props: BaseIconProps): ReactElement {
 
 export function Folders(props: BaseIconProps): ReactElement {
   return baseReactIcon(FoldersNode, "folders", true, props);
+}
+
+export function Football(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FootballNode, "football", true, props);
+}
+
+export function FootballHelmet(props: BaseIconProps): ReactElement {
+  return baseReactIcon(FootballHelmetNode, "football-helmet", true, props);
 }
 
 export function Footprints(props: BaseIconProps): ReactElement {
@@ -5410,8 +5876,16 @@ export function Globe(props: BaseIconProps): ReactElement {
   return baseReactIcon(GlobeNode, "globe", true, props);
 }
 
+export function GlobeBan(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GlobeBanNode, "globe-ban", true, props);
+}
+
 export function GlobeCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(GlobeCheckNode, "globe-check", true, props);
+}
+
+export function GlobeClock(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GlobeClockNode, "globe-clock", true, props);
 }
 
 export function GlobeCode(props: BaseIconProps): ReactElement {
@@ -5426,12 +5900,20 @@ export function GlobeOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(GlobeOffNode, "globe-off", true, props);
 }
 
+export function GlobePlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GlobePlusNode, "globe-plus", true, props);
+}
+
 export function GlobeX(props: BaseIconProps): ReactElement {
   return baseReactIcon(GlobeXNode, "globe-x", true, props);
 }
 
 export function Goal(props: BaseIconProps): ReactElement {
   return baseReactIcon(GoalNode, "goal", true, props);
+}
+
+export function GolfBall(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GolfBallNode, "golf-ball", true, props);
 }
 
 export function Gpu(props: BaseIconProps): ReactElement {
@@ -5448,6 +5930,14 @@ export function Grape(props: BaseIconProps): ReactElement {
 
 export function GraphHub(props: BaseIconProps): ReactElement {
   return baseReactIcon(GraphHubNode, "graph-hub", true, props);
+}
+
+export function GraphPath(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GraphPathNode, "graph-path", true, props);
+}
+
+export function GraphRing(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GraphRingNode, "graph-ring", true, props);
 }
 
 export function GraphStar(props: BaseIconProps): ReactElement {
@@ -5476,6 +5966,22 @@ export function Grid3x2(props: BaseIconProps): ReactElement {
 
 export function Grid3x3(props: BaseIconProps): ReactElement {
   return baseReactIcon(Grid3x3Node, "grid-3x3", true, props);
+}
+
+export function Grid3x3Off(props: BaseIconProps): ReactElement {
+  return baseReactIcon(Grid3x3OffNode, "grid-3x3-off", true, props);
+}
+
+export function GridLines(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GridLinesNode, "grid-lines", true, props);
+}
+
+export function GridLinesHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GridLinesHorizontalNode, "grid-lines-horizontal", true, props);
+}
+
+export function GridLinesVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(GridLinesVerticalNode, "grid-lines-vertical", true, props);
 }
 
 export function Grip(props: BaseIconProps): ReactElement {
@@ -5554,12 +6060,20 @@ export function HandPlatter(props: BaseIconProps): ReactElement {
   return baseReactIcon(HandPlatterNode, "hand-platter", true, props);
 }
 
+export function HandTruck(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HandTruckNode, "hand-truck", true, props);
+}
+
 export function Handbag(props: BaseIconProps): ReactElement {
   return baseReactIcon(HandbagNode, "handbag", true, props);
 }
 
 export function HandleBottomRight(props: BaseIconProps): ReactElement {
   return baseReactIcon(HandleBottomRightNode, "handle-bottom-right", true, props);
+}
+
+export function HandsFolded(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HandsFoldedNode, "hands-folded", true, props);
 }
 
 export function Handshake(props: BaseIconProps): ReactElement {
@@ -5694,6 +6208,10 @@ export function HockeyStick(props: BaseIconProps): ReactElement {
   return baseReactIcon(HockeyStickNode, "hockey-stick", true, props);
 }
 
+export function Hole(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HoleNode, "hole", true, props);
+}
+
 export function Hop(props: BaseIconProps): ReactElement {
   return baseReactIcon(HopNode, "hop", true, props);
 }
@@ -5726,6 +6244,14 @@ export function House(props: BaseIconProps): ReactElement {
   return baseReactIcon(HouseNode, "house", true, props);
 }
 
+export function HouseArrowLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HouseArrowLeftNode, "house-arrow-left", true, props);
+}
+
+export function HouseArrowRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HouseArrowRightNode, "house-arrow-right", true, props);
+}
+
 export function HouseCog(props: BaseIconProps): ReactElement {
   return baseReactIcon(HouseCogNode, "house-cog", true, props);
 }
@@ -5740,6 +6266,10 @@ export function HousePlug(props: BaseIconProps): ReactElement {
 
 export function HousePlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(HousePlusNode, "house-plus", true, props);
+}
+
+export function HousePlusCenter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HousePlusCenterNode, "house-plus-center", true, props);
 }
 
 export function HouseWifi(props: BaseIconProps): ReactElement {
@@ -5758,6 +6288,10 @@ export function IceCreamCone(props: BaseIconProps): ReactElement {
   return baseReactIcon(IceCreamConeNode, "ice-cream-cone", true, props);
 }
 
+export function IceSkate(props: BaseIconProps): ReactElement {
+  return baseReactIcon(IceSkateNode, "ice-skate", true, props);
+}
+
 export function IdCard(props: BaseIconProps): ReactElement {
   return baseReactIcon(IdCardNode, "id-card", true, props);
 }
@@ -5774,6 +6308,10 @@ export function ImageDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(ImageDownNode, "image-down", true, props);
 }
 
+export function ImageExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ImageExclamationPointNode, "image-exclamation-point", true, props);
+}
+
 export function ImageMinus(props: BaseIconProps): ReactElement {
   return baseReactIcon(ImageMinusNode, "image-minus", true, props);
 }
@@ -5788,6 +6326,10 @@ export function ImagePlay(props: BaseIconProps): ReactElement {
 
 export function ImagePlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(ImagePlusNode, "image-plus", true, props);
+}
+
+export function ImageSparkles(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ImageSparklesNode, "image-sparkles", true, props);
 }
 
 export function ImageUp(props: BaseIconProps): ReactElement {
@@ -5840,6 +6382,10 @@ export function IterationCw(props: BaseIconProps): ReactElement {
 
 export function IvBag(props: BaseIconProps): ReactElement {
   return baseReactIcon(IvBagNode, "iv-bag", true, props);
+}
+
+export function Jacket(props: BaseIconProps): ReactElement {
+  return baseReactIcon(JacketNode, "jacket", true, props);
 }
 
 export function JapaneseYen(props: BaseIconProps): ReactElement {
@@ -6004,6 +6550,10 @@ export function LayoutGrid(props: BaseIconProps): ReactElement {
 
 export function LayoutGridCircles(props: BaseIconProps): ReactElement {
   return baseReactIcon(LayoutGridCirclesNode, "layout-grid-circles", true, props);
+}
+
+export function LayoutGridPlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LayoutGridPlusNode, "layout-grid-plus", true, props);
 }
 
 export function LayoutList(props: BaseIconProps): ReactElement {
@@ -6218,12 +6768,28 @@ export function Link(props: BaseIconProps): ReactElement {
   return baseReactIcon(LinkNode, "link", true, props);
 }
 
-export function Link2(props: BaseIconProps): ReactElement {
-  return baseReactIcon(Link2Node, "link-2", true, props);
+export function LinkBroken(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkBrokenNode, "link-broken", true, props);
 }
 
-export function Link2Off(props: BaseIconProps): ReactElement {
-  return baseReactIcon(Link2OffNode, "link-2-off", true, props);
+export function LinkHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalNode, "link-horizontal", true, props);
+}
+
+export function LinkHorizontalBroken(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalBrokenNode, "link-horizontal-broken", true, props);
+}
+
+export function LinkHorizontalOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalOffNode, "link-horizontal-off", true, props);
+}
+
+export function LinkInterlocked(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkInterlockedNode, "link-interlocked", true, props);
+}
+
+export function LinkOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkOffNode, "link-off", true, props);
 }
 
 export function List(props: BaseIconProps): ReactElement {
@@ -6322,6 +6888,10 @@ export function ListX(props: BaseIconProps): ReactElement {
   return baseReactIcon(ListXNode, "list-x", true, props);
 }
 
+export function ListXCorner(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ListXCornerNode, "list-x-corner", true, props);
+}
+
 export function Loader(props: BaseIconProps): ReactElement {
   return baseReactIcon(LoaderNode, "loader", true, props);
 }
@@ -6406,6 +6976,10 @@ export function MailDot(props: BaseIconProps): ReactElement {
   return baseReactIcon(MailDotNode, "mail-dot", true, props);
 }
 
+export function MailExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MailExclamationPointNode, "mail-exclamation-point", true, props);
+}
+
 export function MailMinus(props: BaseIconProps): ReactElement {
   return baseReactIcon(MailMinusNode, "mail-minus", true, props);
 }
@@ -6430,8 +7004,8 @@ export function MailSearch(props: BaseIconProps): ReactElement {
   return baseReactIcon(MailSearchNode, "mail-search", true, props);
 }
 
-export function MailWarning(props: BaseIconProps): ReactElement {
-  return baseReactIcon(MailWarningNode, "mail-warning", true, props);
+export function MailSend(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MailSendNode, "mail-send", true, props);
 }
 
 export function MailX(props: BaseIconProps): ReactElement {
@@ -6444,6 +7018,10 @@ export function Mailbox(props: BaseIconProps): ReactElement {
 
 export function Mails(props: BaseIconProps): ReactElement {
   return baseReactIcon(MailsNode, "mails", true, props);
+}
+
+export function Mango(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MangoNode, "mango", true, props);
 }
 
 export function Map(props: BaseIconProps): ReactElement {
@@ -6514,6 +7092,34 @@ export function MapPlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(MapPlusNode, "map-plus", true, props);
 }
 
+export function Margin(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginNode, "margin", true, props);
+}
+
+export function MarginBottom(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginBottomNode, "margin-bottom", true, props);
+}
+
+export function MarginHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginHorizontalNode, "margin-horizontal", true, props);
+}
+
+export function MarginLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginLeftNode, "margin-left", true, props);
+}
+
+export function MarginRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginRightNode, "margin-right", true, props);
+}
+
+export function MarginTop(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginTopNode, "margin-top", true, props);
+}
+
+export function MarginVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MarginVerticalNode, "margin-vertical", true, props);
+}
+
 export function Mars(props: BaseIconProps): ReactElement {
   return baseReactIcon(MarsNode, "mars", true, props);
 }
@@ -6578,6 +7184,10 @@ export function MessageCircleDashedCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageCircleDashedCheckNode, "message-circle-dashed-check", true, props);
 }
 
+export function MessageCircleExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MessageCircleExclamationPointNode, "message-circle-exclamation-point", true, props);
+}
+
 export function MessageCircleHeart(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageCircleHeartNode, "message-circle-heart", true, props);
 }
@@ -6606,10 +7216,6 @@ export function MessageCircleText(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageCircleTextNode, "message-circle-text", true, props);
 }
 
-export function MessageCircleWarning(props: BaseIconProps): ReactElement {
-  return baseReactIcon(MessageCircleWarningNode, "message-circle-warning", true, props);
-}
-
 export function MessageCircleX(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageCircleXNode, "message-circle-x", true, props);
 }
@@ -6636,6 +7242,10 @@ export function MessageSquareDiff(props: BaseIconProps): ReactElement {
 
 export function MessageSquareDot(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageSquareDotNode, "message-square-dot", true, props);
+}
+
+export function MessageSquareExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MessageSquareExclamationPointNode, "message-square-exclamation-point", true, props);
 }
 
 export function MessageSquareHeart(props: BaseIconProps): ReactElement {
@@ -6672,10 +7282,6 @@ export function MessageSquareShare(props: BaseIconProps): ReactElement {
 
 export function MessageSquareText(props: BaseIconProps): ReactElement {
   return baseReactIcon(MessageSquareTextNode, "message-square-text", true, props);
-}
-
-export function MessageSquareWarning(props: BaseIconProps): ReactElement {
-  return baseReactIcon(MessageSquareWarningNode, "message-square-warning", true, props);
 }
 
 export function MessageSquareX(props: BaseIconProps): ReactElement {
@@ -6766,6 +7372,10 @@ export function Monitor(props: BaseIconProps): ReactElement {
   return baseReactIcon(MonitorNode, "monitor", true, props);
 }
 
+export function MonitorActivity(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MonitorActivityNode, "monitor-activity", true, props);
+}
+
 export function MonitorCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(MonitorCheckNode, "monitor-check", true, props);
 }
@@ -6838,12 +7448,20 @@ export function MopSparkles(props: BaseIconProps): ReactElement {
   return baseReactIcon(MopSparklesNode, "mop-sparkles", true, props);
 }
 
+export function Moped(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MopedNode, "moped", true, props);
+}
+
 export function Mosque(props: BaseIconProps): ReactElement {
   return baseReactIcon(MosqueNode, "mosque", true, props);
 }
 
 export function Motorbike(props: BaseIconProps): ReactElement {
   return baseReactIcon(MotorbikeNode, "motorbike", true, props);
+}
+
+export function MoundShovel(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MoundShovelNode, "mound-shovel", true, props);
 }
 
 export function Mountain(props: BaseIconProps): ReactElement {
@@ -6958,16 +7576,16 @@ export function Navigation(props: BaseIconProps): ReactElement {
   return baseReactIcon(NavigationNode, "navigation", true, props);
 }
 
-export function Navigation2(props: BaseIconProps): ReactElement {
-  return baseReactIcon(Navigation2Node, "navigation-2", true, props);
-}
-
-export function Navigation2Off(props: BaseIconProps): ReactElement {
-  return baseReactIcon(Navigation2OffNode, "navigation-2-off", true, props);
-}
-
 export function NavigationOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(NavigationOffNode, "navigation-off", true, props);
+}
+
+export function NavigationVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(NavigationVerticalNode, "navigation-vertical", true, props);
+}
+
+export function NavigationVerticalOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(NavigationVerticalOffNode, "navigation-vertical-off", true, props);
 }
 
 export function NepaliRupee(props: BaseIconProps): ReactElement {
@@ -6984,6 +7602,10 @@ export function Newspaper(props: BaseIconProps): ReactElement {
 
 export function Nfc(props: BaseIconProps): ReactElement {
   return baseReactIcon(NfcNode, "nfc", true, props);
+}
+
+export function NigerianNaira(props: BaseIconProps): ReactElement {
+  return baseReactIcon(NigerianNairaNode, "nigerian-naira", true, props);
 }
 
 export function NonBinary(props: BaseIconProps): ReactElement {
@@ -7034,8 +7656,8 @@ export function Octagon(props: BaseIconProps): ReactElement {
   return baseReactIcon(OctagonNode, "octagon", true, props);
 }
 
-export function OctagonAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(OctagonAlertNode, "octagon-alert", true, props);
+export function OctagonExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(OctagonExclamationPointNode, "octagon-exclamation-point", true, props);
 }
 
 export function OctagonMinus(props: BaseIconProps): ReactElement {
@@ -7052,6 +7674,10 @@ export function OctagonX(props: BaseIconProps): ReactElement {
 
 export function Omega(props: BaseIconProps): ReactElement {
   return baseReactIcon(OmegaNode, "omega", true, props);
+}
+
+export function Opacity(props: BaseIconProps): ReactElement {
+  return baseReactIcon(OpacityNode, "opacity", true, props);
 }
 
 export function Option(props: BaseIconProps): ReactElement {
@@ -7074,6 +7700,10 @@ export function Package2(props: BaseIconProps): ReactElement {
   return baseReactIcon(Package2Node, "package-2", true, props);
 }
 
+export function PackageArrowBendUpLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PackageArrowBendUpLeftNode, "package-arrow-bend-up-left", true, props);
+}
+
 export function PackageCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(PackageCheckNode, "package-check", true, props);
 }
@@ -7086,8 +7716,16 @@ export function PackageOpen(props: BaseIconProps): ReactElement {
   return baseReactIcon(PackageOpenNode, "package-open", true, props);
 }
 
+export function PackagePen(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PackagePenNode, "package-pen", true, props);
+}
+
 export function PackagePlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(PackagePlusNode, "package-plus", true, props);
+}
+
+export function PackageQuestionMark(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PackageQuestionMarkNode, "package-question-mark", true, props);
 }
 
 export function PackageSearch(props: BaseIconProps): ReactElement {
@@ -7100,6 +7738,10 @@ export function PackageX(props: BaseIconProps): ReactElement {
 
 export function PaintBucket(props: BaseIconProps): ReactElement {
   return baseReactIcon(PaintBucketNode, "paint-bucket", true, props);
+}
+
+export function PaintGun(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PaintGunNode, "paint-gun", true, props);
 }
 
 export function PaintRoller(props: BaseIconProps): ReactElement {
@@ -7294,8 +7936,60 @@ export function PerfumeBottle(props: BaseIconProps): ReactElement {
   return baseReactIcon(PerfumeBottleNode, "perfume-bottle", true, props);
 }
 
-export function PersonStanding(props: BaseIconProps): ReactElement {
-  return baseReactIcon(PersonStandingNode, "person-standing", true, props);
+export function Person(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonNode, "person", true, props);
+}
+
+export function PersonArmsSpread(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonArmsSpreadNode, "person-arms-spread", true, props);
+}
+
+export function PersonCycling(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonCyclingNode, "person-cycling", true, props);
+}
+
+export function PersonEllipse(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonEllipseNode, "person-ellipse", true, props);
+}
+
+export function PersonHeight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonHeightNode, "person-height", true, props);
+}
+
+export function PersonRunning(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonRunningNode, "person-running", true, props);
+}
+
+export function PersonSitting(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonSittingNode, "person-sitting", true, props);
+}
+
+export function PersonSwimming(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonSwimmingNode, "person-swimming", true, props);
+}
+
+export function PersonWalking(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWalkingNode, "person-walking", true, props);
+}
+
+export function PersonWalkingCane(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWalkingCaneNode, "person-walking-cane", true, props);
+}
+
+export function PersonWalkingStick(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWalkingStickNode, "person-walking-stick", true, props);
+}
+
+export function PersonWheelchair(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWheelchairNode, "person-wheelchair", true, props);
+}
+
+export function PersonWheelchairMobility(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWheelchairMobilityNode, "person-wheelchair-mobility", true, props);
+}
+
+export function PersonsHoldingHands(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonsHoldingHandsNode, "persons-holding-hands", true, props);
 }
 
 export function Phi(props: BaseIconProps): ReactElement {
@@ -7404,6 +8098,10 @@ export function Plane(props: BaseIconProps): ReactElement {
 
 export function PlaneLanding(props: BaseIconProps): ReactElement {
   return baseReactIcon(PlaneLandingNode, "plane-landing", true, props);
+}
+
+export function PlaneOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PlaneOffNode, "plane-off", true, props);
 }
 
 export function PlaneTakeoff(props: BaseIconProps): ReactElement {
@@ -7526,6 +8224,10 @@ export function QrCode(props: BaseIconProps): ReactElement {
   return baseReactIcon(QrCodeNode, "qr-code", true, props);
 }
 
+export function QuestionMark(props: BaseIconProps): ReactElement {
+  return baseReactIcon(QuestionMarkNode, "question-mark", true, props);
+}
+
 export function Quote(props: BaseIconProps): ReactElement {
   return baseReactIcon(QuoteNode, "quote", true, props);
 }
@@ -7634,8 +8336,20 @@ export function RectangleHorizontal(props: BaseIconProps): ReactElement {
   return baseReactIcon(RectangleHorizontalNode, "rectangle-horizontal", true, props);
 }
 
+export function RectangleHorizontalPlay(props: BaseIconProps): ReactElement {
+  return baseReactIcon(RectangleHorizontalPlayNode, "rectangle-horizontal-play", true, props);
+}
+
+export function RectangleHorizontalPlus(props: BaseIconProps): ReactElement {
+  return baseReactIcon(RectangleHorizontalPlusNode, "rectangle-horizontal-plus", true, props);
+}
+
 export function RectangleVertical(props: BaseIconProps): ReactElement {
   return baseReactIcon(RectangleVerticalNode, "rectangle-vertical", true, props);
+}
+
+export function RectangleVerticalArrowDown(props: BaseIconProps): ReactElement {
+  return baseReactIcon(RectangleVerticalArrowDownNode, "rectangle-vertical-arrow-down", true, props);
 }
 
 export function Recycle(props: BaseIconProps): ReactElement {
@@ -7790,6 +8504,10 @@ export function Route(props: BaseIconProps): ReactElement {
   return baseReactIcon(RouteNode, "route", true, props);
 }
 
+export function RouteArrowRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(RouteArrowRightNode, "route-arrow-right", true, props);
+}
+
 export function RouteOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(RouteOffNode, "route-off", true, props);
 }
@@ -7800,6 +8518,14 @@ export function Router(props: BaseIconProps): ReactElement {
 
 export function Rows2(props: BaseIconProps): ReactElement {
   return baseReactIcon(Rows2Node, "rows-2", true, props);
+}
+
+export function Rows2PlusBottom(props: BaseIconProps): ReactElement {
+  return baseReactIcon(Rows2PlusBottomNode, "rows-2-plus-bottom", true, props);
+}
+
+export function Rows2PlusTop(props: BaseIconProps): ReactElement {
+  return baseReactIcon(Rows2PlusTopNode, "rows-2-plus-top", true, props);
 }
 
 export function Rows3(props: BaseIconProps): ReactElement {
@@ -7966,6 +8692,10 @@ export function Screw(props: BaseIconProps): ReactElement {
   return baseReactIcon(ScrewNode, "screw", true, props);
 }
 
+export function Screwdriver(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ScrewdriverNode, "screwdriver", true, props);
+}
+
 export function Scroll(props: BaseIconProps): ReactElement {
   return baseReactIcon(ScrollNode, "scroll", true, props);
 }
@@ -7978,10 +8708,6 @@ export function Search(props: BaseIconProps): ReactElement {
   return baseReactIcon(SearchNode, "search", true, props);
 }
 
-export function SearchAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SearchAlertNode, "search-alert", true, props);
-}
-
 export function SearchCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(SearchCheckNode, "search-check", true, props);
 }
@@ -7990,8 +8716,16 @@ export function SearchCode(props: BaseIconProps): ReactElement {
   return baseReactIcon(SearchCodeNode, "search-code", true, props);
 }
 
+export function SearchExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SearchExclamationPointNode, "search-exclamation-point", true, props);
+}
+
 export function SearchSlash(props: BaseIconProps): ReactElement {
   return baseReactIcon(SearchSlashNode, "search-slash", true, props);
+}
+
+export function SearchSparkles(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SearchSparklesNode, "search-sparkles", true, props);
 }
 
 export function SearchX(props: BaseIconProps): ReactElement {
@@ -8082,10 +8816,6 @@ export function Shield(props: BaseIconProps): ReactElement {
   return baseReactIcon(ShieldNode, "shield", true, props);
 }
 
-export function ShieldAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(ShieldAlertNode, "shield-alert", true, props);
-}
-
 export function ShieldBan(props: BaseIconProps): ReactElement {
   return baseReactIcon(ShieldBanNode, "shield-ban", true, props);
 }
@@ -8104,6 +8834,10 @@ export function ShieldCogCorner(props: BaseIconProps): ReactElement {
 
 export function ShieldEllipsis(props: BaseIconProps): ReactElement {
   return baseReactIcon(ShieldEllipsisNode, "shield-ellipsis", true, props);
+}
+
+export function ShieldExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ShieldExclamationPointNode, "shield-exclamation-point", true, props);
 }
 
 export function ShieldHalf(props: BaseIconProps): ReactElement {
@@ -8212,6 +8946,10 @@ export function Shrub(props: BaseIconProps): ReactElement {
 
 export function Shuffle(props: BaseIconProps): ReactElement {
   return baseReactIcon(ShuffleNode, "shuffle", true, props);
+}
+
+export function Shuttlecock(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ShuttlecockNode, "shuttlecock", true, props);
 }
 
 export function Sigma(props: BaseIconProps): ReactElement {
@@ -8406,32 +9144,48 @@ export function SquareArrowDown(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowDownNode, "square-arrow-down", true, props);
 }
 
+export function SquareArrowDownEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownEnterNode, "square-arrow-down-enter", true, props);
+}
+
+export function SquareArrowDownExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownExitNode, "square-arrow-down-exit", true, props);
+}
+
 export function SquareArrowDownLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowDownLeftNode, "square-arrow-down-left", true, props);
+}
+
+export function SquareArrowDownLeftEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownLeftEnterNode, "square-arrow-down-left-enter", true, props);
+}
+
+export function SquareArrowDownLeftExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownLeftExitNode, "square-arrow-down-left-exit", true, props);
 }
 
 export function SquareArrowDownRight(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowDownRightNode, "square-arrow-down-right", true, props);
 }
 
+export function SquareArrowDownRightEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownRightEnterNode, "square-arrow-down-right-enter", true, props);
+}
+
+export function SquareArrowDownRightExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownRightExitNode, "square-arrow-down-right-exit", true, props);
+}
+
 export function SquareArrowLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowLeftNode, "square-arrow-left", true, props);
 }
 
-export function SquareArrowOutDownLeft(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareArrowOutDownLeftNode, "square-arrow-out-down-left", true, props);
+export function SquareArrowLeftEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowLeftEnterNode, "square-arrow-left-enter", true, props);
 }
 
-export function SquareArrowOutDownRight(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareArrowOutDownRightNode, "square-arrow-out-down-right", true, props);
-}
-
-export function SquareArrowOutUpLeft(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareArrowOutUpLeftNode, "square-arrow-out-up-left", true, props);
-}
-
-export function SquareArrowOutUpRight(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareArrowOutUpRightNode, "square-arrow-out-up-right", true, props);
+export function SquareArrowLeftExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowLeftExitNode, "square-arrow-left-exit", true, props);
 }
 
 export function SquareArrowRight(props: BaseIconProps): ReactElement {
@@ -8450,16 +9204,56 @@ export function SquareArrowUp(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowUpNode, "square-arrow-up", true, props);
 }
 
+export function SquareArrowUpEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpEnterNode, "square-arrow-up-enter", true, props);
+}
+
+export function SquareArrowUpExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpExitNode, "square-arrow-up-exit", true, props);
+}
+
 export function SquareArrowUpLeft(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowUpLeftNode, "square-arrow-up-left", true, props);
+}
+
+export function SquareArrowUpLeftEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpLeftEnterNode, "square-arrow-up-left-enter", true, props);
+}
+
+export function SquareArrowUpLeftExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpLeftExitNode, "square-arrow-up-left-exit", true, props);
 }
 
 export function SquareArrowUpRight(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareArrowUpRightNode, "square-arrow-up-right", true, props);
 }
 
+export function SquareArrowUpRightEnter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpRightEnterNode, "square-arrow-up-right-enter", true, props);
+}
+
+export function SquareArrowUpRightExit(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpRightExitNode, "square-arrow-up-right-exit", true, props);
+}
+
 export function SquareAsterisk(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareAsteriskNode, "square-asterisk", true, props);
+}
+
+export function SquareAxisDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisDashedHorizontalNode, "square-axis-dashed-horizontal", true, props);
+}
+
+export function SquareAxisDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisDashedVerticalNode, "square-axis-dashed-vertical", true, props);
+}
+
+export function SquareAxisHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisHorizontalNode, "square-axis-horizontal", true, props);
+}
+
+export function SquareAxisVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisVerticalNode, "square-axis-vertical", true, props);
 }
 
 export function SquareBookmark(props: BaseIconProps): ReactElement {
@@ -8468,14 +9262,6 @@ export function SquareBookmark(props: BaseIconProps): ReactElement {
 
 export function SquareBottomDashedScissors(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareBottomDashedScissorsNode, "square-bottom-dashed-scissors", true, props);
-}
-
-export function SquareCenterlineDashedHorizontal(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareCenterlineDashedHorizontalNode, "square-centerline-dashed-horizontal", true, props);
-}
-
-export function SquareCenterlineDashedVertical(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareCenterlineDashedVerticalNode, "square-centerline-dashed-vertical", true, props);
 }
 
 export function SquareChartGantt(props: BaseIconProps): ReactElement {
@@ -8548,6 +9334,10 @@ export function SquareDashedMousePointer(props: BaseIconProps): ReactElement {
 
 export function SquareDashedPlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareDashedPlusNode, "square-dashed-plus", true, props);
+}
+
+export function SquareDashedSearch(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareDashedSearchNode, "square-dashed-search", true, props);
 }
 
 export function SquareDashedText(props: BaseIconProps): ReactElement {
@@ -8710,6 +9500,10 @@ export function SquareLibrary(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareLibraryNode, "square-library", true, props);
 }
 
+export function SquareList(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareListNode, "square-list", true, props);
+}
+
 export function SquareMenu(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareMenuNode, "square-menu", true, props);
 }
@@ -8724,6 +9518,34 @@ export function SquareMousePointer(props: BaseIconProps): ReactElement {
 
 export function SquareOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareOffNode, "square-off", true, props);
+}
+
+export function SquarePadding(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingNode, "square-padding", true, props);
+}
+
+export function SquarePaddingBottom(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingBottomNode, "square-padding-bottom", true, props);
+}
+
+export function SquarePaddingHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingHorizontalNode, "square-padding-horizontal", true, props);
+}
+
+export function SquarePaddingLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingLeftNode, "square-padding-left", true, props);
+}
+
+export function SquarePaddingRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingRightNode, "square-padding-right", true, props);
+}
+
+export function SquarePaddingTop(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingTopNode, "square-padding-top", true, props);
+}
+
+export function SquarePaddingVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePaddingVerticalNode, "square-padding-vertical", true, props);
 }
 
 export function SquarePause(props: BaseIconProps): ReactElement {
@@ -8754,6 +9576,10 @@ export function SquarePlus(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquarePlusNode, "square-plus", true, props);
 }
 
+export function SquarePlusCorner(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquarePlusCornerNode, "square-plus-corner", true, props);
+}
+
 export function SquarePower(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquarePowerNode, "square-power", true, props);
 }
@@ -8782,14 +9608,6 @@ export function SquareSparkles(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareSparklesNode, "square-sparkles", true, props);
 }
 
-export function SquareSplitHorizontal(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareSplitHorizontalNode, "square-split-horizontal", true, props);
-}
-
-export function SquareSplitVertical(props: BaseIconProps): ReactElement {
-  return baseReactIcon(SquareSplitVerticalNode, "square-split-vertical", true, props);
-}
-
 export function SquareSquare(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareSquareNode, "square-square", true, props);
 }
@@ -8812,6 +9630,42 @@ export function SquareTerminal(props: BaseIconProps): ReactElement {
 
 export function SquareText(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareTextNode, "square-text", true, props);
+}
+
+export function SquareTextAlignBottomCenter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignBottomCenterNode, "square-text-align-bottom-center", true, props);
+}
+
+export function SquareTextAlignBottomLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignBottomLeftNode, "square-text-align-bottom-left", true, props);
+}
+
+export function SquareTextAlignBottomRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignBottomRightNode, "square-text-align-bottom-right", true, props);
+}
+
+export function SquareTextAlignMiddleCenter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignMiddleCenterNode, "square-text-align-middle-center", true, props);
+}
+
+export function SquareTextAlignMiddleLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignMiddleLeftNode, "square-text-align-middle-left", true, props);
+}
+
+export function SquareTextAlignMiddleRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignMiddleRightNode, "square-text-align-middle-right", true, props);
+}
+
+export function SquareTextAlignTopCenter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignTopCenterNode, "square-text-align-top-center", true, props);
+}
+
+export function SquareTextAlignTopLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignTopLeftNode, "square-text-align-top-left", true, props);
+}
+
+export function SquareTextAlignTopRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareTextAlignTopRightNode, "square-text-align-top-right", true, props);
 }
 
 export function SquareUser(props: BaseIconProps): ReactElement {
@@ -8854,6 +9708,14 @@ export function Squirrel(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquirrelNode, "squirrel", true, props);
 }
 
+export function StairsArrowDownLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StairsArrowDownLeftNode, "stairs-arrow-down-left", true, props);
+}
+
+export function StairsArrowUpRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StairsArrowUpRightNode, "stairs-arrow-up-right", true, props);
+}
+
 export function Stamp(props: BaseIconProps): ReactElement {
   return baseReactIcon(StampNode, "stamp", true, props);
 }
@@ -8884,6 +9746,10 @@ export function StarPlus(props: BaseIconProps): ReactElement {
 
 export function StarX(props: BaseIconProps): ReactElement {
   return baseReactIcon(StarXNode, "star-x", true, props);
+}
+
+export function SteeringWheel(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SteeringWheelNode, "steering-wheel", true, props);
 }
 
 export function StepBack(props: BaseIconProps): ReactElement {
@@ -8948,6 +9814,34 @@ export function StretchVertical(props: BaseIconProps): ReactElement {
 
 export function Strikethrough(props: BaseIconProps): ReactElement {
   return baseReactIcon(StrikethroughNode, "strikethrough", true, props);
+}
+
+export function StrokeLineCapButt(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineCapButtNode, "stroke-line-cap-butt", true, props);
+}
+
+export function StrokeLineCapRound(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineCapRoundNode, "stroke-line-cap-round", true, props);
+}
+
+export function StrokeLineCapSquare(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineCapSquareNode, "stroke-line-cap-square", true, props);
+}
+
+export function StrokeLineJoinBevel(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineJoinBevelNode, "stroke-line-join-bevel", true, props);
+}
+
+export function StrokeLineJoinMiter(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineJoinMiterNode, "stroke-line-join-miter", true, props);
+}
+
+export function StrokeLineJoinRound(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeLineJoinRoundNode, "stroke-line-join-round", true, props);
+}
+
+export function StrokeWidth(props: BaseIconProps): ReactElement {
+  return baseReactIcon(StrokeWidthNode, "stroke-width", true, props);
 }
 
 export function Subscript(props: BaseIconProps): ReactElement {
@@ -9046,6 +9940,10 @@ export function TableRowsSplit(props: BaseIconProps): ReactElement {
   return baseReactIcon(TableRowsSplitNode, "table-rows-split", true, props);
 }
 
+export function TableTennis(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TableTennisNode, "table-tennis", true, props);
+}
+
 export function Tablet(props: BaseIconProps): ReactElement {
   return baseReactIcon(TabletNode, "tablet", true, props);
 }
@@ -9104,6 +10002,10 @@ export function Target(props: BaseIconProps): ReactElement {
 
 export function Telescope(props: BaseIconProps): ReactElement {
   return baseReactIcon(TelescopeNode, "telescope", true, props);
+}
+
+export function TennisBall(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TennisBallNode, "tennis-ball", true, props);
 }
 
 export function Tent(props: BaseIconProps): ReactElement {
@@ -9168,6 +10070,10 @@ export function TextCursorInput(props: BaseIconProps): ReactElement {
 
 export function TextInitial(props: BaseIconProps): ReactElement {
   return baseReactIcon(TextInitialNode, "text-initial", true, props);
+}
+
+export function TextPen(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TextPenNode, "text-pen", true, props);
 }
 
 export function TextQuote(props: BaseIconProps): ReactElement {
@@ -9342,6 +10248,10 @@ export function TrainFrontTunnel(props: BaseIconProps): ReactElement {
   return baseReactIcon(TrainFrontTunnelNode, "train-front-tunnel", true, props);
 }
 
+export function TrainHighSpeed(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TrainHighSpeedNode, "train-high-speed", true, props);
+}
+
 export function TrainTrack(props: BaseIconProps): ReactElement {
   return baseReactIcon(TrainTrackNode, "train-track", true, props);
 }
@@ -9356,6 +10266,10 @@ export function Transgender(props: BaseIconProps): ReactElement {
 
 export function Trash(props: BaseIconProps): ReactElement {
   return baseReactIcon(TrashNode, "trash", true, props);
+}
+
+export function TrashLeaf(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TrashLeafNode, "trash-leaf", true, props);
 }
 
 export function TrashOff(props: BaseIconProps): ReactElement {
@@ -9394,24 +10308,16 @@ export function Triangle(props: BaseIconProps): ReactElement {
   return baseReactIcon(TriangleNode, "triangle", true, props);
 }
 
-export function TriangleAlert(props: BaseIconProps): ReactElement {
-  return baseReactIcon(TriangleAlertNode, "triangle-alert", true, props);
-}
-
 export function TriangleDashed(props: BaseIconProps): ReactElement {
   return baseReactIcon(TriangleDashedNode, "triangle-dashed", true, props);
 }
 
+export function TriangleExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TriangleExclamationPointNode, "triangle-exclamation-point", true, props);
+}
+
 export function TriangleRight(props: BaseIconProps): ReactElement {
   return baseReactIcon(TriangleRightNode, "triangle-right", true, props);
-}
-
-export function TrianglesCenterlineDashedHorizontal(props: BaseIconProps): ReactElement {
-  return baseReactIcon(TrianglesCenterlineDashedHorizontalNode, "triangles-centerline-dashed-horizontal", true, props);
-}
-
-export function TrianglesCenterlineDashedVertical(props: BaseIconProps): ReactElement {
-  return baseReactIcon(TrianglesCenterlineDashedVerticalNode, "triangles-centerline-dashed-vertical", true, props);
 }
 
 export function Trophy(props: BaseIconProps): ReactElement {
@@ -9486,28 +10392,12 @@ export function UndoDot(props: BaseIconProps): ReactElement {
   return baseReactIcon(UndoDotNode, "undo-dot", true, props);
 }
 
-export function UnfoldHorizontal(props: BaseIconProps): ReactElement {
-  return baseReactIcon(UnfoldHorizontalNode, "unfold-horizontal", true, props);
-}
-
-export function UnfoldVertical(props: BaseIconProps): ReactElement {
-  return baseReactIcon(UnfoldVerticalNode, "unfold-vertical", true, props);
-}
-
 export function Ungroup(props: BaseIconProps): ReactElement {
   return baseReactIcon(UngroupNode, "ungroup", true, props);
 }
 
 export function University(props: BaseIconProps): ReactElement {
   return baseReactIcon(UniversityNode, "university", true, props);
-}
-
-export function Unlink(props: BaseIconProps): ReactElement {
-  return baseReactIcon(UnlinkNode, "unlink", true, props);
-}
-
-export function Unlink2(props: BaseIconProps): ReactElement {
-  return baseReactIcon(Unlink2Node, "unlink-2", true, props);
 }
 
 export function Unplug(props: BaseIconProps): ReactElement {
@@ -9536,6 +10426,10 @@ export function UserCheck(props: BaseIconProps): ReactElement {
 
 export function UserCog(props: BaseIconProps): ReactElement {
   return baseReactIcon(UserCogNode, "user-cog", true, props);
+}
+
+export function UserExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(UserExclamationPointNode, "user-exclamation-point", true, props);
 }
 
 export function UserGroup(props: BaseIconProps): ReactElement {
@@ -9574,8 +10468,16 @@ export function UserRoundCheck(props: BaseIconProps): ReactElement {
   return baseReactIcon(UserRoundCheckNode, "user-round-check", true, props);
 }
 
+export function UserRoundClock(props: BaseIconProps): ReactElement {
+  return baseReactIcon(UserRoundClockNode, "user-round-clock", true, props);
+}
+
 export function UserRoundCog(props: BaseIconProps): ReactElement {
   return baseReactIcon(UserRoundCogNode, "user-round-cog", true, props);
+}
+
+export function UserRoundExclamationPoint(props: BaseIconProps): ReactElement {
+  return baseReactIcon(UserRoundExclamationPointNode, "user-round-exclamation-point", true, props);
 }
 
 export function UserRoundGroup(props: BaseIconProps): ReactElement {
@@ -9608,6 +10510,10 @@ export function UserRoundShield(props: BaseIconProps): ReactElement {
 
 export function UserRoundStar(props: BaseIconProps): ReactElement {
   return baseReactIcon(UserRoundStarNode, "user-round-star", true, props);
+}
+
+export function UserRoundStethoscope(props: BaseIconProps): ReactElement {
+  return baseReactIcon(UserRoundStethoscopeNode, "user-round-stethoscope", true, props);
 }
 
 export function UserRoundX(props: BaseIconProps): ReactElement {
@@ -9784,6 +10690,10 @@ export function WandSparkles(props: BaseIconProps): ReactElement {
 
 export function Warehouse(props: BaseIconProps): ReactElement {
   return baseReactIcon(WarehouseNode, "warehouse", true, props);
+}
+
+export function WarehouseWaves(props: BaseIconProps): ReactElement {
+  return baseReactIcon(WarehouseWavesNode, "warehouse-waves", true, props);
 }
 
 export function WashingMachine(props: BaseIconProps): ReactElement {
@@ -10006,14 +10916,64 @@ export function ZoomOut(props: BaseIconProps): ReactElement {
   return baseReactIcon(ZoomOutNode, "zoom-out", true, props);
 }
 
+/** @deprecated Renamed by Lucide: use `PersonWheelchairMobility` (`person-wheelchair-mobility`). Draws the same icon. */
+export function Accessibility(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonWheelchairMobilityNode, "accessibility", true, props);
+}
+
 /** @deprecated Renamed by Lucide: use `ArchiveArrowUp` (`archive-arrow-up`). Draws the same icon. */
 export function ArchiveRestore(props: BaseIconProps): ReactElement {
   return baseReactIcon(ArchiveArrowUpNode, "archive-restore", true, props);
 }
 
+/** @deprecated Renamed by Lucide: use `BadgeExclamationPoint` (`badge-exclamation-point`). Draws the same icon. */
+export function BadgeAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BadgeExclamationPointNode, "badge-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `BatteryExclamationPoint` (`battery-exclamation-point`). Draws the same icon. */
+export function BatteryWarning(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BatteryExclamationPointNode, "battery-warning", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `PersonCycling` (`person-cycling`). Draws the same icon. */
+export function Bike(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonCyclingNode, "bike", true, props);
+}
+
 /** @deprecated Renamed by Lucide: use `LetterB` (`letter-b`). Draws the same icon. */
 export function Bold(props: BaseIconProps): ReactElement {
   return baseReactIcon(LetterBNode, "bold", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `BookExclamationPoint` (`book-exclamation-point`). Draws the same icon. */
+export function BookAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(BookExclamationPointNode, "book-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleExclamationPoint` (`circle-exclamation-point`). Draws the same icon. */
+export function CircleAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleExclamationPointNode, "circle-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleArrowDownLeftExit` (`circle-arrow-down-left-exit`). Draws the same icon. */
+export function CircleArrowOutDownLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowDownLeftExitNode, "circle-arrow-out-down-left", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleArrowDownRightExit` (`circle-arrow-down-right-exit`). Draws the same icon. */
+export function CircleArrowOutDownRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowDownRightExitNode, "circle-arrow-out-down-right", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleArrowUpLeftExit` (`circle-arrow-up-left-exit`). Draws the same icon. */
+export function CircleArrowOutUpLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowUpLeftExitNode, "circle-arrow-out-up-left", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleArrowUpRightExit` (`circle-arrow-up-right-exit`). Draws the same icon. */
+export function CircleArrowOutUpRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleArrowUpRightExitNode, "circle-arrow-out-up-right", true, props);
 }
 
 /** @deprecated Renamed by Lucide: use `CircleLetterP` (`circle-letter-p`). Draws the same icon. */
@@ -10026,9 +10986,59 @@ export function CircleParkingOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(CircleLetterPOffNode, "circle-parking-off", true, props);
 }
 
+/** @deprecated Renamed by Lucide: use `ClockExclamationPoint` (`clock-exclamation-point`). Draws the same icon. */
+export function ClockAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ClockExclamationPointNode, "clock-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CloudExclamationPoint` (`cloud-exclamation-point`). Draws the same icon. */
+export function CloudAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CloudExclamationPointNode, "cloud-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleLetterC` (`circle-letter-c`). Draws the same icon. */
+export function Copyright(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleLetterCNode, "copyright", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `ArrowsToAxisDashedVertical` (`arrows-to-axis-dashed-vertical`). Draws the same icon. */
+export function FoldHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisDashedVerticalNode, "fold-horizontal", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `ArrowsToAxisDashedHorizontal` (`arrows-to-axis-dashed-horizontal`). Draws the same icon. */
+export function FoldVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsToAxisDashedHorizontalNode, "fold-vertical", true, props);
+}
+
 /** @deprecated Renamed by Lucide: use `LetterH` (`letter-h`). Draws the same icon. */
 export function Heading(props: BaseIconProps): ReactElement {
   return baseReactIcon(LetterHNode, "heading", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LinkHorizontal` (`link-horizontal`). Draws the same icon. */
+export function Link2(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalNode, "link-2", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LinkHorizontalOff` (`link-horizontal-off`). Draws the same icon. */
+export function Link2Off(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalOffNode, "link-2-off", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `MailExclamationPoint` (`mail-exclamation-point`). Draws the same icon. */
+export function MailWarning(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MailExclamationPointNode, "mail-warning", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `MessageCircleExclamationPoint` (`message-circle-exclamation-point`). Draws the same icon. */
+export function MessageCircleWarning(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MessageCircleExclamationPointNode, "message-circle-warning", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `MessageSquareExclamationPoint` (`message-square-exclamation-point`). Draws the same icon. */
+export function MessageSquareWarning(props: BaseIconProps): ReactElement {
+  return baseReactIcon(MessageSquareExclamationPointNode, "message-square-warning", true, props);
 }
 
 /** @deprecated Renamed by Lucide: use `EighthNotes` (`eighth-notes`). Draws the same icon. */
@@ -10051,6 +11061,66 @@ export function Music4(props: BaseIconProps): ReactElement {
   return baseReactIcon(SixteenthNotesNode, "music-4", true, props);
 }
 
+/** @deprecated Renamed by Lucide: use `NavigationVertical` (`navigation-vertical`). Draws the same icon. */
+export function Navigation2(props: BaseIconProps): ReactElement {
+  return baseReactIcon(NavigationVerticalNode, "navigation-2", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `NavigationVerticalOff` (`navigation-vertical-off`). Draws the same icon. */
+export function Navigation2Off(props: BaseIconProps): ReactElement {
+  return baseReactIcon(NavigationVerticalOffNode, "navigation-2-off", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `OctagonExclamationPoint` (`octagon-exclamation-point`). Draws the same icon. */
+export function OctagonAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(OctagonExclamationPointNode, "octagon-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `PersonArmsSpread` (`person-arms-spread`). Draws the same icon. */
+export function PersonStanding(props: BaseIconProps): ReactElement {
+  return baseReactIcon(PersonArmsSpreadNode, "person-standing", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SearchExclamationPoint` (`search-exclamation-point`). Draws the same icon. */
+export function SearchAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SearchExclamationPointNode, "search-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `ShieldExclamationPoint` (`shield-exclamation-point`). Draws the same icon. */
+export function ShieldAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ShieldExclamationPointNode, "shield-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareArrowDownLeftExit` (`square-arrow-down-left-exit`). Draws the same icon. */
+export function SquareArrowOutDownLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownLeftExitNode, "square-arrow-out-down-left", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareArrowDownRightExit` (`square-arrow-down-right-exit`). Draws the same icon. */
+export function SquareArrowOutDownRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowDownRightExitNode, "square-arrow-out-down-right", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareArrowUpLeftExit` (`square-arrow-up-left-exit`). Draws the same icon. */
+export function SquareArrowOutUpLeft(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpLeftExitNode, "square-arrow-out-up-left", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareArrowUpRightExit` (`square-arrow-up-right-exit`). Draws the same icon. */
+export function SquareArrowOutUpRight(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareArrowUpRightExitNode, "square-arrow-out-up-right", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareAxisDashedVertical` (`square-axis-dashed-vertical`). Draws the same icon. */
+export function SquareCenterlineDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisDashedVerticalNode, "square-centerline-dashed-horizontal", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareAxisDashedHorizontal` (`square-axis-dashed-horizontal`). Draws the same icon. */
+export function SquareCenterlineDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisDashedHorizontalNode, "square-centerline-dashed-vertical", true, props);
+}
+
 /** @deprecated Renamed by Lucide: use `SquareLetterM` (`square-letter-m`). Draws the same icon. */
 export function SquareM(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareLetterMNode, "square-m", true, props);
@@ -10064,4 +11134,49 @@ export function SquareParking(props: BaseIconProps): ReactElement {
 /** @deprecated Renamed by Lucide: use `SquareLetterPOff` (`square-letter-p-off`). Draws the same icon. */
 export function SquareParkingOff(props: BaseIconProps): ReactElement {
   return baseReactIcon(SquareLetterPOffNode, "square-parking-off", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareAxisVertical` (`square-axis-vertical`). Draws the same icon. */
+export function SquareSplitHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisVerticalNode, "square-split-horizontal", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareAxisHorizontal` (`square-axis-horizontal`). Draws the same icon. */
+export function SquareSplitVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareAxisHorizontalNode, "square-split-vertical", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `TriangleExclamationPoint` (`triangle-exclamation-point`). Draws the same icon. */
+export function TriangleAlert(props: BaseIconProps): ReactElement {
+  return baseReactIcon(TriangleExclamationPointNode, "triangle-alert", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CaretsToAxisDashedHorizontal` (`carets-to-axis-dashed-horizontal`). Draws the same icon. */
+export function TrianglesCenterlineDashedHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisDashedHorizontalNode, "triangles-centerline-dashed-horizontal", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CaretsToAxisDashedVertical` (`carets-to-axis-dashed-vertical`). Draws the same icon. */
+export function TrianglesCenterlineDashedVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CaretsToAxisDashedVerticalNode, "triangles-centerline-dashed-vertical", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `ArrowsFromAxisDashedVertical` (`arrows-from-axis-dashed-vertical`). Draws the same icon. */
+export function UnfoldHorizontal(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisDashedVerticalNode, "unfold-horizontal", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `ArrowsFromAxisDashedHorizontal` (`arrows-from-axis-dashed-horizontal`). Draws the same icon. */
+export function UnfoldVertical(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArrowsFromAxisDashedHorizontalNode, "unfold-vertical", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LinkBroken` (`link-broken`). Draws the same icon. */
+export function Unlink(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkBrokenNode, "unlink", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LinkHorizontalBroken` (`link-horizontal-broken`). Draws the same icon. */
+export function Unlink2(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LinkHorizontalBrokenNode, "unlink-2", true, props);
 }
