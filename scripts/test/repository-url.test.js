@@ -10,6 +10,7 @@
  */
 
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { readdir, readFile } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -92,11 +93,22 @@ describe("repository url", () => {
   it("agrees with the git remote", async () => {
     // The remote is the one value nobody has to remember to update, so it is
     // the tiebreaker when the manifests and reality disagree.
-    const config = await readFile(join(root, ".git/config"), "utf8");
-    const match = config.match(/\[remote "origin"\][^[]*?url\s*=\s*(\S+)/);
-    if (!match) return; // a worktree or a fresh clone with no origin
+    //
+    // Asked of git rather than read from `.git/config`: in a worktree `.git`
+    // is a file pointing elsewhere, and the config is not where it would be.
+    let url;
+    try {
+      url = execFileSync("git", ["config", "--get", "remote.origin.url"], {
+        cwd: root,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "ignore"],
+      }).trim();
+    } catch {
+      return; // not a git checkout, or a fresh clone with no origin
+    }
+    if (!url) return;
 
-    const found = slug(match[1]);
+    const found = slug(url);
     if (!found) return; // a fork on some other host is not this test's business
 
     assert.equal(found, await canonical(), "Cargo.toml does not name origin");
