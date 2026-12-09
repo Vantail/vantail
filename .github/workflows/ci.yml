@@ -63,7 +63,7 @@ jobs:
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: 22.23.4
+          node-version: 24.22.2
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
@@ -97,15 +97,20 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-14, windows-2022, ubuntu-22.04]
-        node: ["22.23.4"]
+        # The oldest macOS image GitHub still offers, on purpose: releases
+        # build on `macos-26` for the current SDK (see release.yml), so
+        # testing here on an older system is what checks that the runtime
+        # still works on the macOS versions users have not upgraded from.
+        # `macos-14` was retired and fails before any step runs; when this
+        # one goes the same way, move to the next oldest image.
+        os: [macos-15, windows-2022, ubuntu-22.04]
+        node: ["24.22.2"]
         include:
-          # One extra job on the current LTS line, since that is what most
-          # people will actually have installed. What it catches is
+          # One extra job on Node 26, the newest LTS line. What it catches is
           # JavaScript-level and not platform-specific, so it runs on the
           # cheapest runner.
           - os: ubuntu-22.04
-            node: "24.22.1"
+            node: "26.13.0"
     steps:
       - uses: actions/checkout@v7
 

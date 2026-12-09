@@ -16,7 +16,7 @@ import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { getIconSvg, iconNames, icons, isIconName } from "../dist/index.js";
+import { getIconSvg, iconNames, icons, isIconName, renamedIcons } from "../dist/index.js";
 import { resetUnknownIconWarnings } from "../dist/shared.js";
 
 const pkgDir = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -113,8 +113,37 @@ test("aliases, helpers, and non-icons are rejected", () => {
   }
 });
 
+test("every name ever published still resolves", () => {
+  // The promise shipped-names.json exists for: a Lucide upgrade can rename an
+  // icon but cannot take a published name away from an application.
+  const { names } = JSON.parse(readFileSync(join(pkgDir, "shipped-names.json"), "utf8"));
+  assert.ok(names.length >= iconNames.length);
+  for (const name of names) {
+    assert.ok(isIconName(name), `${name} was published and no longer resolves`);
+    assert.doesNotMatch(getIconSvg(name), /data-unknown/, `${name} renders the placeholder`);
+  }
+  for (const name of iconNames) {
+    assert.ok(names.includes(name), `${name} is missing from shipped-names.json; regenerate`);
+  }
+});
+
+test("renamed names draw the icon they were renamed to", () => {
+  for (const [old, current] of Object.entries(renamedIcons)) {
+    assert.ok(!iconNames.includes(old), `${old} is renamed, so it should not be listed in iconNames`);
+    assert.ok(iconNames.includes(current), `${old} points at ${current}, which is not a current icon`);
+    assert.equal(icons[old], icons[current], `${old} should draw ${current}`);
+    assert.match(getIconSvg(old), new RegExp(`data-icon="${old}"`));
+  }
+  // Every registry key is either current or a known rename - nothing else
+  // gets in through the back door.
+  const current = new Set(iconNames);
+  for (const key of Object.keys(icons)) {
+    assert.ok(current.has(key) || Object.hasOwn(renamedIcons, key), `unexpected registry name ${key}`);
+  }
+});
+
 test("regeneration is deterministic (no churn without a lucide change)", () => {
-  const targets = ["src/icons.generated.ts", "src/react.generated.ts"];
+  const targets = ["src/icons.generated.ts", "src/react.generated.ts", "shipped-names.json"];
   const before = targets.map((file) => readFileSync(join(pkgDir, file), "utf8"));
   execFileSync(process.execPath, ["scripts/generate-icons.mjs"], { cwd: pkgDir, stdio: "pipe" });
   targets.forEach((file, index) => {

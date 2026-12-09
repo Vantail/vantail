@@ -5,11 +5,11 @@
  * React apps should import from `@vantail/icons/react` instead.
  */
 
-import { iconNames, icons, isIconName } from "./icons.js";
+import { iconNames, icons, isIconName, renamedIcons } from "./icons.js";
 import { getIconSvg } from "./shared.js";
 import type { IconName, IconNode, IconOptions } from "./types.js";
 
-export { iconNames, icons, isIconName, getIconSvg };
+export { iconNames, icons, isIconName, renamedIcons, getIconSvg };
 export type { IconName, IconNode, IconOptions };
 export { DEFAULT_COLOR, DEFAULT_SIZE, DEFAULT_STROKE_WIDTH } from "./shared.js";
 

@@ -6,6 +6,7 @@ edition.workspace = true
 # that does not opt in simply has no MSRV, so cargo enforces nothing.
 rust-version.workspace = true
 license.workspace = true
+repository.workspace = true
 description = "The Vantail native runtime: a thin native layer for JavaScript applications."
 
 [[bin]]
@@ -71,7 +72,6 @@ wry = "0.57"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 rfd = "0.17"
-arboard = "3.6"
 notify-rust = "4"
 dirs = "7"
 percent-encoding = "2"
@@ -81,19 +81,19 @@ interprocess = "2.4"
 base64 = "0.23"
 tray-icon = "0.26"
 muda = "0.21"
-global-hotkey = "0.8"
+global-hotkey = "0.9"
 png = "0.18"
 open = "5.4"
 
 hidapi = { version = "2.6", optional = true, features = ["macos-shared-device"] }
 keyring = { version = "4", optional = true }
-mdns-sd = { version = "0.21", optional = true }
+mdns-sd = { version = "0.22", optional = true }
 notify = { version = "8.2", optional = true }
 
 ureq = { version = "3.4", optional = true }
 # The system CSPRNG, for generating a database key the application never sees.
 getrandom = "0.4"
-rusqlite = { version = "0.40", optional = true, default-features = false }
+rusqlite = { version = "0.43", optional = true, default-features = false }
 tungstenite = { version = "0.30", optional = true, default-features = false, features = [
   "handshake",
   # Shares the rustls and webpki-roots that `ureq` already brings in, so the
@@ -157,6 +157,11 @@ objc2-web-kit = { version = "0.3", features = [
 # the shape is a region and the platform's own rounding has to be turned off.
 # The version and features tao already resolves to, so this adds nothing to
 # the tree.
+# Linux reads the clipboard through GTK instead (see `src/api/clipboard.rs`):
+# arboard there talks X11, which on Wayland means XWayland.
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+arboard = "3.6"
+
 [target.'cfg(target_os = "windows")'.dependencies]
 windows = { version = "0.62", features = [
   "Win32_Foundation",

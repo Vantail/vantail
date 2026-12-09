@@ -2,6 +2,213 @@
 
 Notable changes per release.
 
+## 0.1.27
+
+### Security
+
+- **`serde_json` 1.0.157, for
+  [RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650.html)
+  and [RUSTSEC-2026-0649](https://rustsec.org/advisories/RUSTSEC-2026-0649.html).**
+  The runtime parses every message a page sends into a `serde_json::Value`,
+  and through 1.0.156 a message built around serde_json's private
+  `RawValue` marker got past the nesting limit and could overflow the stack,
+  which aborts the application. Only the application's own pages reach the
+  parser (0.1.26), so the exposure was to content the application itself
+  loads - and, on Linux, to frames inside its pages (see
+  [permissions](docs/permissions.md#only-the-applications-own-pages)). The
+  second advisory, about `RawValue` read from a `Map`, does not apply: the
+  runtime does not use `RawValue`.
+
+- **SQLite 3.54.1 in both database builds, for
+  [RUSTSEC-2026-0459](https://rustsec.org/advisories/RUSTSEC-2026-0459.html)
+  (CVE-2026-119375).** Before 3.54.0, opening a database together with a
+  `-wal` file of a different page size could return stale bytes from the
+  process's memory. Reaching it takes a crafted pair of files placed where
+  the application opens its database. `rusqlite` moves to 0.43, which
+  bundles 3.54.1 in the `database` build and, through SQLCipher 4.20, in the
+  `database-encryption` build as well.
+
+- **Smaller dependency fixes, none of them reachable as Vantail uses
+  them:** `url` 2.5.9
+  ([RUSTSEC-2026-0592](https://rustsec.org/advisories/RUSTSEC-2026-0592.html)),
+  `cookie` 0.18.3
+  ([RUSTSEC-2026-0594](https://rustsec.org/advisories/RUSTSEC-2026-0594.html),
+  only for processes that fork), `curve25519-dalek` 5.1.0
+  ([RUSTSEC-2026-0620](https://rustsec.org/advisories/RUSTSEC-2026-0620.html),
+  only in the AVX-512 backend, which release builds do not enable) and
+  `rustix` 1.1.6
+  ([RUSTSEC-2026-0486](https://rustsec.org/advisories/RUSTSEC-2026-0486.html)).
+  Updated so the weekly audit is clean again.
+
+- **`zod` 4.6.7 in `@vantail/shared`, for
+  [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5).**
+  Through 4.6.5, a large array that fails an array schema with no length
+  limit collects one issue per element until the process runs out of
+  memory. `@vantail/shared` validates `vantail.config.ts` with zod for the
+  CLI, the Vite plugin and `create`, and that config is the developer's own
+  file, so this is precaution rather than a fix anyone was exposed to.
+  Nothing that ships in an application changes. Found by the weekly
+  `pnpm audit`.
+
+### Added
+
+- **`network.request` can stop at a redirect and answer with it.** A
+  `redirect` option, named and meaning what `fetch`'s does: `"follow"` (the
+  default, and what happened before), `"manual"` and `"error"`. With
+  `"manual"` the first 3xx is the response - its status, `Location` and
+  `Set-Cookie` readable - which is what testing an endpoint that redirects
+  needs, and what a page's own `fetch` cannot give: there a manual redirect
+  comes back opaque. Nothing further is requested, so nothing further is
+  authorised. `"error"` rejects any redirect with `REDIRECT_REFUSED`. The same
+  option works on `json`, `binary` and `stream`.
+
+- **Each followed redirect keeps its headers.** `redirects[]` entries carry
+  `headerPairs`, so a `Set-Cookie` sent on a redirect - a login answering 302,
+  say - is still readable after the redirect was followed. Before, only the
+  final response's headers came back.
+
+### Changed
+
+- **Running out of redirects rejects with `TOO_MANY_REDIRECTS`**, not
+  `IO_ERROR`, with the hops followed so far in the error's `data.redirects`.
+  It is not an I/O failure, and the hops were being thrown away. Code that
+  matched `IO_ERROR` for this has to match the new code. `maxRedirects: 0` on
+  its own still rejects on the first redirect; `redirect: "manual"` is the way
+  to stop at one.
+
+- **Node.js 22 is no longer supported.** The supported lines are 24.22.1+
+  and 26.12.1+, `engines` in every package and template says so, and
+  `vantail doctor` fails on 22. CI builds, tests, audits and releases on
+  24.22.2, with one extra test job on 26.13.0, now the newest LTS line.
+  Like the Brotli minimum in 0.1.26, this is a development-toolchain
+  requirement only: applications ship the Rust runtime and never include
+  Node.js.
+
+- **The release workflow a new project starts with uses current actions.**
+  `actions/checkout` and `actions/setup-node` v7, `upload-artifact` v7,
+  `download-artifact` v8 and `softprops/action-gh-release` v3, which all run
+  on GitHub's Node 24 runtime, and Node 24.22.2 for the build. Existing
+  projects keep the workflow they were created with.
+
+- **The runtime is built with Rust 1.100**, up from 1.99. fmt and clippy
+  are clean on it with every feature on. The minimum to build it from source
+  is still 1.94. The runtime crate now also takes `repository` from the
+  workspace, which cargo 1.100 warns about when it is set and not used.
+
+### Deprecated
+
+- **Icon names Lucide has renamed keep working.** `@vantail/icons` is
+  generated from Lucide 1.89 now (1.57 in 0.1.26), which renamed 53 of the
+  icons Vantail has published and keeps the old names only as deprecated
+  aliases. Those aliases used to be left out of the registry, so an upgrade
+  like this one quietly broke every application that used an old name. A
+  name Vantail has published now stays: it draws the renamed icon, its React
+  component is marked `@deprecated` (`TriangleAlert` still works and draws
+  `TriangleExclamationPoint`), and the new `renamedIcons` export maps each
+  old name to the current one. `iconNames` lists only current names. A
+  Lucide upgrade that drops a published name altogether now fails the build
+  instead of shipping. See [icons](docs/icons.md#names).
+
+  The catalogue grows from 1890 to 2181 icons. The renamed ones, if you want
+  to move to the new names:
+
+  | Old name                                 | New name                             |
+  | ---------------------------------------- | ------------------------------------ |
+  | `accessibility`                          | `person-wheelchair-mobility`         |
+  | `archive-restore`                        | `archive-arrow-up`                   |
+  | `badge-alert`                            | `badge-exclamation-point`            |
+  | `battery-warning`                        | `battery-exclamation-point`          |
+  | `bike`                                   | `person-cycling`                     |
+  | `bold`                                   | `letter-b`                           |
+  | `book-alert`                             | `book-exclamation-point`             |
+  | `circle-alert`                           | `circle-exclamation-point`           |
+  | `circle-arrow-out-down-left`             | `circle-arrow-down-left-exit`        |
+  | `circle-arrow-out-down-right`            | `circle-arrow-down-right-exit`       |
+  | `circle-arrow-out-up-left`               | `circle-arrow-up-left-exit`          |
+  | `circle-arrow-out-up-right`              | `circle-arrow-up-right-exit`         |
+  | `circle-parking`                         | `circle-letter-p`                    |
+  | `circle-parking-off`                     | `circle-letter-p-off`                |
+  | `clock-alert`                            | `clock-exclamation-point`            |
+  | `cloud-alert`                            | `cloud-exclamation-point`            |
+  | `copyright`                              | `circle-letter-c`                    |
+  | `fold-horizontal`                        | `arrows-to-axis-dashed-vertical`     |
+  | `fold-vertical`                          | `arrows-to-axis-dashed-horizontal`   |
+  | `heading`                                | `letter-h`                           |
+  | `link-2`                                 | `link-horizontal`                    |
+  | `link-2-off`                             | `link-horizontal-off`                |
+  | `mail-warning`                           | `mail-exclamation-point`             |
+  | `message-circle-warning`                 | `message-circle-exclamation-point`   |
+  | `message-square-warning`                 | `message-square-exclamation-point`   |
+  | `music`                                  | `eighth-notes`                       |
+  | `music-2`                                | `eighth-note`                        |
+  | `music-3`                                | `half-note`                          |
+  | `music-4`                                | `sixteenth-notes`                    |
+  | `navigation-2`                           | `navigation-vertical`                |
+  | `navigation-2-off`                       | `navigation-vertical-off`            |
+  | `octagon-alert`                          | `octagon-exclamation-point`          |
+  | `person-standing`                        | `person-arms-spread`                 |
+  | `search-alert`                           | `search-exclamation-point`           |
+  | `shield-alert`                           | `shield-exclamation-point`           |
+  | `square-arrow-out-down-left`             | `square-arrow-down-left-exit`        |
+  | `square-arrow-out-down-right`            | `square-arrow-down-right-exit`       |
+  | `square-arrow-out-up-left`               | `square-arrow-up-left-exit`          |
+  | `square-arrow-out-up-right`              | `square-arrow-up-right-exit`         |
+  | `square-centerline-dashed-horizontal`    | `square-axis-dashed-vertical`        |
+  | `square-centerline-dashed-vertical`      | `square-axis-dashed-horizontal`      |
+  | `square-m`                               | `square-letter-m`                    |
+  | `square-parking`                         | `square-letter-p`                    |
+  | `square-parking-off`                     | `square-letter-p-off`                |
+  | `square-split-horizontal`                | `square-axis-vertical`               |
+  | `square-split-vertical`                  | `square-axis-horizontal`             |
+  | `triangle-alert`                         | `triangle-exclamation-point`         |
+  | `triangles-centerline-dashed-horizontal` | `carets-to-axis-dashed-horizontal`   |
+  | `triangles-centerline-dashed-vertical`   | `carets-to-axis-dashed-vertical`     |
+  | `unfold-horizontal`                      | `arrows-from-axis-dashed-vertical`   |
+  | `unfold-vertical`                        | `arrows-from-axis-dashed-horizontal` |
+  | `unlink`                                 | `link-broken`                        |
+  | `unlink-2`                               | `link-horizontal-broken`             |
+
+### Fixed
+
+These were all found by running the integration suite on a GNOME Wayland
+desktop, and were already there in 0.1.26. CI runs Linux under Xvfb, where
+none of them show.
+
+- **The clipboard no longer freezes a Linux application.** It went through
+  X11, which on a Wayland desktop means XWayland, and on the runtime's main
+  thread. When XWayland stopped answering, `clipboard.readText()` never
+  returned, and the application's windows stopped responding along with it.
+  Linux now uses GTK's clipboard, the one the windows are already drawn
+  with, which speaks Wayland natively. That is also what lets it see what
+  native Wayland applications copied. macOS and Windows are unchanged.
+
+- **Global shortcuts answer `UNSUPPORTED` on Wayland instead of hanging.**
+  `shortcut.register()` grabbed the key through X11. On Wayland that grab
+  only fires while an X11 window has focus, and Vantail's windows are
+  Wayland windows, so even a working registration could never be pressed.
+  A broken XWayland also hung the call. The runtime now asks GTK which
+  display it is on and, on Wayland, refuses straight away. X11 sessions
+  keep their shortcuts. A Wayland implementation through the desktop
+  portal is a separate piece of work.
+
+- **Window sizes on GNOME Wayland are the content's size.** GTK draws the
+  title bar and shadow itself there, and the size the runtime reported and
+  kept included them: 52 px wider and 89 px taller than the page. So
+  `appWindow.size()`, the `resized` event and the saved window state were
+  all off by that much. The runtime now asks GTK for the content size.
+
+- **`setMinSize` and `setMaxSize` limit the content on GNOME Wayland.**
+  The limits went to GTK as given, and GTK applies them to the whole
+  surface, frame included. A window limited to 400 × 300 could only show
+  348 × 211 of page. Limits now include the frame, measured from the
+  window itself, so they are correct with any theme.
+
+- **`maximize()` straight after `setMaxSize()` maximises on Wayland.** The
+  size limit was lifted for the maximise, but GTK sends the change on the
+  next frame and the maximise request at once. The compositor then
+  maximised to the old limit while reporting the window as maximised. The
+  runtime now waits for the next frame before asking.
+
 ## 0.1.26
 
 ### Security
