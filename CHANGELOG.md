@@ -163,6 +163,47 @@ Notable changes per release.
   | `unlink`                                 | `link-broken`                        |
   | `unlink-2`                               | `link-horizontal-broken`             |
 
+### Fixed
+
+These were all found by running the integration suite on a GNOME Wayland
+desktop, and were already there in 0.1.26. CI runs Linux under Xvfb, where
+none of them show.
+
+- **The clipboard no longer freezes a Linux application.** It went through
+  X11, which on a Wayland desktop means XWayland, and on the runtime's main
+  thread. When XWayland stopped answering, `clipboard.readText()` never
+  returned, and the application's windows stopped responding along with it.
+  Linux now uses GTK's clipboard, the one the windows are already drawn
+  with, which speaks Wayland natively. That is also what lets it see what
+  native Wayland applications copied. macOS and Windows are unchanged.
+
+- **Global shortcuts answer `UNSUPPORTED` on Wayland instead of hanging.**
+  `shortcut.register()` grabbed the key through X11. On Wayland that grab
+  only fires while an X11 window has focus, and Vantail's windows are
+  Wayland windows, so even a working registration could never be pressed.
+  A broken XWayland also hung the call. The runtime now asks GTK which
+  display it is on and, on Wayland, refuses straight away. X11 sessions
+  keep their shortcuts. A Wayland implementation through the desktop
+  portal is a separate piece of work.
+
+- **Window sizes on GNOME Wayland are the content's size.** GTK draws the
+  title bar and shadow itself there, and the size the runtime reported and
+  kept included them: 52 px wider and 89 px taller than the page. So
+  `appWindow.size()`, the `resized` event and the saved window state were
+  all off by that much. The runtime now asks GTK for the content size.
+
+- **`setMinSize` and `setMaxSize` limit the content on GNOME Wayland.**
+  The limits went to GTK as given, and GTK applies them to the whole
+  surface, frame included. A window limited to 400 × 300 could only show
+  348 × 211 of page. Limits now include the frame, measured from the
+  window itself, so they are correct with any theme.
+
+- **`maximize()` straight after `setMaxSize()` maximises on Wayland.** The
+  size limit was lifted for the maximise, but GTK sends the change on the
+  next frame and the maximise request at once. The compositor then
+  maximised to the old limit while reporting the window as maximised. The
+  runtime now waits for the next frame before asking.
+
 ## 0.1.26
 
 ### Security

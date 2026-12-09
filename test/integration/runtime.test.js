@@ -827,8 +827,16 @@ describe(
         assert.ok(display.scaleFactor >= 1);
       }
 
-      assert.equal(results.screens.filter((s) => s.primary).length, 1);
-      assert.equal(results.primaryScreen.primary, true);
+      // Wayland has no primary screen, and GTK there names none, so
+      // `screen.primary()` answers null as documented rather than guessing.
+      // Where the system does name one, exactly one screen says so.
+      const flagged = results.screens.filter((s) => s.primary).length;
+      if (results.primaryScreen === null) {
+        assert.equal(flagged, 0, "no primary screen, yet a screen claims to be it");
+      } else {
+        assert.equal(flagged, 1);
+        assert.equal(results.primaryScreen.primary, true);
+      }
       // The fixture's window is somewhere, and that somewhere is a screen.
       assert.ok(results.currentScreen);
     });
@@ -867,12 +875,27 @@ describe(
         results.screenAtOrigin,
         "a point inside a screen is on that screen",
       );
-      assert.equal(results.screenAtOrigin.name, results.primaryScreen.name);
+      assert.equal(results.screenAtOrigin.name, results.probedScreen.name);
       assert.equal(results.screenFarAway, null);
     });
 
+    // Vantail's Linux windows are native Wayland windows when there is a
+    // compositor, and an X11 key grab never fires for those - so there the
+    // honest answer is UNSUPPORTED, and nothing may be left half-registered.
+    const shortcutsUnsupported =
+      process.platform === "linux" &&
+      Boolean(process.env.WAYLAND_DISPLAY) &&
+      process.env.GDK_BACKEND !== "x11";
+
     it("claims a key combination system-wide, and gives it back", () => {
       assert.equal(results.shortcutBefore, false);
+      if (shortcutsUnsupported) {
+        assert.equal(results.shortcutRegisterCode, "UNSUPPORTED");
+        assert.equal(results.shortcutAfter, false);
+        assert.deepEqual(results.shortcutList, []);
+        return;
+      }
+      assert.equal(results.shortcutRegisterCode, undefined);
       assert.equal(results.shortcutAfter, true);
       assert.equal(results.shortcutRegistered.id, "probe");
       assert.deepEqual(results.shortcutList, [
@@ -882,7 +905,7 @@ describe(
     });
 
     it("refuses a combination it already holds, and one that is not a key", () => {
-      assert.equal(results.shortcutTwiceCode, "ALREADY_EXISTS");
+      if (!shortcutsUnsupported) assert.equal(results.shortcutTwiceCode, "ALREADY_EXISTS");
       assert.equal(results.shortcutBadCode, "INVALID_PARAMS");
       assert.equal(results.shortcutUnknownCode, "NOT_FOUND");
     });
@@ -1619,9 +1642,11 @@ try {
   results.currentScreen = await screen.current();
   // A point inside the primary screen has to land on a screen; one far
   // outside every screen must not invent one.
+  // The primary screen where there is one; Wayland names none.
+  results.probedScreen = results.primaryScreen ?? results.screens[0];
   results.screenAtOrigin = await screen.fromPoint(
-    results.primaryScreen.position.x + 10,
-    results.primaryScreen.position.y + 10,
+    results.probedScreen.position.x + 10,
+    results.probedScreen.position.y + 10,
   );
   results.screenFarAway = await screen.fromPoint(-999999, -999999);
   // Window coordinates and screen coordinates have to be the same units, or
@@ -1641,17 +1666,27 @@ try {
   // stops at F12 refused it.
   const combo = "CmdOrCtrl+Alt+Shift+F9";
   results.shortcutBefore = await shortcut.isRegistered(combo);
-  results.shortcutRegistered = await shortcut.register(combo, { id: "probe" });
-  results.shortcutAfter = await shortcut.isRegistered(combo);
-  results.shortcutList = await shortcut.list();
-  // Twice is a conflict with itself, and should say so rather than silently
-  // replacing the first one.
-  results.shortcutTwiceCode = (
-    await failure(shortcut.register(combo, { id: "again" }))
-  ).code;
   results.shortcutBadCode = (await failure(shortcut.register("NotAKey+++"))).code;
-  await shortcut.unregister(combo);
-  results.shortcutGone = await shortcut.isRegistered(combo);
+  try {
+    results.shortcutRegistered = await shortcut.register(combo, { id: "probe" });
+  } catch (error) {
+    // A Wayland session has no global shortcuts to offer, and says so.
+    results.shortcutRegisterCode = VantailError.is(error) ? error.code : String(error);
+  }
+  if (results.shortcutRegistered) {
+    results.shortcutAfter = await shortcut.isRegistered(combo);
+    results.shortcutList = await shortcut.list();
+    // Twice is a conflict with itself, and should say so rather than silently
+    // replacing the first one.
+    results.shortcutTwiceCode = (
+      await failure(shortcut.register(combo, { id: "again" }))
+    ).code;
+    await shortcut.unregister(combo);
+    results.shortcutGone = await shortcut.isRegistered(combo);
+  } else {
+    results.shortcutAfter = await shortcut.isRegistered(combo);
+    results.shortcutList = await shortcut.list();
+  }
   results.shortcutUnknownCode = (await failure(shortcut.unregister(combo))).code;
   await shortcut.unregisterAll();
 

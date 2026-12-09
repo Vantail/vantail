@@ -178,6 +178,18 @@ pub struct Shortcut {
     hotkey: global_hotkey::hotkey::HotKey,
 }
 
+/// Whether GTK is drawing on a Wayland compositor rather than an X server.
+///
+/// Asked of GTK itself, not guessed from `WAYLAND_DISPLAY`: the environment
+/// says what is available, `GDK_BACKEND` can override it, and only the open
+/// display says what was actually picked.
+#[cfg(target_os = "linux")]
+fn on_wayland() -> bool {
+    use gtk::glib::prelude::ObjectExt;
+    gtk::gdk::Display::default()
+        .is_some_and(|display| display.type_().name() == "GdkWaylandDisplay")
+}
+
 impl Chrome {
     pub fn new() -> Self {
         Self::default()
@@ -200,6 +212,14 @@ impl Chrome {
             return Err(ApiError::new(
                 crate::error::code::ALREADY_EXISTS,
                 format!("`{accelerator}` is already registered by this application"),
+            ));
+        }
+
+        #[cfg(target_os = "linux")]
+        if on_wayland() {
+            return Err(ApiError::unsupported(
+                "Global shortcuts are not available on Wayland: the windows are Wayland \
+                 windows, and an X11 key grab only fires while an X11 window has focus",
             ));
         }
 

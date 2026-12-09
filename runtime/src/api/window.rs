@@ -192,8 +192,15 @@ fn zoom_in_one_step(entry: &mut crate::windows::WindowEntry, maximized: bool) ->
 
 fn set_maximized(entry: &mut crate::windows::WindowEntry, maximized: bool) {
     if maximized {
+        let had_limits = entry.min_size.is_some() || entry.max_size.is_some();
         entry.window.set_min_inner_size(NO_LIMIT);
         entry.window.set_max_inner_size(NO_LIMIT);
+        #[cfg(target_os = "linux")]
+        if had_limits && maximize_after_limits_clear(&entry.window) {
+            return;
+        }
+        #[cfg(not(target_os = "linux"))]
+        let _ = had_limits;
     }
 
     // `animateZoom` keeps the platform animation, and the lag with it.
@@ -204,13 +211,56 @@ fn set_maximized(entry: &mut crate::windows::WindowEntry, maximized: bool) {
     }
 
     if !maximized {
-        entry.window.set_min_inner_size(entry.min_size);
-        entry.window.set_max_inner_size(entry.max_size);
+        entry.set_limits();
     }
 }
 
 /// Spelled out because `None` alone leaves the size type ambiguous.
 const NO_LIMIT: Option<LogicalSize<f64>> = None;
+
+/// Maximise a window whose size limits have just come off, once the
+/// compositor knows they have.
+///
+/// GTK sends a window's size limits to a Wayland compositor with the next
+/// frame, but a maximise request straight away. Asked in the same turn, GNOME
+/// sees the old maximum, will not maximise past it, and leaves the window
+/// claiming to be maximised at the size of its limit. So the limits are
+/// cleared on the GTK window now, and the maximise is sent after the next
+/// frame has been painted - which is when GTK committed them. On X11 the
+/// order is the same and costs a frame. Returns false, leaving the caller to
+/// maximise the ordinary way, for a window that is not resizable or has no
+/// frame clock yet.
+#[cfg(target_os = "linux")]
+fn maximize_after_limits_clear(window: &tao::window::Window) -> bool {
+    use gtk::prelude::*;
+    use std::cell::RefCell;
+    use std::rc::Rc;
+    use tao::platform::unix::WindowExtUnix;
+
+    let gtk_window = window.gtk_window().clone();
+    // tao's own maximise makes a fixed-size window resizable for the length
+    // of it; that one keeps going through tao.
+    if !gtk_window.is_resizable() {
+        return false;
+    }
+    let Some(clock) = gtk_window.frame_clock() else {
+        return false;
+    };
+    gtk_window.set_geometry_hints(None::<&gtk::Widget>, None, gtk::gdk::WindowHints::empty());
+
+    let handler: Rc<RefCell<Option<gtk::glib::SignalHandlerId>>> = Rc::default();
+    let slot = handler.clone();
+    let id = clock.connect_after_paint(move |clock| {
+        gtk_window.maximize();
+        if let Some(id) = slot.borrow_mut().take() {
+            clock.disconnect(id);
+        }
+    });
+    *handler.borrow_mut() = Some(id);
+    // Make sure there is a next frame to wait for.
+    window.gtk_window().queue_draw();
+    true
+}
 
 /// macOS has no taskbar, so there is nothing to skip.
 #[allow(clippy::needless_return)]
@@ -305,18 +355,14 @@ pub fn dispatch(ctx: &mut MainCtx<'_>, method: &str, params: Value) -> ApiResult
             let Limit { width, height } = Request::params(method, params)?;
             let limit = size_limit(width, height);
             entry.min_size = limit;
-            if !entry.window.is_maximized() {
-                entry.window.set_min_inner_size(limit);
-            }
+            entry.apply_limits();
             Ok(Value::Null)
         }
         "window.setMaxSize" => {
             let Limit { width, height } = Request::params(method, params)?;
             let limit = size_limit(width, height);
             entry.max_size = limit;
-            if !entry.window.is_maximized() {
-                entry.window.set_max_inner_size(limit);
-            }
+            entry.apply_limits();
             Ok(Value::Null)
         }
 

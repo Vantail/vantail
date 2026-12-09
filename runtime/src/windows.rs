@@ -9,7 +9,7 @@
 //! request, so the router always knows who is asking without JavaScript
 //! having to say.
 
-use tao::dpi::{LogicalPosition, LogicalSize};
+use tao::dpi::{LogicalPosition, LogicalSize, PhysicalSize};
 use tao::event_loop::{EventLoopProxy, EventLoopWindowTarget};
 use tao::window::{Fullscreen, Window, WindowBuilder, WindowId};
 use wry::{WebView, WebViewBuilder};
@@ -84,6 +84,12 @@ pub struct WindowEntry {
     /// actually resized. The `Resized` events are correct, so the event loop
     /// keeps this in step and `window.size` answers from it.
     pub size: LogicalSize<f64>,
+    /// How much bigger than its content the window's own surface is, in
+    /// logical pixels: the shadow margins and title bar GTK draws itself under
+    /// Wayland. GTK applies size limits to the whole surface, so the limits
+    /// are widened by this much to mean the content. Measured on every resize
+    /// that is not maximised or fullscreen; zero everywhere else.
+    pub frame: (f64, f64),
     // Declared before `window`: struct fields drop in declaration order, and
     // the webview holds a raw handle into the window it was built on.
     /// Animate maximise and restore, rather than snapping. macOS only.
@@ -108,6 +114,49 @@ pub struct WindowEntry {
 impl WindowEntry {
     pub fn id(&self) -> WindowId {
         self.window.id()
+    }
+
+    /// Put the application's size limits in force, unless maximised.
+    ///
+    /// A surface the compositor sized has to keep that size - on Wayland
+    /// committing a different one is a protocol error - so a maximised window
+    /// gets its limits back from `api::window::set_maximized` on the way out.
+    pub fn apply_limits(&self) {
+        if !self.window.is_maximized() {
+            self.set_limits();
+        }
+    }
+
+    /// Install the application's size limits, widened by the frame. No check:
+    /// right after an unmaximise the window can still report itself
+    /// maximised, so the caller decides.
+    pub fn set_limits(&self) {
+        let widen = |size: LogicalSize<f64>| {
+            LogicalSize::new(size.width + self.frame.0, size.height + self.frame.1)
+        };
+        self.window.set_min_inner_size(self.min_size.map(widen));
+        self.window.set_max_inner_size(self.max_size.map(widen));
+    }
+
+    /// Record a resize: `reported` is the size tao gave, `content` the size
+    /// without the frame. When the frame comes out different - the first
+    /// resize after the window appears, or a theme change - the limits are
+    /// put back with the new allowance.
+    pub fn resized(&mut self, reported: LogicalSize<f64>, content: LogicalSize<f64>) {
+        self.size = content;
+        if self.window.is_maximized() || self.window.fullscreen().is_some() {
+            return;
+        }
+        let frame = (
+            (reported.width - content.width).max(0.0),
+            (reported.height - content.height).max(0.0),
+        );
+        if frame != self.frame {
+            self.frame = frame;
+            if self.min_size.is_some() || self.max_size.is_some() {
+                self.apply_limits();
+            }
+        }
     }
 
     /// Switch between an ordinary title bar and one the application draws in.
@@ -482,7 +531,7 @@ impl WindowManager {
             config.traffic_light_position.map(|i| (i.x, i.y)),
             &title_bar_shape,
         );
-        let size = window.inner_size().to_logical::<f64>(window.scale_factor());
+        let size = content_size(&window, window.inner_size());
 
         self.entries.push(WindowEntry {
             label: label.to_string(),
@@ -506,6 +555,7 @@ impl WindowManager {
             restore_frame: None,
             focused: false,
             size,
+            frame: (0.0, 0.0),
             origins,
             webview,
             window,
@@ -1192,6 +1242,28 @@ fn attach(builder: WebViewBuilder<'_>, window: &Window) -> Result<WebView, Strin
     builder
         .build(window)
         .map_err(|e| format!("Could not create the webview: {e}"))
+}
+
+/// A window's size in logical pixels, without its frame.
+///
+/// `reported` is the size tao handed over. On Linux that is the size GTK's
+/// `configure-event` carries, and under Wayland that is the whole surface:
+/// the shadow margins and the title bar GTK draws itself (client-side
+/// decorations) are inside it, so a window asked for 640x480 reported
+/// 692x569. `gtk_window_get_size` leaves the decorations out, which is what
+/// every other platform reports and what `setSize` and the size limits mean.
+pub fn content_size(window: &Window, reported: PhysicalSize<u32>) -> LogicalSize<f64> {
+    #[cfg(target_os = "linux")]
+    {
+        use gtk::prelude::GtkWindowExt;
+        use tao::platform::unix::WindowExtUnix;
+
+        let (width, height) = window.gtk_window().size();
+        if width > 0 && height > 0 {
+            return LogicalSize::new(f64::from(width), f64::from(height));
+        }
+    }
+    reported.to_logical::<f64>(window.scale_factor())
 }
 
 #[cfg(target_os = "linux")]
