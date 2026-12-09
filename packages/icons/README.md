@@ -56,11 +56,17 @@ Canonical Lucide kebab-case only: `house`, `settings`, `folder-open`. These
 are the file-backed icons of the installed `lucide` version — every name in
 `iconNames` has a `dist/esm/icons/<name>.mjs` file behind it.
 
-Deprecated aliases are excluded even though the `lucide` root still exports
-them: `Home`, `AlertTriangle`, `Trash2`, `ActivitySquare`, `CheckCircle` and
-friends render the placeholder. No case-insensitivity — `House` and `HOUSE`
-render the placeholder. `isIconName(value)` narrows, and `iconNames` lists
-the full shipped set with TypeScript autocomplete.
+Lucide's own deprecated aliases are excluded even though the `lucide` root
+still exports them: `Home`, `AlertTriangle`, `Trash2`, `ActivitySquare`,
+`CheckCircle` and friends render the placeholder. No case-insensitivity —
+`House` and `HOUSE` render the placeholder. `isIconName(value)` narrows, and
+`iconNames` lists every current name with TypeScript autocomplete.
+
+A name this package has published keeps working when Lucide renames the
+icon. `triangle-alert` became `triangle-exclamation-point` in Lucide, so
+`"triangle-alert"` and the `TriangleAlert` component still draw it, marked
+`@deprecated`. `renamedIcons` maps each old name to the current one;
+`iconNames` lists only current names, so galleries show each icon once.
 
 Unknown names never throw during render: they draw a placeholder marked
 `data-unknown="true"` and warn once per name in the console.
@@ -98,11 +104,14 @@ The registry is generated, not maintained by hand:
 - `pnpm --filter @vantail/icons run generate` regenerates; `pnpm run build`
   regenerates first, deterministically (re-running without a Lucide change
   is a no-op).
-- `lucide` is declared as `^1.48.0` (same convention as the examples) and
-  locked to 1.57.0 in `pnpm-lock.yaml`. To upgrade: bump the dependency,
-  `pnpm install`, regenerate, run the package tests (they re-derive the
-  eligible set from the installed package and fail on drift), and commit
-  the regenerated files.
+- To upgrade `lucide`: bump the dependency, `pnpm install`, regenerate, run
+  the package tests (they re-derive the eligible set from the installed
+  package and fail on drift), and commit the regenerated files.
+- `shipped-names.json` lists every name this package has published, and the
+  generator adds new ones to it. A published name Lucide has renamed is kept
+  as an alias of the new icon; one Lucide has dropped entirely stops the
+  generator, so a breaking removal is always a decision rather than a side
+  effect of an upgrade.
 
 ## Offline
 

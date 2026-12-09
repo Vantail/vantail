@@ -28,7 +28,7 @@ export * from "./react.generated.js";
 export interface StaticIconProps extends BaseIconProps {}
 
 export interface IconProps extends BaseIconProps {
-  /** Canonical Lucide name, e.g. `"house"`. Unknown names render a placeholder. */
+  /** Lucide kebab-case name, e.g. `"house"`. Unknown names render a placeholder. */
   name: IconName | (string & {});
 }
 

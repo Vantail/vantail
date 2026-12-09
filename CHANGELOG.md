@@ -90,13 +90,18 @@ Notable changes per release.
   on GitHub's Node 24 runtime, and Node 24.22.2 for the build. Existing
   projects keep the workflow they were created with.
 
-### Removed
+### Deprecated
 
-- **Twelve icon names, renamed by Lucide.** `@vantail/icons` is generated
-  from Lucide 1.64 now, which renamed these icons and keeps the old names
-  only as deprecated aliases. Deprecated aliases are left out of the
-  registry (see [icons](docs/icons.md)), so an application that uses an old
-  name has to switch to the new one:
+- **Icon names Lucide has renamed keep working.** `@vantail/icons` is
+  generated from Lucide 1.64 now, which renamed twelve icons and keeps the
+  old names only as deprecated aliases. Those aliases used to be left out of
+  the registry, so an upgrade like this one quietly broke every application
+  that used an old name. A name Vantail has published now stays: it draws
+  the renamed icon, its React component is marked `@deprecated`, and the new
+  `renamedIcons` export maps each old name to the current one. `iconNames`
+  lists only current names. A Lucide upgrade that drops a published name
+  altogether now fails the build instead of shipping. See
+  [icons](docs/icons.md#names).
 
   | Old name             | New name              |
   | -------------------- | --------------------- |
@@ -112,9 +117,6 @@ Notable changes per release.
   | `square-m`           | `square-letter-m`     |
   | `square-parking`     | `square-letter-p`     |
   | `square-parking-off` | `square-letter-p-off` |
-
-  The React components follow the same names: `Music` becomes
-  `EighthNotes`, `Bold` becomes `LetterB`, and so on.
 
 ## 0.1.26
 

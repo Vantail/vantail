@@ -2009,6 +2009,11 @@ import {
 } from "lucide";
 import type { IconNode } from "lucide";
 
+/**
+ * Every name the registry answers to: each current Lucide icon, plus each
+ * name an earlier release published that Lucide has since renamed (see
+ * `renamedIcons`).
+ */
 export type IconName =
   | "a-arrow-down"
   | "a-arrow-up"
@@ -2061,6 +2066,7 @@ export type IconName =
   | "archive"
   | "archive-arrow-down"
   | "archive-arrow-up"
+  | "archive-restore"
   | "archive-x"
   | "armchair"
   | "armenian-dram"
@@ -2203,6 +2209,7 @@ export type IconName =
   | "bluetooth-connected"
   | "bluetooth-off"
   | "bluetooth-searching"
+  | "bold"
   | "bolt"
   | "bomb"
   | "bone"
@@ -2455,6 +2462,8 @@ export type IconName =
   | "circle-letter-z"
   | "circle-minus"
   | "circle-off"
+  | "circle-parking"
+  | "circle-parking-off"
   | "circle-pause"
   | "circle-percent"
   | "circle-pile"
@@ -2908,6 +2917,7 @@ export type IconName =
   | "haze"
   | "hd"
   | "hdmi-port"
+  | "heading"
   | "heading-1"
   | "heading-2"
   | "heading-3"
@@ -3246,6 +3256,10 @@ export type IconName =
   | "move-up-left"
   | "move-up-right"
   | "move-vertical"
+  | "music"
+  | "music-2"
+  | "music-3"
+  | "music-4"
   | "navigation"
   | "navigation-2"
   | "navigation-2-off"
@@ -3685,10 +3699,13 @@ export type IconName =
   | "square-letter-y"
   | "square-letter-z"
   | "square-library"
+  | "square-m"
   | "square-menu"
   | "square-minus"
   | "square-mouse-pointer"
   | "square-off"
+  | "square-parking"
+  | "square-parking-off"
   | "square-pause"
   | "square-pen"
   | "square-percent"
@@ -4062,6 +4079,7 @@ export const icons: Record<IconName, IconNode> = {
   "archive": Archive,
   "archive-arrow-down": ArchiveArrowDown,
   "archive-arrow-up": ArchiveArrowUp,
+  "archive-restore": ArchiveArrowUp,
   "archive-x": ArchiveX,
   "armchair": Armchair,
   "armenian-dram": ArmenianDram,
@@ -4204,6 +4222,7 @@ export const icons: Record<IconName, IconNode> = {
   "bluetooth-connected": BluetoothConnected,
   "bluetooth-off": BluetoothOff,
   "bluetooth-searching": BluetoothSearching,
+  "bold": LetterB,
   "bolt": Bolt,
   "bomb": Bomb,
   "bone": Bone,
@@ -4456,6 +4475,8 @@ export const icons: Record<IconName, IconNode> = {
   "circle-letter-z": CircleLetterZ,
   "circle-minus": CircleMinus,
   "circle-off": CircleOff,
+  "circle-parking": CircleLetterP,
+  "circle-parking-off": CircleLetterPOff,
   "circle-pause": CirclePause,
   "circle-percent": CirclePercent,
   "circle-pile": CirclePile,
@@ -4909,6 +4930,7 @@ export const icons: Record<IconName, IconNode> = {
   "haze": Haze,
   "hd": Hd,
   "hdmi-port": HdmiPort,
+  "heading": LetterH,
   "heading-1": Heading1,
   "heading-2": Heading2,
   "heading-3": Heading3,
@@ -5247,6 +5269,10 @@ export const icons: Record<IconName, IconNode> = {
   "move-up-left": MoveUpLeft,
   "move-up-right": MoveUpRight,
   "move-vertical": MoveVertical,
+  "music": EighthNotes,
+  "music-2": EighthNote,
+  "music-3": HalfNote,
+  "music-4": SixteenthNotes,
   "navigation": Navigation,
   "navigation-2": Navigation2,
   "navigation-2-off": Navigation2Off,
@@ -5686,10 +5712,13 @@ export const icons: Record<IconName, IconNode> = {
   "square-letter-y": SquareLetterY,
   "square-letter-z": SquareLetterZ,
   "square-library": SquareLibrary,
+  "square-m": SquareLetterM,
   "square-menu": SquareMenu,
   "square-minus": SquareMinus,
   "square-mouse-pointer": SquareMousePointer,
   "square-off": SquareOff,
+  "square-parking": SquareLetterP,
+  "square-parking-off": SquareLetterPOff,
   "square-pause": SquarePause,
   "square-pen": SquarePen,
   "square-percent": SquarePercent,
@@ -6012,7 +6041,26 @@ export const icons: Record<IconName, IconNode> = {
   "zoom-out": ZoomOut,
 };
 
-/** Every canonical name, sorted — for galleries and dynamic demos. */
+/**
+ * Names Lucide has renamed, mapped to the current name. The old names keep
+ * working and draw the same icon; prefer the new ones in new code.
+ */
+export const renamedIcons = {
+  "archive-restore": "archive-arrow-up",
+  "bold": "letter-b",
+  "circle-parking": "circle-letter-p",
+  "circle-parking-off": "circle-letter-p-off",
+  "heading": "letter-h",
+  "music": "eighth-notes",
+  "music-2": "eighth-note",
+  "music-3": "half-note",
+  "music-4": "sixteenth-notes",
+  "square-m": "square-letter-m",
+  "square-parking": "square-letter-p",
+  "square-parking-off": "square-letter-p-off",
+} as const satisfies Partial<Record<IconName, IconName>>;
+
+/** Every current name, sorted — for galleries and dynamic demos. Renamed names are left out. */
 export const iconNames: readonly IconName[] = [
   "a-arrow-down",
   "a-arrow-up",

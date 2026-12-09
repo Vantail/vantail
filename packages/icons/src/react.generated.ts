@@ -10005,3 +10005,63 @@ export function ZoomIn(props: BaseIconProps): ReactElement {
 export function ZoomOut(props: BaseIconProps): ReactElement {
   return baseReactIcon(ZoomOutNode, "zoom-out", true, props);
 }
+
+/** @deprecated Renamed by Lucide: use `ArchiveArrowUp` (`archive-arrow-up`). Draws the same icon. */
+export function ArchiveRestore(props: BaseIconProps): ReactElement {
+  return baseReactIcon(ArchiveArrowUpNode, "archive-restore", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LetterB` (`letter-b`). Draws the same icon. */
+export function Bold(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LetterBNode, "bold", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleLetterP` (`circle-letter-p`). Draws the same icon. */
+export function CircleParking(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleLetterPNode, "circle-parking", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `CircleLetterPOff` (`circle-letter-p-off`). Draws the same icon. */
+export function CircleParkingOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(CircleLetterPOffNode, "circle-parking-off", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `LetterH` (`letter-h`). Draws the same icon. */
+export function Heading(props: BaseIconProps): ReactElement {
+  return baseReactIcon(LetterHNode, "heading", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `EighthNotes` (`eighth-notes`). Draws the same icon. */
+export function Music(props: BaseIconProps): ReactElement {
+  return baseReactIcon(EighthNotesNode, "music", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `EighthNote` (`eighth-note`). Draws the same icon. */
+export function Music2(props: BaseIconProps): ReactElement {
+  return baseReactIcon(EighthNoteNode, "music-2", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `HalfNote` (`half-note`). Draws the same icon. */
+export function Music3(props: BaseIconProps): ReactElement {
+  return baseReactIcon(HalfNoteNode, "music-3", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SixteenthNotes` (`sixteenth-notes`). Draws the same icon. */
+export function Music4(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SixteenthNotesNode, "music-4", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareLetterM` (`square-letter-m`). Draws the same icon. */
+export function SquareM(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareLetterMNode, "square-m", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareLetterP` (`square-letter-p`). Draws the same icon. */
+export function SquareParking(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareLetterPNode, "square-parking", true, props);
+}
+
+/** @deprecated Renamed by Lucide: use `SquareLetterPOff` (`square-letter-p-off`). Draws the same icon. */
+export function SquareParkingOff(props: BaseIconProps): ReactElement {
+  return baseReactIcon(SquareLetterPOffNode, "square-parking-off", true, props);
+}

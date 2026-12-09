@@ -39,12 +39,18 @@ assistive technology. A meaningful one is labelled:
 
 ## Names
 
-Canonical Lucide kebab-case only — `house`, `settings`, `folder-open`.
-`House` and `HOUSE` do not work and render the placeholder. `isIconName()`
-narrows, `iconNames` lists all 1890 shipped names with autocomplete.
+Lucide kebab-case only — `house`, `settings`, `folder-open`. `House` and
+`HOUSE` do not work and render the placeholder. `isIconName()` narrows,
+`iconNames` lists every current name with autocomplete.
 
 The catalogue is every file-backed icon of the installed `lucide` version;
-deprecated aliases (`Home`, `AlertTriangle`, …) are excluded.
+Lucide's own deprecated aliases (`Home`, `AlertTriangle`, …) are excluded.
+
+A name Vantail has published is never taken away by a Lucide upgrade. When
+Lucide renames an icon, the old name keeps drawing it - `triangle-alert`
+still works now that Lucide calls it `triangle-exclamation-point` - and the
+matching React component is marked `@deprecated`. `renamedIcons` maps each
+old name to the current one; `iconNames` leaves the old names out.
 
 Unknown names never throw: they render a placeholder marked
 `data-unknown="true"` and warn once per name in the console.
